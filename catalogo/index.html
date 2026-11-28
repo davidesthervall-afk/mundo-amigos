@@ -598,7 +598,7 @@ function aplicarMedidores() {
 }
 function pintarDock(saltar) {
   const dock = $('dock');
-  if (!conectado || !puedeEscribir) { dock.hidden = true; return; }
+  if (!conectado || !(esDueno || puedeEscribir)) { dock.hidden = true; return; }
   dock.hidden = false;
   let ids, titulo, boton, signo;
   if (esDueno) {
@@ -626,9 +626,10 @@ function pintarRol() {
   const nombre = yo.name || '';
   t.textContent = '';
   const b = document.createElement('b');
-  if (!conectado) { t.textContent = 'Abre esta página en claude.ai con tu cuenta para proponer y votar mods.'; return; }
+  if (!conectado) { t.textContent = 'Esta ventana solo deja mirar. Para votar o armar el pedido, abre la página desde claude.ai en el navegador, con tu cuenta.'; return; }
   if (esDueno) { b.textContent = nombre ? 'Hola, ' + nombre.split(' ')[0] + '.' : 'Hola.'; t.append(b, ' Lo que instales o quites va a tu pedido; cuando lo envíes, Claude lo aplica.'); }
   else if (puedeEscribir) { b.textContent = nombre ? 'Hola, ' + nombre.split(' ')[0] + '.' : 'Hola.'; t.append(b, ' Propón mods en Descubrir y vota en Para votar. David decide qué se instala.'); }
+  else if (!yo.id) { t.textContent = 'En esta ventana la página no reconoce tu cuenta, así que solo puedes mirar. Ábrela desde claude.ai en el navegador.'; }
   else { t.textContent = 'Puedes mirar todo. Para proponer y votar, pídele a David que te dé acceso de Editor.'; }
 }
 function pintarVista(animar) {
@@ -667,9 +668,9 @@ function pintarFicha() {
   const minis = m.fotos.length > 1 ? '<div class="miniaturas">' + m.fotos.map((f, i) => '<button type="button" data-i="' + i + '" aria-current="' + (i === fotoActual) + '" aria-label="Ver captura ' + (i + 1) + '"><img src="' + IMG + esc(f) + '" alt=""></button>').join('') + '</div>' : '';
   const leyenda = '<div class="leyenda" id="leyenda">' + esc(m.fotos.length ? (m.leyendas[fotoActual] || '') : 'Este mod no tiene capturas en su página.') + '</div>';
   const tecla = m.tecla ? '<kbd>' + esc(m.tecla) + '</kbd>' + (m.teclaNota ? ' <span style="color:var(--muted)">' + esc(m.teclaNota) + '</span>' : '') : '<span style="color:var(--muted)">No necesita ninguna</span>';
-  let accion = '';
-  if (enPack && esDueno && m.cat !== 'piezas') accion = pedido.quitar.includes(m.id) ? '<button class="boton" type="button" data-accion="quitar" data-id="' + esc(m.id) + '">Dejarlo en el pack</button>' : '<button class="boton peligro" type="button" data-accion="quitar" data-id="' + esc(m.id) + '">Quitar del pack</button>';
-  if (!enPack) accion = botonPrincipal(m, true) + (conectado && (puedeEscribir || conteo(m.id).si + conteo(m.id).no) ? botonesVoto(m) : '');
+  let htmlAccion = '';
+  if (enPack && esDueno && m.cat !== 'piezas') htmlAccion = pedido.quitar.includes(m.id) ? '<button class="boton" type="button" data-accion="quitar" data-id="' + esc(m.id) + '">Dejarlo en el pack</button>' : '<button class="boton peligro" type="button" data-accion="quitar" data-id="' + esc(m.id) + '">Quitar del pack</button>';
+  if (!enPack) htmlAccion = botonPrincipal(m, true) + (conectado && (puedeEscribir || conteo(m.id).si + conteo(m.id).no) ? botonesVoto(m) : '');
   const c = conteo(m.id);
   const datos = (enPack ? '<dt>Tecla</dt><dd>' + tecla + '</dd>' : '') + '<dt>Categoría</dt><dd>' + esc(NOMBRE_CAT[m.cat]) + '</dd>' +
     (m.para ? '<dt>La necesitan</dt><dd>' + esc(m.para) + '</dd>' : '') +
@@ -682,7 +683,7 @@ function pintarFicha() {
   $('ficha').innerHTML = '<div class="galeria"><div class="grande">' + grande + '</div>' + minis + leyenda + '</div>' +
     '<div class="info"><div class="arriba"><h2 id="fichaTitulo">' + esc(m.n) + '</h2><button class="cerrar" type="button" aria-label="Cerrar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
     '<p class="que">' + esc(m.que) + '</p>' + comoSeUsa + '<dl class="datos">' + datos + '</dl>' +
-    '<div class="acciones">' + accion + video + pagina + '</div></div>';
+    '<div class="acciones">' + htmlAccion + video + pagina + '</div></div>';
   $('ficha').querySelector('.cerrar').addEventListener('click', cerrarFicha);
   $('ficha').querySelectorAll('.miniaturas button').forEach((b) => b.addEventListener('click', () => cambiarFoto(Number(b.dataset.i))));
   $('ficha').querySelectorAll('[data-accion]').forEach((b) => b.addEventListener('click', () => accion(b.dataset.accion, b.dataset.id, null)));
@@ -690,16 +691,16 @@ function pintarFicha() {
 
 /* ---------- Acciones y guardado ---------- */
 function accion(tipo, id, boton) {
-  if (!conectado) { avisar('Abre esta página en claude.ai con tu cuenta para hacer esto.'); return; }
+  if (!conectado || !db) { avisar('Esta ventana no puede guardar cambios. Abre la página desde claude.ai en el navegador, con tu cuenta.'); return; }
   if (tipo === 'pedido' || tipo === 'quitar') {
-    if (!esDueno) return;
+    if (!esDueno) { avisar('Solo David puede armar el pedido.'); return; }
     const lista = tipo === 'pedido' ? 'agregar' : 'quitar';
     const i = pedido[lista].indexOf(id);
     if (i >= 0) pedido[lista].splice(i, 1); else pedido[lista].push(id);
     if (pedido.estado !== 'borrador') pedido.estado = 'borrador';
     guardarPedido(); pintarDock(true);
   } else {
-    if (!puedeEscribir) { avisar('Para votar necesitas acceso de Editor. Pídeselo a David.'); return; }
+    if (!puedeEscribir) { avisar(yo.id ? 'Para votar necesitas acceso de Editor. Pídeselo a David.' : 'Para votar, la página tiene que reconocer tu cuenta. Ábrela desde claude.ai en el navegador.'); return; }
     const valor = tipo === 'no' ? -1 : 1;
     if (misVotos[id] === valor) delete misVotos[id]; else misVotos[id] = valor;
     guardarVotos(); if (!esDueno) pintarDock(true);
@@ -727,10 +728,11 @@ function guardarPedido() {
 }
 function errorAlGuardar(e) {
   votosSucios = false; pedidoSucio = false;
-  const code = e && e.code;
-  if (code === 'invalid_argument' || code === 'not_granted' || code === 'revoked') { puedeEscribir = false; pintarRol(); refrescar(); avisar('No tienes permiso para guardar cambios aquí.'); }
-  else if (code === 'quota_exceeded') avisar('Se llenó el espacio de la página. Avísale a David.');
-  else avisar('No se pudo guardar. Revisa tu conexión e inténtalo de nuevo.');
+  const code = (e && e.code) || 'desconocido';
+  if (window.console) console.warn('No se pudo guardar:', code, e && e.message);
+  if (code === 'invalid_argument' || code === 'not_granted' || code === 'revoked') { if (!esDueno) puedeEscribir = false; pintarRol(); refrescar(); avisar('La página no dejó guardar este cambio (motivo: ' + code + '). Cuéntaselo a Claude.'); }
+  else if (code === 'quota_exceeded') avisar('Se llenó el espacio de la página. Avísale a Claude.');
+  else avisar('No se pudo guardar (motivo: ' + code + '). Revisa tu conexión e inténtalo de nuevo.');
 }
 function enviarPedido() {
   if (!pedido.agregar.length && !pedido.quitar.length) { avisar('Tu pedido está vacío. Toca Instalar en Descubrir o Quitar en un mod del pack.'); return; }
@@ -760,10 +762,12 @@ async function conectar() {
   db = d; usuario = u;
   if (!db || !usuario) { pintarRol(); return; }
   yo = await usuario.me();
-  esDueno = !!yo.isOwner;
+  if (!yo.id) { try { yo = Object.assign({}, yo, { id: await usuario.id() }); } catch (e) {} }
+  esDueno = !!yo.isOwner || !!(await usuario.isOwner());
   const permiso = await usuario.can('data.write');
+  // El pedido solo necesita la base de datos; votar necesita además saber quién eres.
   puedeEscribir = !!yo.id && (permiso === null ? true : permiso);
-  conectado = !!yo.id;
+  conectado = true;
   pintarRol();
   let listo = false;
   const reloj = setTimeout(() => { if (!listo) avisar('No se pudieron cargar los votos todavía. Lo que ves puede estar desactualizado.'); }, 10000);
