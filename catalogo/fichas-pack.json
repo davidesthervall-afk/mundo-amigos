@@ -74,5 +74,7 @@
 {"s":"resourceful-config","c":"piezas","que":"Pieza que necesita Creeper Overhaul para su configuración. No hace nada por sí sola.","uso":null,"para":"Creeper Overhaul","tecla":null,"cambio":1,"peso":"invisible"},
 {"s":"resourceful-lib","c":"piezas","que":"Pieza que necesita Creeper Overhaul. No hace nada por sí sola.","uso":null,"para":"Creeper Overhaul","tecla":null,"cambio":1,"peso":"invisible"},
 {"s":"geckolib","c":"piezas","que":"Pieza que permite animar criaturas con modelos especiales. No hace nada por sí sola.","uso":null,"para":"Creeper Overhaul","tecla":null,"cambio":1,"peso":"invisible"},
-{"s":"konkrete","c":"piezas","que":"Pieza que necesita Just Zoom. No hace nada por sí sola.","uso":null,"para":"Just Zoom","tecla":null,"cambio":1,"peso":"invisible"}
+{"s":"konkrete","c":"piezas","que":"Pieza que necesita Just Zoom. No hace nada por sí sola.","uso":null,"para":"Just Zoom","tecla":null,"cambio":1,"peso":"invisible"},
+{"s":"terrablender","c":"piezas","que":"Pieza que permite que los mods agreguen biomas nuevos al mundo. No hace nada por sí sola.","uso":null,"para":"YUNG's Cave Biomes","tecla":null,"cambio":1,"peso":"invisible"},
+{"s":"yungs-api","c":"piezas","que":"Pieza que necesitan los mods de YUNG. No hace nada por sí sola.","uso":null,"para":"YUNG's Cave Biomes","tecla":null,"cambio":1,"peso":"invisible"}
 ]
