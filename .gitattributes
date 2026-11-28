@@ -1,0 +1,2 @@
+# packwiz calcula los hashes byte a byte: Git no debe cambiar los saltos de línea
+* -text

@@ -1,0 +1,11 @@
+# Archivos del repositorio que NO son parte del modpack.
+# packwiz no los mete en index.toml, así que no se descargan en las PCs de tus amigos.
+.git/
+.gitignore
+.gitattributes
+.nojekyll
+.packwizignore
+README.md
+Administrar mods.bat
+herramientas/
+instalador/

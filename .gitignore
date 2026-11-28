@@ -1,0 +1,5 @@
+# Configuración local con la clave de la API de exaroton: NUNCA se sube a GitHub
+herramientas/exaroton.local.*
+
+# Carpeta temporal de los scripts
+herramientas/.tmp/
