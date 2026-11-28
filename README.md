@@ -32,6 +32,21 @@ Mods de utilidad para avanzar más rápido. No cambian el estilo de Minecraft.
 | Si mueres | **Corpse**: tus cosas quedan en un cuerpo donde moriste |
 | Rendimiento (no se notan) | Sodium, Lithium, ModernFix, FerriteCore, Entity Culling, ImmediatelyFast, Clumps, Default Options (teclas del pack sin choques) |
 
+## Teclas útiles
+
+| Tecla | Qué hace |
+|---|---|
+| Mantener la tecla de al lado del 1 | FTB Ultimine: romper una veta o un árbol entero |
+| **B** | Abrir la mochila |
+| **R** / **V** | Cinturón de herramientas: abrir / usar la ranura |
+| **M** | Mapa completo |
+| **N** / **U** | Crear un punto en el mapa / ver la lista de puntos |
+| **G** | Terminal de Tom's Storage (con el terminal inalámbrico) |
+| **J** | Historial de muertes (dónde quedó tu cuerpo) |
+| **R** / **U** con el inventario abierto | JEI: ver la receta / ver los usos del objeto |
+
+Si cambias una tecla en **Opciones → Controles**, se queda como la dejaste.
+
 ## Para administrar los mods (David)
 
 Doble clic en **`Administrar mods.bat`**: menú para agregar, quitar, ver y actualizar mods. Cada cambio se publica solo en GitHub y les llega a todos la próxima vez que abran el juego.
