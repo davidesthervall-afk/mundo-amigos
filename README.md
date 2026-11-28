@@ -17,6 +17,20 @@ Cada vez que abras el juego, primero aparece una ventanita que descarga los mods
 
 **Si el instalador no funciona:** instala Prism Launcher desde [prismlauncher.org](https://prismlauncher.org), descarga [MundoAmigos.zip](https://davidesthervall-afk.github.io/mundo-amigos/instalador/MundoAmigos.zip) y arrástralo a la ventana de Prism.
 
+## Qué trae el modpack
+
+Mods de utilidad para avanzar más rápido. No cambian el estilo de Minecraft.
+
+| Para qué | Mods |
+|---|---|
+| Moverse | **Waystones**: piedras para teletransportarse entre lugares que ya descubriste. Aparecen en el mapa. |
+| Minar y talar | **FTB Ultimine**: mantén presionada la tecla de arriba a la izquierda, al lado del 1, y rompe una veta o un árbol entero de un golpe. Gasta hambre. |
+| Inventario | **Sophisticated Backpacks** (mochilas), **Sophisticated Storage** (cofres que se mejoran), **Tom's Simple Storage** (ver todos tus cofres en una pantalla), **Inventory Profiles Next** (ordenar con un botón), **Mouse Tweaks**, **Carry On** (Shift + clic derecho con la mano vacía para cargar un cofre lleno), **Trash Slot** |
+| Equipo y base | **Iron Furnaces** (hornos más rápidos por nivel), **Torchmaster** (antorcha gigante que evita monstruos), **Easy Anvils** (sin el "demasiado caro"), **Artifacts** (accesorios que se encuentran explorando) |
+| Información | **Xaero's Minimap y World Map**, **JEI** (recetas de todo), **Just Enough Resources** (dónde salen los minerales), **Jade** (qué estás mirando), **AppleSkin**, **Enchantment Descriptions** |
+| Si mueres | **Corpse**: tus cosas quedan en un cuerpo donde moriste |
+| Rendimiento (no se notan) | Sodium, Lithium, ModernFix, FerriteCore, Entity Culling, ImmediatelyFast |
+
 ## Para administrar los mods (David)
 
 Doble clic en **`Administrar mods.bat`**: menú para agregar, quitar, ver y actualizar mods. Cada cambio se publica solo en GitHub y les llega a todos la próxima vez que abran el juego.
