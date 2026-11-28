@@ -24,12 +24,13 @@ Mods de utilidad para avanzar más rápido. No cambian el estilo de Minecraft.
 | Para qué | Mods |
 |---|---|
 | Moverse | **Waystones**: piedras para teletransportarse entre lugares que ya descubriste. Aparecen en el mapa. |
+| Explorar | **Nature's Compass** (brújula que busca biomas), **Explorer's Compass** (brújula que busca estructuras), **Comforts** (sacos de dormir que no cambian tu punto de aparición) |
 | Minar y talar | **FTB Ultimine**: mantén presionada la tecla de arriba a la izquierda, al lado del 1, y rompe una veta o un árbol entero de un golpe. Gasta hambre. |
 | Inventario | **Sophisticated Backpacks** (mochilas), **Sophisticated Storage** (cofres que se mejoran), **Tom's Simple Storage** (ver todos tus cofres en una pantalla), **Mouse Tweaks**, **Carry On** (Shift + clic derecho con la mano vacía para cargar un cofre lleno), **Trash Slot** |
-| Equipo y base | **Iron Furnaces** (hornos más rápidos por nivel), **Torchmaster** (antorcha gigante que evita monstruos), **Easy Anvils** (sin el "demasiado caro"), **Artifacts** (accesorios que se encuentran explorando) |
-| Información | **Xaero's Minimap y World Map**, **JEI** (recetas de todo), **Just Enough Resources** (dónde salen los minerales), **Jade** (qué estás mirando), **AppleSkin**, **Enchantment Descriptions** |
+| Equipo y base | **Tool Belt** (cinturón para cambiar de herramienta rápido), **Iron Furnaces** (hornos más rápidos por nivel), **Torchmaster** (antorcha gigante que evita monstruos), **Easy Anvils** (sin el "demasiado caro"), **Easy Magic** (la mesa de encantar guarda el lapislázuli), **Artifacts** (accesorios que se encuentran explorando) |
+| Información | **Xaero's Minimap y World Map**, **JEI** (recetas de todo), **Just Enough Resources** (dónde salen los minerales), **Jade** (qué estás mirando), **AppleSkin**, **Enchantment Descriptions**, **Pick Up Notifier** (avisa qué recogiste) |
 | Si mueres | **Corpse**: tus cosas quedan en un cuerpo donde moriste |
-| Rendimiento (no se notan) | Sodium, Lithium, ModernFix, FerriteCore, Entity Culling, ImmediatelyFast |
+| Rendimiento (no se notan) | Sodium, Lithium, ModernFix, FerriteCore, Entity Culling, ImmediatelyFast, Clumps, Default Options (teclas del pack sin choques) |
 
 ## Para administrar los mods (David)
 
