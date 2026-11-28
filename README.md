@@ -25,7 +25,7 @@ Mods de utilidad para avanzar más rápido. No cambian el estilo de Minecraft.
 |---|---|
 | Moverse | **Waystones**: piedras para teletransportarse entre lugares que ya descubriste. Aparecen en el mapa. |
 | Minar y talar | **FTB Ultimine**: mantén presionada la tecla de arriba a la izquierda, al lado del 1, y rompe una veta o un árbol entero de un golpe. Gasta hambre. |
-| Inventario | **Sophisticated Backpacks** (mochilas), **Sophisticated Storage** (cofres que se mejoran), **Tom's Simple Storage** (ver todos tus cofres en una pantalla), **Inventory Profiles Next** (ordenar con un botón), **Mouse Tweaks**, **Carry On** (Shift + clic derecho con la mano vacía para cargar un cofre lleno), **Trash Slot** |
+| Inventario | **Sophisticated Backpacks** (mochilas), **Sophisticated Storage** (cofres que se mejoran), **Tom's Simple Storage** (ver todos tus cofres en una pantalla), **Mouse Tweaks**, **Carry On** (Shift + clic derecho con la mano vacía para cargar un cofre lleno), **Trash Slot** |
 | Equipo y base | **Iron Furnaces** (hornos más rápidos por nivel), **Torchmaster** (antorcha gigante que evita monstruos), **Easy Anvils** (sin el "demasiado caro"), **Artifacts** (accesorios que se encuentran explorando) |
 | Información | **Xaero's Minimap y World Map**, **JEI** (recetas de todo), **Just Enough Resources** (dónde salen los minerales), **Jade** (qué estás mirando), **AppleSkin**, **Enchantment Descriptions** |
 | Si mueres | **Corpse**: tus cosas quedan en un cuerpo donde moriste |
