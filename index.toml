@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "3dc605185e50d44b62dbe9d9938588e16940cbc22240faed77ddefbd40623368"
+hash = "c4835ff339d4bd5c7a22c42ec29be481a0cebc8136fc389194214054dadff08d"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"
