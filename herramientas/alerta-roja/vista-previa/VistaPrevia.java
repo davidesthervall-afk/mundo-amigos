@@ -1,4 +1,4 @@
-import cr.mundoamigos.alertaroja.AlertaRoja;
+import cr.mundoamigos.alertaroja.Dibujo;
 
 import javax.imageio.IIOImage;
 import javax.imageio.ImageIO;
@@ -15,7 +15,7 @@ import java.io.File;
 /** Genera un GIF de Alerta Roja sobre fondo oscuro, con el mismo código que usa el juego. */
 public class VistaPrevia {
     public static void main(String[] args) throws Exception {
-        AlertaRoja alerta = new AlertaRoja();
+        Dibujo alerta = new Dibujo();
         int lado = 112, zoom = 3, cuadros = 60;
         double paso = 4.8 / cuadros; // 4.8 s: dos destellos completos
         ImageWriter w = ImageIO.getImageWritersByFormatName("gif").next();

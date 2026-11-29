@@ -45,7 +45,7 @@ metafile = true
 
 [[files]]
 file = "mods/alerta-roja.pw.toml"
-hash = "bcd8b4abd40dbb5f6b1984e0b7273e1591ef44e3b6ff82e8bfe1e5bb0a271887"
+hash = "11b3e304dd70d7582e6f00691a238e71bac536d9f025ed63829a70d6f7395cce"
 metafile = true
 
 [[files]]
