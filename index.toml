@@ -33,6 +33,14 @@ file = "config/satisfying_buttons-client.toml"
 hash = "75770107a6aa13f612db1e9640874eb931710683c6b00eba4224b3b831074e56"
 
 [[files]]
+file = "config/sensible_stackables/client_config.toml"
+hash = "10c50e7fc37be33cfa9c92c981657f87ef208107209e0cfd6a0777d0b98b2a71"
+
+[[files]]
+file = "config/sensible_stackables/config.toml"
+hash = "935f54744427febaa748aa9e96896eb4212295542adbedea1bceedfdbdec2384"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "2dc498bd8a43a8e02fc9d08fe5846ac17f6eabbecbf38ae39aa7b1f23fe100b0"
 metafile = true
@@ -344,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/fzzy-config.pw.toml"
-hash = "03e0f9ad9cc9d5376496eb72566890aa32cfbbaa94dedea6588dc6d841e94121"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
@@ -459,7 +467,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "0a14dcab50469a24c6447da0c5aa518615de043590be6fd213e9cb33d5dd95e9"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
@@ -630,6 +638,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
+file = "mods/sensible-stackables.pw.toml"
+hash = "d68120fbb2e90e41b398c8168b87a8397fbe4b65e6771240f5ae2ef31ee2d5a6"
 metafile = true
 
 [[files]]
