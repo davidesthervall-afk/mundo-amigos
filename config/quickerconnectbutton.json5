@@ -1,0 +1,8 @@
+{
+  /* Direccion del servidor de exaroton (cambiar cuando exista) */
+  ip: "localhost",
+  port: 25565,
+  buttonLocation: "REPLACE_REALMS_BUTTON",
+  text: "Entrar con los amigos",
+  resourcePackBehaviour: "ENABLED"
+}

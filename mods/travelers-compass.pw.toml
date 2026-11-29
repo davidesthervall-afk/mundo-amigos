@@ -1,0 +1,13 @@
+name = "Traveler's Compass"
+filename = "travelerscompass-neoforge-1.21.1-4.0.06.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WJLLirmC/versions/WNOQCxNt/travelerscompass-neoforge-1.21.1-4.0.06.jar"
+hash-format = "sha512"
+hash = "adb34b3964fc2be1c2b04ddbcbde2fdb422447550250e8e4ffc0e9631d10d729edcba564eae553f90d1c3c32d5ac72eb7f3715b5f05ec0429c3ad5085eea0df0"
+
+[update]
+[update.modrinth]
+mod-id = "WJLLirmC"
+version = "WNOQCxNt"

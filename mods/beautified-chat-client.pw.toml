@@ -1,0 +1,13 @@
+name = "Beautified Chat [Client]"
+filename = "beautifiedchatclient-1.21.1-4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mtIxmNw5/versions/xSp0JnNb/beautifiedchatclient-1.21.1-4.0.jar"
+hash-format = "sha512"
+hash = "d817d27baed6c8e6df0a5870506303cf460c6510ef82f2dda5f74a0ddf8f978e73d2c84949d7854e1ffdff51e766d940d81e7794054d9a4347369f5297407565"
+
+[update]
+[update.modrinth]
+mod-id = "mtIxmNw5"
+version = "xSp0JnNb"
