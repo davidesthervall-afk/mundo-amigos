@@ -22,6 +22,10 @@ import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.event.ScreenEvent;
 import net.neoforged.neoforge.client.settings.KeyConflictContext;
 import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.AddPackFindersEvent;
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.repository.Pack;
+import net.minecraft.server.packs.repository.PackSource;
 import org.lwjgl.glfw.GLFW;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -38,6 +42,12 @@ public final class MundoBrosCliente {
     public MundoBrosCliente(IEventBus busDelMod) {
         MundoBros.abrirGuia = MundoBrosCliente::abrir;
         busDelMod.addListener(RegisterKeyMappingsEvent.class, e -> e.register(TECLA));
+        // Paquete propio, siempre activo y encima de todo: quita el texto que Tool Belt le pone a la clave vacía
+        busDelMod.addListener(AddPackFindersEvent.class, e -> {
+            if (e.getPackType() == PackType.CLIENT_RESOURCES)
+                e.addPackFinders(ResourceLocation.fromNamespaceAndPath(MundoBros.ID, "resourcepacks/arreglos"), PackType.CLIENT_RESOURCES,
+                    Component.literal("Arreglos de Mundo Bros"), PackSource.BUILT_IN, true, Pack.Position.TOP);
+        });
         NeoForge.EVENT_BUS.addListener(ClientTickEvent.Post.class, e -> { while (TECLA.consumeClick()) abrir(); });
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Init.Post.class, this::alAbrirPantalla);
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Render.Pre.class, e -> {
