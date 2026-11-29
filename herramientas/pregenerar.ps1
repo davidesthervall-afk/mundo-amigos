@@ -8,7 +8,8 @@ $pages = 'https://davidesthervall-afk.github.io/mundo-amigos/index.toml'
 
 # 1. Espera a que GitHub Pages publique Chunky y lo sube al servidor
 $limite = (Get-Date).AddMinutes(10)
-while ((Invoke-WebRequest $pages -UseBasicParsing -Headers @{ 'Cache-Control' = 'no-cache' }).Content -notmatch 'chunky') {
+function Get-Indice { $r = Invoke-WebRequest $pages -UseBasicParsing -Headers @{ 'Cache-Control' = 'no-cache' }; if ($r.Content -is [byte[]]) { [Text.Encoding]::UTF8.GetString($r.Content) } else { [string]$r.Content } }
+while ((Get-Indice) -notmatch 'chunky') {
     if ((Get-Date) -gt $limite) { throw 'GitHub Pages todavía no tiene Chunky.' }
     Start-Sleep -Seconds 15
 }
