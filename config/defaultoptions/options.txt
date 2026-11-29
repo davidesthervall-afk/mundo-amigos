@@ -22,3 +22,5 @@ joinedFirstServer:true
 syncChunkWrites:false
 telemetryOptInExtra:false
 soundCategory_music:0.5
+resourcePacks:["vanilla","fabric","file/Enchantment Outlines.zip","file/LowOnFire v26.2§8.zip","file/Saturated-mc1.21.4-v3.5.zip"]
+incompatibleResourcePacks:["file/Saturated-mc1.21.4-v3.5.zip"]

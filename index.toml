@@ -14,7 +14,7 @@ hash = "c4835ff339d4bd5c7a22c42ec29be481a0cebc8136fc389194214054dadff08d"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "6d01e2b67ac5eb4c4739b439809013b28059d6255e2eef3cf696f1c918571c10"
+hash = "d570e6aa37e2a424cf95d55b01790ffa52a6643ff5069bd58140d17a0ad4c1f3"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"
@@ -545,6 +545,11 @@ hash = "5dc059422613b5645cb00e32d3bfd53de428c4939113d11ce2c844cb54165da6"
 metafile = true
 
 [[files]]
+file = "mods/no_fog.pw.toml"
+hash = "e976da7c3352adadf270e104d833195b3e735bbfa5aaa590cb66356ff6471f00"
+metafile = true
+
+[[files]]
 file = "mods/overflowing-bars.pw.toml"
 hash = "cb40fc0e1e0a3338d57b34a5ba2612ae9a9f0e32619695c4da637a98b4e52cf3"
 metafile = true
@@ -751,10 +756,15 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/glowing-glints.pw.toml"
-hash = "bc6345d231c94878c60d132d25f16e35de383af217cd5d1a4bc18cf97008da46"
+hash = "c8c6acf43045beebf4174f4e1bcf3dccd2cbb6485b4eeddaacf652784e57d1c9"
 metafile = true
 
 [[files]]
 file = "resourcepacks/low-on-fire.pw.toml"
-hash = "f5bafd1fbb787341af6c231f2a735ff3c44b3b1db076e297ecc5e323703cd7fb"
+hash = "0ce41000cbbb72e9c03ae3738500aae1056f1102ddc4e5a46784ec18cabf6ca7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/saturated-pack.pw.toml"
+hash = "ccde04c110921d1f20e2aaf0dd94a61382053904966fe47addec3d1983a10774"
 metafile = true

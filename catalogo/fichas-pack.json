@@ -143,5 +143,6 @@
 {"s":"library-ferret","c":"piezas","que":"Pieza que necesita Better Villages. No hace nada por sí sola.","uso":null,"para":"Better Villages","tecla":null,"cambio":1,"peso":"invisible"},
 {"s":"txnilib","c":"piezas","que":"Pieza que necesitan otros mods del pack. No hace nada por sí sola.","uso":null,"para":null,"tecla":null,"cambio":1,"peso":"invisible"},
 {"s":"yungs-better-mineshafts","c":"explorar","que":"Minas abandonadas rediseñadas: más grandes, variadas y con más cosas que encontrar.","uso":["No tienes que hacer nada.","Se nota en las minas que aparezcan en terreno nuevo."],"para":null,"tecla":null,"cambio":1,"peso":"ligero"},
-{"s":"yungs-better-nether-fortresses","c":"explorar","que":"Fortalezas del Nether rediseñadas: más grandes, con salas nuevas y mejor botín.","uso":["No tienes que hacer nada.","Se nota en las fortalezas que aparezcan en terreno nuevo del Nether."],"para":null,"tecla":null,"cambio":1,"peso":"ligero"}
+{"s":"yungs-better-nether-fortresses","c":"explorar","que":"Fortalezas del Nether rediseñadas: más grandes, con salas nuevas y mejor botín.","uso":["No tienes que hacer nada.","Se nota en las fortalezas que aparezcan en terreno nuevo del Nether."],"para":null,"tecla":null,"cambio":1,"peso":"ligero"},
+{"s":"no_fog","c":"visual","que":"Quita la niebla para ver más lejos (también la del agua y la lava).","uso":["No tienes que hacer nada."],"para":null,"tecla":null,"cambio":1,"peso":"ligero"}
 ]

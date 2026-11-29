@@ -1,0 +1,13 @@
+name = "Saturated"
+filename = "Saturated-mc1.21.4-v3.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hGIe1wnh/versions/K0V1vSXL/Saturated-mc1.21.4-v3.5.zip"
+hash-format = "sha512"
+hash = "53d0123bef36f57bc5f6eee91bcaa45aef44165c40679f9d626cfe6599b62c41534314f767888b5ad7381add771c6255410c3dbc1b87b6bfd701d947cf68a093"
+
+[update]
+[update.modrinth]
+mod-id = "hGIe1wnh"
+version = "K0V1vSXL"

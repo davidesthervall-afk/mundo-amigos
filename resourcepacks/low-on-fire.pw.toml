@@ -1,6 +1,6 @@
 name = "Low On Fire"
 filename = "LowOnFire v26.2§8.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip"
