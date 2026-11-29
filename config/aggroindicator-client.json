@@ -1,0 +1,16 @@
+{
+    "renderAlertIcon":  true,
+    "scaleWithMobSize":  true,
+    "mobBlacklist":  [
+                         "minecraft:bat"
+                     ],
+    "treatBlacklistAsWhitelist":  false,
+    "alertIconStyle":  0,
+    "renderRange":  24.0,
+    "xOffset":  0.0,
+    "yOffset":  10.0,
+    "alertIconSize":  36,
+    "alertColorHex":  "0xFFFFFF",
+    "hideAlertAfterTicks":  0,
+    "playAlertSound":  false
+}

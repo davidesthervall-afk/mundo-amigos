@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/aggroindicator-client.json"
+hash = "29d7f0f5a09ae9d0a3a58dac739eeb1b4dd6c79c7924223a1a821ca6695f5d51"
+
+[[files]]
 file = "config/defaultoptions/extra/config/particular-common.toml"
 hash = "bf0073499b7b5f5a7a5e60857868e088a828b96357f4a64db9a56089dbace852"
 
@@ -37,6 +41,11 @@ metafile = true
 [[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "713a9b7e8963adfefb8e48aecf0598fbd1cc27e14ca64256757ab4d9e25102a8"
+metafile = true
+
+[[files]]
+file = "mods/alerta-roja.pw.toml"
+hash = "bcd8b4abd40dbb5f6b1984e0b7273e1591ef44e3b6ff82e8bfe1e5bb0a271887"
 metafile = true
 
 [[files]]
@@ -502,6 +511,11 @@ metafile = true
 [[files]]
 file = "mods/minecraft-cursor.pw.toml"
 hash = "e33eecdf643bb0f6d9401c4b7e8fa84ec5f8c38eefc815256c488fee643b1b34"
+metafile = true
+
+[[files]]
+file = "mods/modefite-item-definition-backport.pw.toml"
+hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
 metafile = true
 
 [[files]]
