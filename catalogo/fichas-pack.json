@@ -131,5 +131,6 @@
 {"s":"fragmentum","c":"piezas","que":"Pieza que necesita Loot Journal. No hace nada por sí sola.","uso":null,"para":"Loot Journal","tecla":null,"cambio":1,"peso":"invisible"},
 {"s":"creativecore","c":"piezas","que":"Pieza que necesita AmbientSounds. No hace nada por sí sola.","uso":null,"para":"AmbientSounds","tecla":null,"cambio":1,"peso":"invisible"},
 {"s":"geckolib","c":"piezas","que":"Pieza que necesita YUNG's Cave Biomes. No hace nada por sí sola.","uso":null,"para":"YUNG's Cave Biomes","tecla":null,"cambio":1,"peso":"invisible"},
-{"s":"kotlin-for-forge","c":"piezas","que":"Pieza que necesita Fzzy Config (la configuración de Subtle Effects). No hace nada por sí sola.","uso":null,"para":"Subtle Effects","tecla":null,"cambio":1,"peso":"invisible"}
+{"s":"kotlin-for-forge","c":"piezas","que":"Pieza que necesita Fzzy Config (la configuración de Subtle Effects). No hace nada por sí sola.","uso":null,"para":"Subtle Effects","tecla":null,"cambio":1,"peso":"invisible"},
+{"s":"chunky","c":"invisibles","que":"Genera el terreno del servidor por adelantado para que explorar no dé lag. Solo va en el servidor.","uso":["No tienes que hacer nada."],"tecla":null,"cambio":1,"peso":"invisible"}
 ]

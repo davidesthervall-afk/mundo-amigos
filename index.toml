@@ -125,6 +125,11 @@ hash = "fcfacd2acbc4c9d3e62406ff7d212412324dd7767a0fd2ff4f58c91ac51c8850"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "68cc51e721e993a8b7a2cbaf45369933b22b07a9c82327ab14757ee10684aa81"
+metafile = true
+
+[[files]]
 file = "mods/cinematic-respawn.pw.toml"
 hash = "113a751e5656406c6af005af410edaec548160941842108c71bdcab1070fd496"
 metafile = true
