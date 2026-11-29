@@ -10,7 +10,7 @@ hash = "b98941f5daf5d6123640246a6846445abbd6f3f36a2bd61a3685e54cc60d3939"
 
 [[files]]
 file = "config/satisfying_buttons-client.toml"
-hash = "4b535082e05b393359adbe11282804356344d524b266d80f74871636a20acde0"
+hash = "75770107a6aa13f612db1e9640874eb931710683c6b00eba4224b3b831074e56"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"

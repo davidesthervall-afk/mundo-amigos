@@ -1,2 +1,2 @@
-# Sin sonidos propios en los botones: los pone ExtraSounds Next
-SoundEnabled = false
+# Sonido al pasar el mouse por los botones (ExtraSounds pone el del clic)
+SoundEnabled = true
