@@ -85,7 +85,6 @@
 {"s":"yungs-cave-biomes","d":"Biomas de cuevas nuevos con estilo vanilla.","c":"explorar","cam":2,"p":"ligero","r":false},
 {"s":"dungeons-and-taverns","d":"Calabozos, tabernas y otras estructuras para encontrar explorando.","c":"explorar","cam":3,"p":"ligero","r":true},
 {"s":"towns-and-towers","d":"Aldeas y puestos de saqueadores nuevos, y hasta barcos.","c":"explorar","cam":2,"p":"ligero","r":false},
-{"s":"ct-overhaul-village","d":"Aldeas renovadas que combinan con cada bioma.","c":"explorar","cam":2,"p":"ligero","r":false},
 {"s":"when-dungeons-arise","d":"Calabozos enormes y peligrosos con jefes.","c":"explorar","cam":4,"p":"medio","r":false},
 {"s":"trek","d":"Muchas estructuras nuevas para descubrir.","c":"explorar","cam":3,"p":"ligero","r":false},
 {"s":"mes-moogs-end-structures","d":"Estructuras nuevas para que el End no se vea vacío.","c":"explorar","cam":2,"p":"ligero","r":false},
