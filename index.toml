@@ -25,6 +25,16 @@ file = "config/satisfying_buttons-client.toml"
 hash = "75770107a6aa13f612db1e9640874eb931710683c6b00eba4224b3b831074e56"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "2dc498bd8a43a8e02fc9d08fe5846ac17f6eabbecbf38ae39aa7b1f23fe100b0"
+metafile = true
+
+[[files]]
+file = "mods/aggroindicator.pw.toml"
+hash = "54fb0188f912394a050b4fc048e567619c5184afb476b81da58b4894bedd75ec"
+metafile = true
+
+[[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "713a9b7e8963adfefb8e48aecf0598fbd1cc27e14ca64256757ab4d9e25102a8"
 metafile = true
@@ -77,6 +87,11 @@ metafile = true
 [[files]]
 file = "mods/better-climbing.pw.toml"
 hash = "a8eb83f5f009bd865dbb42b4988d8be78595190fc295d47ebf5402cece95ceca"
+metafile = true
+
+[[files]]
+file = "mods/better-village-forge.pw.toml"
+hash = "7323c49a0d83153c1be369eb5236c81b6627e9526bc4be97a3c5409c33972279"
 metafile = true
 
 [[files]]
@@ -175,6 +190,16 @@ hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
 metafile = true
 
 [[files]]
+file = "mods/connector.pw.toml"
+hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
@@ -187,6 +212,11 @@ metafile = true
 [[files]]
 file = "mods/creativecore.pw.toml"
 hash = "4e5da1d8f007eb0aa1f555129bbd674d36f2014d6bbdb5798b7588f514073449"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "2484b38bf65c7eceef1902fa2a1c3de97333a18d220dab213390da887c4141ee"
 metafile = true
 
 [[files]]
@@ -350,6 +380,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/immersive-armor-hud.pw.toml"
+hash = "62b5891b0bc5e65014e484ca6acd78a3331a0686501cfdf4d736d9f0b50ea3bc"
+metafile = true
+
+[[files]]
 file = "mods/immersive-hotbar.pw.toml"
 hash = "b82d7496b5f668f0ff37a32fcf2cc3a4f8f3410247fa76b1fb76e7d727b008bd"
 metafile = true
@@ -427,6 +462,11 @@ metafile = true
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "32551cd3db88210863565b772ee47679cbf1eeff163fb93b9ef84a79fa069496"
+metafile = true
+
+[[files]]
+file = "mods/library-ferret-forge.pw.toml"
+hash = "689666152d3eaa187c6fef86829a04f2964d10fb2c7f9db16726ac373f089d30"
 metafile = true
 
 [[files]]
@@ -650,6 +690,11 @@ hash = "667ad48387ba9bb57c0acb5398f991c7db12391a1a04a5e8f0fd0e6e65770804"
 metafile = true
 
 [[files]]
+file = "mods/txnilib.pw.toml"
+hash = "bbf8f2ba1e4bba18c1f61b2f003063052f56dd9951ceae3e227b6cbf9affd29f"
+metafile = true
+
+[[files]]
 file = "mods/village-spawn-point.pw.toml"
 hash = "cb11380be67715dfbf6b9fd28dfefb151c7a43265ba7506d6c3fd0d1b4f3c972"
 metafile = true
@@ -681,7 +726,17 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-api.pw.toml"
-hash = "dde31f05114c72cb2f58e522417487730b872e456f77fdd02c032c9235791f6c"
+hash = "212a16441b218137cd27f9c7f8e5ad7de4d62aa761955bb4d08c7bddaf1e41d4"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts-forge.pw.toml"
+hash = "0a786416dcef1b24033a9c652e1e0fc6c97b77cfdfab3b65d4f3cd87377d3a69"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "e5c942089bd840a39aa6f2ab80bb7e555d2733efc119d59e4e2286ab00a4b8a0"
 metafile = true
 
 [[files]]
@@ -692,4 +747,14 @@ metafile = true
 [[files]]
 file = "mods/yungs-menu-tweaks.pw.toml"
 hash = "a0d823abe0f59e943433820b7564d69cc453aa64b0ca472d242bd92dcb7cb215"
+metafile = true
+
+[[files]]
+file = "resourcepacks/glowing-glints.pw.toml"
+hash = "bc6345d231c94878c60d132d25f16e35de383af217cd5d1a4bc18cf97008da46"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-on-fire.pw.toml"
+hash = "f5bafd1fbb787341af6c231f2a735ff3c44b3b1db076e297ecc5e323703cd7fb"
 metafile = true
