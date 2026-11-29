@@ -1,8 +1,8 @@
 name = "Mundo Bros"
-filename = "mundo-bros-1.0.4.jar"
+filename = "mundo-bros-1.0.5.jar"
 side = "both"
 
 [download]
-url = "https://davidesthervall-afk.github.io/mundo-amigos/archivos/mundo-bros-1.0.4.jar"
+url = "https://davidesthervall-afk.github.io/mundo-amigos/archivos/mundo-bros-1.0.5.jar"
 hash-format = "sha256"
-hash = "b214646e5d0fa30eb30722a93f84cb2bedede5f929b9f5acbc4083f7c9b05c30"
+hash = "913a42af329265b10e6e6a5ca2ee17f0c9122ee2de1e6422e3406dca0c832f0b"

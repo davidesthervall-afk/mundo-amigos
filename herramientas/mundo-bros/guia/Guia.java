@@ -22,7 +22,14 @@ public class Guia {
     static final String ORO = "[#](b8860b)", ROJO = "[#](b3261e)", VERDE = "[#](2e7d32)", AZUL = "[#](1f5fa8)", FIN = "[#]()";
     static String tecla(String k) { return "[#](7a3e0c)**[" + k + "]**" + FIN; }
     static String br(String... lineas) { return String.join("\\\n", lineas); }
-    static String parrafos(String... ps) { return String.join("\\\n\\\n", ps); }
+    static String parrafos(String... ps) {
+        StringBuilder b = new StringBuilder();
+        for (int i = 0; i < ps.length; i++) {
+            if (i > 0) b.append(ps[i].startsWith("- ") ? "\\\n\n" : "\\\n\\\n"); // antes de una lista basta una línea vacía
+            b.append(ps[i]);
+        }
+        return b.toString();
+    }
     static String lista(String... items) { StringBuilder b = new StringBuilder(); for (String i : items) b.append("- ").append(i).append("\n"); return b.append("\n").toString(); }
 
     public static void main(String[] a) throws Exception {
@@ -474,7 +481,7 @@ public class Guia {
         String id = s.replaceAll("[^a-z0-9_]", "_");
         E e = new E(cat, id, nombre, corto(que), ICONOS.getOrDefault(s, cat.equals("bonito") ? "minecraft:painting" : "minecraft:book"), x, y);
         if (padre != null) e.padre(padre);
-        String texto = que + (usos.isEmpty() ? "" : "\\\n\\\n" + ORO + "Cómo se usa" + FIN + "\n" + lista(usos.toArray(new String[0]))) + teclaTxt;
+        String texto = que + (usos.isEmpty() ? "" : "\\\n\\\n" + ORO + "Cómo se usa" + FIN + "\\\n\n" + lista(usos.toArray(new String[0]))) + teclaTxt;
         e.texto(nombre, texto).guardar();
     }
     static String corto(String s) { return s.length() <= 48 ? s : s.substring(0, 45).replaceAll("\\s+\\S*$", "") + "…"; }
