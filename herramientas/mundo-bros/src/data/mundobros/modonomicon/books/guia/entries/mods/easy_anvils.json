@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.easy_anvils.nombre",
+  "x": 14,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:anvil"
+  },
+  "description": "book.mundobros.guia.e.mods.easy_anvils.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.easy_anvils.0.t",
+      "title": "book.mundobros.guia.e.mods.easy_anvils.0.titulo"
+    }
+  ]
+}

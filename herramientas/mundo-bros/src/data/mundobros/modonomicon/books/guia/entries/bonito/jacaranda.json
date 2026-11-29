@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.jacaranda.nombre",
+  "x": 7,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:enchanted_golden_apple"
+  },
+  "description": "book.mundobros.guia.e.bonito.jacaranda.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.jacaranda.0.t",
+      "title": "book.mundobros.guia.e.bonito.jacaranda.0.titulo"
+    }
+  ]
+}

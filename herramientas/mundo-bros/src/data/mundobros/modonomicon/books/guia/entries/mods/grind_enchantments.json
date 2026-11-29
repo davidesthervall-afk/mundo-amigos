@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.grind_enchantments.nombre",
+  "x": 16,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:grindstone"
+  },
+  "description": "book.mundobros.guia.e.mods.grind_enchantments.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.grind_enchantments.0.t",
+      "title": "book.mundobros.guia.e.mods.grind_enchantments.0.titulo"
+    }
+  ]
+}

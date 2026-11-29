@@ -1,0 +1,18 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.intro.nombre",
+  "x": 0,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "description": "book.mundobros.guia.e.bonito.intro.desc",
+  "background_v_index": 1,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.intro.0.t",
+      "title": "book.mundobros.guia.e.bonito.intro.0.titulo"
+    }
+  ]
+}

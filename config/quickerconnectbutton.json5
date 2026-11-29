@@ -3,6 +3,6 @@
   ip: "mundoamigos.exaroton.me",
   port: 25565,
   buttonLocation: "REPLACE_REALMS_BUTTON",
-  text: "Entrar con los amigos",
+  text: "Entrar a Mundo Bros",
   resourcePackBehaviour: "ENABLED"
 }

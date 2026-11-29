@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.immersive_hotbar.nombre",
+  "x": -3,
+  "y": 3,
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "description": "book.mundobros.guia.e.bonito.immersive_hotbar.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.immersive_hotbar.0.t",
+      "title": "book.mundobros.guia.e.bonito.immersive_hotbar.0.titulo"
+    }
+  ]
+}

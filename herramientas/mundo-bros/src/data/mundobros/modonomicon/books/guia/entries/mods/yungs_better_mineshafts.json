@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.yungs_better_mineshafts.nombre",
+  "x": 6,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:rail"
+  },
+  "description": "book.mundobros.guia.e.mods.yungs_better_mineshafts.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.yungs_better_mineshafts.0.t",
+      "title": "book.mundobros.guia.e.mods.yungs_better_mineshafts.0.titulo"
+    }
+  ]
+}

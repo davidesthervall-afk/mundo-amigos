@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.travelers_compass.nombre",
+  "x": 6,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:recovery_compass"
+  },
+  "description": "book.mundobros.guia.e.mods.travelers_compass.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.travelers_compass.0.t",
+      "title": "book.mundobros.guia.e.mods.travelers_compass.0.titulo"
+    }
+  ]
+}

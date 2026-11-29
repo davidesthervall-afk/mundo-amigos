@@ -1,0 +1,20 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.madera.nombre",
+  "x": 0,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:oak_log"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.madera.desc",
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "text": "book.mundobros.guia.e.primeros_pasos.madera.0.t",
+      "item": {
+        "item": "minecraft:oak_log"
+      },
+      "title": "book.mundobros.guia.e.primeros_pasos.madera.0.titulo"
+    }
+  ]
+}

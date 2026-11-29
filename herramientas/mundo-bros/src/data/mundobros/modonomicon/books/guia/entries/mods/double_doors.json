@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.double_doors.nombre",
+  "x": 1,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:oak_door"
+  },
+  "description": "book.mundobros.guia.e.mods.double_doors.desc",
+  "parents": [
+    {
+      "entry": "mods/g_moverse"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.double_doors.0.t",
+      "title": "book.mundobros.guia.e.mods.double_doors.0.titulo"
+    }
+  ]
+}

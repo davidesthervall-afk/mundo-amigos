@@ -1,0 +1,28 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.mesa.nombre",
+  "x": 3,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:crafting_table"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.mesa.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/madera"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:crafting_recipe",
+      "recipe_id_1": "minecraft:crafting_table",
+      "title1": "book.mundobros.guia.e.primeros_pasos.mesa.0.titulo",
+      "text": "book.mundobros.guia.e.primeros_pasos.mesa.0.t"
+    },
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.primeros_pasos.mesa.1.t",
+      "title": "book.mundobros.guia.e.primeros_pasos.mesa.1.titulo"
+    }
+  ]
+}

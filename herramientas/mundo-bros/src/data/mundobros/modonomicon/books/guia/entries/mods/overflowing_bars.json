@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.overflowing_bars.nombre",
+  "x": 24,
+  "y": 13,
+  "icon": {
+    "item": "minecraft:golden_apple"
+  },
+  "description": "book.mundobros.guia.e.mods.overflowing_bars.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.overflowing_bars.0.t",
+      "title": "book.mundobros.guia.e.mods.overflowing_bars.0.titulo"
+    }
+  ]
+}

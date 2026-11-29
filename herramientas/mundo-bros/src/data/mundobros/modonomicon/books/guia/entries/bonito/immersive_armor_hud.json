@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.immersive_armor_hud.nombre",
+  "x": 1,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:iron_chestplate"
+  },
+  "description": "book.mundobros.guia.e.bonito.immersive_armor_hud.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.immersive_armor_hud.0.t",
+      "title": "book.mundobros.guia.e.bonito.immersive_armor_hud.0.titulo"
+    }
+  ]
+}

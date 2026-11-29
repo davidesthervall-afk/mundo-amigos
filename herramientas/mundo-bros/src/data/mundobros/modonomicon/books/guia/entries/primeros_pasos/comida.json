@@ -1,0 +1,22 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.comida.nombre",
+  "x": 9,
+  "y": 2,
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.comida.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/refugio"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.primeros_pasos.comida.0.t",
+      "title": "book.mundobros.guia.e.primeros_pasos.comida.0.titulo"
+    }
+  ]
+}

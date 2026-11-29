@@ -1,0 +1,27 @@
+{
+  "category": "bienvenida",
+  "name": "book.mundobros.guia.e.bienvenida.reglas.nombre",
+  "x": 3,
+  "y": 2,
+  "icon": {
+    "item": "minecraft:writable_book"
+  },
+  "description": "book.mundobros.guia.e.bienvenida.reglas.desc",
+  "parents": [
+    {
+      "entry": "bienvenida/inicio"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bienvenida.reglas.0.t",
+      "title": "book.mundobros.guia.e.bienvenida.reglas.0.titulo"
+    },
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bienvenida.reglas.1.t",
+      "title": "book.mundobros.guia.e.bienvenida.reglas.1.titulo"
+    }
+  ]
+}

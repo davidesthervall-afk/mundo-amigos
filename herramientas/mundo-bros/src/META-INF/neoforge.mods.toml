@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "mundobros"
+version = "1.0.0"
+displayName = "Mundo Bros"
+authors = "Mundo Bros"
+description = '''
+La guía del servidor Mundo Bros (tecla H) y la bienvenida a los jugadores nuevos.
+'''
+
+[[dependencies.mundobros]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mundobros]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mundobros]]
+modId = "modonomicon"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

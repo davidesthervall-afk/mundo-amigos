@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.smarter_farmers_farmers_replant.nombre",
+  "x": 21,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:carrot"
+  },
+  "description": "book.mundobros.guia.e.mods.smarter_farmers_farmers_replant.desc",
+  "parents": [
+    {
+      "entry": "mods/g_minar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.smarter_farmers_farmers_replant.0.t",
+      "title": "book.mundobros.guia.e.mods.smarter_farmers_farmers_replant.0.titulo"
+    }
+  ]
+}

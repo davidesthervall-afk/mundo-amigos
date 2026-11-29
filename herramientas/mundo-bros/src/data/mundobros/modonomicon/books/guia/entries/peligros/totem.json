@@ -1,0 +1,25 @@
+{
+  "category": "peligros",
+  "name": "book.mundobros.guia.e.peligros.totem.nombre",
+  "x": 6,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:totem_of_undying"
+  },
+  "description": "book.mundobros.guia.e.peligros.totem.desc",
+  "parents": [
+    {
+      "entry": "peligros/alerta"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "text": "book.mundobros.guia.e.peligros.totem.0.t",
+      "item": {
+        "item": "minecraft:totem_of_undying"
+      },
+      "title": "book.mundobros.guia.e.peligros.totem.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.better_village.nombre",
+  "x": 4,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:hay_block"
+  },
+  "description": "book.mundobros.guia.e.mods.better_village.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.better_village.0.t",
+      "title": "book.mundobros.guia.e.mods.better_village.0.titulo"
+    }
+  ]
+}

@@ -10,11 +10,11 @@ hash = "bf0073499b7b5f5a7a5e60857868e088a828b96357f4a64db9a56089dbace852"
 
 [[files]]
 file = "config/defaultoptions/extra/servers.dat"
-hash = "6d2d12e92576dbfc1a731fb5e629a801877250e851bd8e0f61d6be3b9f770467"
+hash = "7a144f197fcbedfe6537297bfea4287f0c72b5012db36b54fe8a519d306afd68"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "9a0d481a4e5068b0e6b944222199ebf88789f27b9d593080252d9be5d308a981"
+hash = "361db0972c3929c01b3c5feacf1734f50f98fe300aaf7d7b12b641ed6c9b247e"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -22,7 +22,7 @@ hash = "a2b3149abc661d577caad80cbd927c98186a187933f9dcb25476a3bf7f1dd23c"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"
-hash = "5694a64dc6d6401ef46933a16adb3e5317ddee14731b90ec9cfe01298c6232f6"
+hash = "caba4e27d0cbc04e3f3ac94da79d82f19b284bd903808d72cdea90dc66c39c92"
 
 [[files]]
 file = "config/raised.json"
@@ -541,6 +541,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "895b41750406b96342b8f3e875a4764e96f4450461e663ecf8d7fe7c7f519867"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
 metafile = true
@@ -548,6 +553,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
+file = "mods/mundo-bros.pw.toml"
+hash = "7a07a854d20e530d26a3fd2a4967599a5e1e851ab7c0bcf00cb43f528248cdff"
 metafile = true
 
 [[files]]

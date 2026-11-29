@@ -1,0 +1,18 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.g_explorar.nombre",
+  "x": 5,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "description": "book.mundobros.guia.e.mods.g_explorar.desc",
+  "background_v_index": 1,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.g_explorar.0.t",
+      "title": "book.mundobros.guia.e.mods.g_explorar.0.titulo"
+    }
+  ]
+}

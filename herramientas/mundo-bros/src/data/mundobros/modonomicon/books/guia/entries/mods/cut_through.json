@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.cut_through.nombre",
+  "x": 14,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "description": "book.mundobros.guia.e.mods.cut_through.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.cut_through.0.t",
+      "title": "book.mundobros.guia.e.mods.cut_through.0.titulo"
+    }
+  ]
+}

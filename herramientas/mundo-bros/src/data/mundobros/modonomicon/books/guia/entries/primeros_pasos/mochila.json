@@ -1,0 +1,25 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.mochila.nombre",
+  "x": 15,
+  "y": -3,
+  "icon": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.mochila.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/hierro"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "text": "book.mundobros.guia.e.primeros_pasos.mochila.0.t",
+      "item": {
+        "item": "sophisticatedbackpacks:backpack"
+      },
+      "title": "book.mundobros.guia.e.primeros_pasos.mochila.0.titulo"
+    }
+  ]
+}

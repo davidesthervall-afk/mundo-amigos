@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.sophisticated_backpacks.nombre",
+  "x": 9,
+  "y": 3,
+  "icon": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "description": "book.mundobros.guia.e.mods.sophisticated_backpacks.desc",
+  "parents": [
+    {
+      "entry": "mods/g_inventario"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.sophisticated_backpacks.0.t",
+      "title": "book.mundobros.guia.e.mods.sophisticated_backpacks.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.smooth_gui.nombre",
+  "x": -7,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "description": "book.mundobros.guia.e.bonito.smooth_gui.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.smooth_gui.0.t",
+      "title": "book.mundobros.guia.e.bonito.smooth_gui.0.titulo"
+    }
+  ]
+}

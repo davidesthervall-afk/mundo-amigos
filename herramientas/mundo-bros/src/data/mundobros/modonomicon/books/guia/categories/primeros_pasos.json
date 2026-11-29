@@ -1,0 +1,24 @@
+{
+  "name": "book.mundobros.guia.cat.primeros_pasos",
+  "sort_number": 1,
+  "display_mode": "node",
+  "background_width": 512,
+  "background_height": 512,
+  "max_scroll_x": 420,
+  "max_scroll_y": 200,
+  "background_parallax_layers": [
+    {
+      "background": "mundobros:textures/gui/fondos/pergamino_0.png",
+      "speed": 0.6
+    },
+    {
+      "background": "mundobros:textures/gui/fondos/pergamino_1.png",
+      "speed": 0.85
+    },
+    {
+      "background": "mundobros:textures/gui/fondos/pergamino_2.png",
+      "speed": 1.0,
+      "vanish_zoom": 0.85
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.alerta_roja.nombre",
+  "x": 5,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:redstone_torch"
+  },
+  "description": "book.mundobros.guia.e.bonito.alerta_roja.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.alerta_roja.0.t",
+      "title": "book.mundobros.guia.e.bonito.alerta_roja.0.titulo"
+    }
+  ]
+}

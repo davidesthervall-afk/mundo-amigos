@@ -1,0 +1,22 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.diamante.nombre",
+  "x": 18,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:diamond"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.diamante.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/hierro"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.primeros_pasos.diamante.0.t",
+      "title": "book.mundobros.guia.e.primeros_pasos.diamante.0.titulo"
+    }
+  ]
+}

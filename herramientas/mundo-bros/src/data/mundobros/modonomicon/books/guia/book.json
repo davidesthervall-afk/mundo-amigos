@@ -1,0 +1,51 @@
+{
+  "name": "book.mundobros.guia.book.name",
+  "tooltip": "book.mundobros.guia.book.tooltip",
+  "description": "book.mundobros.guia.book.description",
+  "generate_book_item": false,
+  "custom_book_item": "mundobros:guia",
+  "default_title_color": 7024138,
+  "default_text_color": 2825488,
+  "frame_texture": "mundobros:textures/gui/book_frame.png",
+  "book_text_offset_x": 5,
+  "book_text_offset_width": -5,
+  "turn_page_sound": "minecraft:item.book.page_turn",
+  "allow_open_book_with_invalid_links": true,
+  "display_mode": "node",
+  "top_frame_overlay": {
+    "frame_width": 72,
+    "frame_height": 7,
+    "frame_x_offset": 0,
+    "frame_y_offset": 4,
+    "texture": "mundobros:textures/gui/book_frame_top_overlay.png",
+    "texture_width": 256,
+    "texture_height": 256
+  },
+  "bottom_frame_overlay": {
+    "frame_width": 72,
+    "frame_height": 8,
+    "frame_x_offset": 0,
+    "frame_y_offset": -4,
+    "texture": "mundobros:textures/gui/book_frame_bottom_overlay.png",
+    "texture_width": 256,
+    "texture_height": 256
+  },
+  "left_frame_overlay": {
+    "frame_width": 7,
+    "frame_height": 70,
+    "frame_x_offset": 3,
+    "frame_y_offset": 0,
+    "texture": "mundobros:textures/gui/book_frame_left_overlay.png",
+    "texture_width": 256,
+    "texture_height": 256
+  },
+  "right_frame_overlay": {
+    "frame_width": 8,
+    "frame_height": 70,
+    "frame_x_offset": -4,
+    "frame_y_offset": 0,
+    "texture": "mundobros:textures/gui/book_frame_right_overlay.png",
+    "texture_width": 256,
+    "texture_height": 256
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.natures_compass.nombre",
+  "x": 4,
+  "y": 3,
+  "icon": {
+    "item": "naturescompass:naturescompass"
+  },
+  "description": "book.mundobros.guia.e.mods.natures_compass.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.natures_compass.0.t",
+      "title": "book.mundobros.guia.e.mods.natures_compass.0.titulo"
+    }
+  ]
+}

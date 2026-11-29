@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.controlling.nombre",
+  "x": 26,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:lever"
+  },
+  "description": "book.mundobros.guia.e.mods.controlling.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.controlling.0.t",
+      "title": "book.mundobros.guia.e.mods.controlling.0.titulo"
+    }
+  ]
+}

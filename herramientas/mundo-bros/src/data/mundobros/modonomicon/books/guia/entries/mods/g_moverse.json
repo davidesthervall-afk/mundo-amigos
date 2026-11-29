@@ -1,0 +1,18 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.g_moverse.nombre",
+  "x": 0,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "description": "book.mundobros.guia.e.mods.g_moverse.desc",
+  "background_v_index": 1,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.g_moverse.0.t",
+      "title": "book.mundobros.guia.e.mods.g_moverse.0.titulo"
+    }
+  ]
+}

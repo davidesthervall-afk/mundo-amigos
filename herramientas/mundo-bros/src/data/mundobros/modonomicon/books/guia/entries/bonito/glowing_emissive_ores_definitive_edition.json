@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.glowing_emissive_ores_definitive_edition.nombre",
+  "x": -3,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:diamond_ore"
+  },
+  "description": "book.mundobros.guia.e.bonito.glowing_emissive_ores_definitive_edition.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.glowing_emissive_ores_definitive_edition.0.t",
+      "title": "book.mundobros.guia.e.bonito.glowing_emissive_ores_definitive_edition.0.titulo"
+    }
+  ]
+}

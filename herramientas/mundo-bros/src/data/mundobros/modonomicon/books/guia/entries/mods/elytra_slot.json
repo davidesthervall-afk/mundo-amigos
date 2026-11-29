@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.elytra_slot.nombre",
+  "x": 1,
+  "y": 3,
+  "icon": {
+    "item": "minecraft:elytra"
+  },
+  "description": "book.mundobros.guia.e.mods.elytra_slot.desc",
+  "parents": [
+    {
+      "entry": "mods/g_moverse"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.elytra_slot.0.t",
+      "title": "book.mundobros.guia.e.mods.elytra_slot.0.titulo"
+    }
+  ]
+}

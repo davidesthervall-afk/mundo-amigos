@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.easy_magic.nombre",
+  "x": 16,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:enchanting_table"
+  },
+  "description": "book.mundobros.guia.e.mods.easy_magic.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.easy_magic.0.t",
+      "title": "book.mundobros.guia.e.mods.easy_magic.0.titulo"
+    }
+  ]
+}

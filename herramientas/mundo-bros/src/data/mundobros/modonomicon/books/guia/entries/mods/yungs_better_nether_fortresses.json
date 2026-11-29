@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.yungs_better_nether_fortresses.nombre",
+  "x": 4,
+  "y": 13,
+  "icon": {
+    "item": "minecraft:nether_bricks"
+  },
+  "description": "book.mundobros.guia.e.mods.yungs_better_nether_fortresses.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.yungs_better_nether_fortresses.0.t",
+      "title": "book.mundobros.guia.e.mods.yungs_better_nether_fortresses.0.titulo"
+    }
+  ]
+}

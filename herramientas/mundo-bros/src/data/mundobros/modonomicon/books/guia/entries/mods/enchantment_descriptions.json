@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.enchantment_descriptions.nombre",
+  "x": 24,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:enchanted_book"
+  },
+  "description": "book.mundobros.guia.e.mods.enchantment_descriptions.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.enchantment_descriptions.0.t",
+      "title": "book.mundobros.guia.e.mods.enchantment_descriptions.0.titulo"
+    }
+  ]
+}

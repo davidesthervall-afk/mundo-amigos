@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.sensible_stackables.nombre",
+  "x": 11,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:cobblestone"
+  },
+  "description": "book.mundobros.guia.e.mods.sensible_stackables.desc",
+  "parents": [
+    {
+      "entry": "mods/g_inventario"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.sensible_stackables.0.t",
+      "title": "book.mundobros.guia.e.mods.sensible_stackables.0.titulo"
+    }
+  ]
+}

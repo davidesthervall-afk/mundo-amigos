@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.tool_belt.nombre",
+  "x": 16,
+  "y": 7,
+  "icon": {
+    "item": "toolbelt:belt"
+  },
+  "description": "book.mundobros.guia.e.mods.tool_belt.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.tool_belt.0.t",
+      "title": "book.mundobros.guia.e.mods.tool_belt.0.titulo"
+    }
+  ]
+}

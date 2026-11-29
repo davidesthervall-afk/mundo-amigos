@@ -1,0 +1,22 @@
+{
+  "category": "peligros",
+  "name": "book.mundobros.guia.e.peligros.morir.nombre",
+  "x": 3,
+  "y": 2,
+  "icon": {
+    "item": "minecraft:skeleton_skull"
+  },
+  "description": "book.mundobros.guia.e.peligros.morir.desc",
+  "parents": [
+    {
+      "entry": "peligros/alerta"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.peligros.morir.0.t",
+      "title": "book.mundobros.guia.e.peligros.morir.0.titulo"
+    }
+  ]
+}

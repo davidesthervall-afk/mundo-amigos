@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.iron_furnaces.nombre",
+  "x": 14,
+  "y": 3,
+  "icon": {
+    "item": "ironfurnaces:iron_furnace"
+  },
+  "description": "book.mundobros.guia.e.mods.iron_furnaces.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.iron_furnaces.0.t",
+      "title": "book.mundobros.guia.e.mods.iron_furnaces.0.titulo"
+    }
+  ]
+}

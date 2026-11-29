@@ -1,0 +1,24 @@
+{
+  "category": "bienvenida",
+  "name": "book.mundobros.guia.e.bienvenida.inicio.nombre",
+  "x": 0,
+  "y": 0,
+  "icon": {
+    "item": "mundobros:guia"
+  },
+  "description": "book.mundobros.guia.e.bienvenida.inicio.desc",
+  "pages": [
+    {
+      "type": "modonomicon:image",
+      "border": true,
+      "images": [
+        "mundobros:textures/gui/imagenes/portada.png"
+      ]
+    },
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bienvenida.inicio.1.t",
+      "title": "book.mundobros.guia.e.bienvenida.inicio.1.titulo"
+    }
+  ]
+}

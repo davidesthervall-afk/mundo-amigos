@@ -14,11 +14,12 @@
 #   servidor.ps1 Bajar -Ruta x -Local y   Descarga un archivo del servidor
 #   servidor.ps1 Poner -Ruta x -Local y   Sube un archivo al servidor
 #   servidor.ps1 Lista -Ruta ops [-Texto "nombre"]   Muestra o agrega a una lista (ops, whitelist)
+#   servidor.ps1 Motd [-Texto "..."]     Muestra o cambia el mensaje de la lista de servidores (acepta códigos §)
 #
 # La clave nunca se guarda en GitHub: vive cifrada en %LOCALAPPDATA%\MundoAmigos.
 param(
     [Parameter(Mandatory = $true, Position = 0)]
-    [ValidateSet('Clave', 'Software', 'Crear', 'Estado', 'Ram', 'Subir', 'Encender', 'Apagar', 'Comando', 'Log', 'Propiedades', 'Listar', 'Bajar', 'Poner', 'Lista')]
+    [ValidateSet('Clave', 'Software', 'Crear', 'Estado', 'Ram', 'Subir', 'Encender', 'Apagar', 'Comando', 'Log', 'Propiedades', 'Listar', 'Bajar', 'Poner', 'Lista', 'Motd')]
     [string]$Accion,
     [string]$Texto,
     [string]$Ruta,
@@ -109,6 +110,11 @@ switch ($Accion) {
     }
     'Encender' { $id = Get-ServidorId; Invoke-Api POST "servers/$id/start/" @{ useOwnCredits = $true } | Out-Null; Write-Host 'Encendiendo…' -ForegroundColor Green }
     'Apagar' { $id = Get-ServidorId; Invoke-Api GET "servers/$id/stop/" | Out-Null; Write-Host 'Apagando…' -ForegroundColor Green }
+    'Motd' {
+        $id = Get-ServidorId
+        if ($Texto) { Invoke-Api POST "servers/$id/options/motd/" @{ motd = $Texto } | Out-Null }
+        (Invoke-Api GET "servers/$id/options/motd/").motd
+    }
     'Comando' {
         if (-not $Texto) { throw 'Falta -Texto "comando"' }
         $id = Get-ServidorId; Invoke-Api POST "servers/$id/command/" @{ command = $Texto } | Out-Null; Write-Host "Enviado: $Texto" -ForegroundColor Green

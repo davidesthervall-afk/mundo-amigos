@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.ambientsounds.nombre",
+  "x": -7,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:jukebox"
+  },
+  "description": "book.mundobros.guia.e.bonito.ambientsounds.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.ambientsounds.0.t",
+      "title": "book.mundobros.guia.e.bonito.ambientsounds.0.titulo"
+    }
+  ]
+}

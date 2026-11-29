@@ -1,0 +1,24 @@
+{
+  "name": "book.mundobros.guia.cat.bonito",
+  "sort_number": 4,
+  "display_mode": "node",
+  "background_width": 512,
+  "background_height": 512,
+  "max_scroll_x": 360,
+  "max_scroll_y": 220,
+  "background_parallax_layers": [
+    {
+      "background": "mundobros:textures/gui/fondos/cosmos_0.png",
+      "speed": 0.45
+    },
+    {
+      "background": "mundobros:textures/gui/fondos/cosmos_1.png",
+      "speed": 0.8
+    },
+    {
+      "background": "mundobros:textures/gui/fondos/cosmos_2.png",
+      "speed": 1.2,
+      "vanish_zoom": 0.85
+    }
+  ]
+}

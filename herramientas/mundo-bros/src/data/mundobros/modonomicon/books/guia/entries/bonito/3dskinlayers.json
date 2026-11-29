@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.3dskinlayers.nombre",
+  "x": -3,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:leather_chestplate"
+  },
+  "description": "book.mundobros.guia.e.bonito.3dskinlayers.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.3dskinlayers.0.t",
+      "title": "book.mundobros.guia.e.bonito.3dskinlayers.0.titulo"
+    }
+  ]
+}

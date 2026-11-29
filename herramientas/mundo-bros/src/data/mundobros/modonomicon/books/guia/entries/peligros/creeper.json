@@ -1,0 +1,24 @@
+{
+  "category": "peligros",
+  "name": "book.mundobros.guia.e.peligros.creeper.nombre",
+  "x": -3,
+  "y": 2,
+  "icon": {
+    "item": "minecraft:creeper_head"
+  },
+  "description": "book.mundobros.guia.e.peligros.creeper.desc",
+  "parents": [
+    {
+      "entry": "peligros/alerta"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:entity",
+      "entity_id": "minecraft:creeper",
+      "scale": 0.9,
+      "text": "book.mundobros.guia.e.peligros.creeper.0.t",
+      "name": "book.mundobros.guia.e.peligros.creeper.0.nombre"
+    }
+  ]
+}

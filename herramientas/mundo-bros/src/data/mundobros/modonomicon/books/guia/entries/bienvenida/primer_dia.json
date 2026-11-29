@@ -1,0 +1,16 @@
+{
+  "category": "bienvenida",
+  "name": "book.mundobros.guia.e.bienvenida.primer_dia.nombre",
+  "x": 3,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:wooden_axe"
+  },
+  "description": "book.mundobros.guia.e.bienvenida.primer_dia.desc",
+  "parents": [
+    {
+      "entry": "bienvenida/reglas"
+    }
+  ],
+  "category_to_open": "primeros_pasos"
+}

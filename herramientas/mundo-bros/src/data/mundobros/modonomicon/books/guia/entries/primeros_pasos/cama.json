@@ -1,0 +1,25 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.cama.nombre",
+  "x": 9,
+  "y": -2,
+  "icon": {
+    "item": "minecraft:red_bed"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.cama.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/refugio"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "text": "book.mundobros.guia.e.primeros_pasos.cama.0.t",
+      "item": {
+        "item": "minecraft:red_bed"
+      },
+      "title": "book.mundobros.guia.e.primeros_pasos.cama.0.titulo"
+    }
+  ]
+}

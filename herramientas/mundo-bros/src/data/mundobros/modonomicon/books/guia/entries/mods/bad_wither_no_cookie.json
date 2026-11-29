@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.bad_wither_no_cookie.nombre",
+  "x": 24,
+  "y": 15,
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "description": "book.mundobros.guia.e.mods.bad_wither_no_cookie.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.bad_wither_no_cookie.0.t",
+      "title": "book.mundobros.guia.e.mods.bad_wither_no_cookie.0.titulo"
+    }
+  ]
+}

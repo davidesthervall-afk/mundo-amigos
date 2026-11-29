@@ -1,0 +1,27 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.end.nombre",
+  "x": 24,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.end.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/encantar"
+    },
+    {
+      "entry": "primeros_pasos/nether"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:entity",
+      "entity_id": "minecraft:ender_dragon",
+      "scale": 0.12,
+      "text": "book.mundobros.guia.e.primeros_pasos.end.0.t",
+      "name": "book.mundobros.guia.e.primeros_pasos.end.0.nombre"
+    }
+  ]
+}

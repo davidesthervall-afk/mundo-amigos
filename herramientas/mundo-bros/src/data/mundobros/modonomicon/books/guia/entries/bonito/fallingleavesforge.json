@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.fallingleavesforge.nombre",
+  "x": 5,
+  "y": 3,
+  "icon": {
+    "item": "minecraft:oak_leaves"
+  },
+  "description": "book.mundobros.guia.e.bonito.fallingleavesforge.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.fallingleavesforge.0.t",
+      "title": "book.mundobros.guia.e.bonito.fallingleavesforge.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.infinite_trading.nombre",
+  "x": 19,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "description": "book.mundobros.guia.e.mods.infinite_trading.desc",
+  "parents": [
+    {
+      "entry": "mods/g_minar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.infinite_trading.0.t",
+      "title": "book.mundobros.guia.e.mods.infinite_trading.0.titulo"
+    }
+  ]
+}

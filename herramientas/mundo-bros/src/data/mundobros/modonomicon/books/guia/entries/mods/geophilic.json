@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.geophilic.nombre",
+  "x": 4,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:oak_sapling"
+  },
+  "description": "book.mundobros.guia.e.mods.geophilic.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.geophilic.0.t",
+      "title": "book.mundobros.guia.e.mods.geophilic.0.titulo"
+    }
+  ]
+}

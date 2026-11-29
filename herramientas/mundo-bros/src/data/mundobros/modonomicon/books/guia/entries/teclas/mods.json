@@ -1,0 +1,30 @@
+{
+  "category": "teclas",
+  "name": "book.mundobros.guia.e.teclas.mods.nombre",
+  "x": 6,
+  "y": 0,
+  "icon": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "description": "book.mundobros.guia.e.teclas.mods.desc",
+  "parents": [
+    {
+      "entry": "teclas/inventario"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:image",
+      "border": true,
+      "images": [
+        "mundobros:textures/gui/imagenes/teclas_mods.png"
+      ],
+      "title": "book.mundobros.guia.e.teclas.mods.0.titulo"
+    },
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.teclas.mods.1.t",
+      "title": "book.mundobros.guia.e.teclas.mods.1.titulo"
+    }
+  ]
+}

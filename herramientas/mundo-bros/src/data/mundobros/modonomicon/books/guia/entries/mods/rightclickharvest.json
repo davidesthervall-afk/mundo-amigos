@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.rightclickharvest.nombre",
+  "x": 21,
+  "y": 3,
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "description": "book.mundobros.guia.e.mods.rightclickharvest.desc",
+  "parents": [
+    {
+      "entry": "mods/g_minar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.rightclickharvest.0.t",
+      "title": "book.mundobros.guia.e.mods.rightclickharvest.0.titulo"
+    }
+  ]
+}

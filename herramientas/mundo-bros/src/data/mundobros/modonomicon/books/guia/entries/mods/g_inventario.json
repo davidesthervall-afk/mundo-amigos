@@ -1,0 +1,18 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.g_inventario.nombre",
+  "x": 10,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "description": "book.mundobros.guia.e.mods.g_inventario.desc",
+  "background_v_index": 1,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.g_inventario.0.t",
+      "title": "book.mundobros.guia.e.mods.g_inventario.0.titulo"
+    }
+  ]
+}

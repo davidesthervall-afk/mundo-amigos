@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.fwa.nombre",
+  "x": 5,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "description": "book.mundobros.guia.e.bonito.fwa.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.fwa.0.t",
+      "title": "book.mundobros.guia.e.bonito.fwa.0.titulo"
+    }
+  ]
+}

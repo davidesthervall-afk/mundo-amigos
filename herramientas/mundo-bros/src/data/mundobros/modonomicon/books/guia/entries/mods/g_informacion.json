@@ -1,0 +1,18 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.g_informacion.nombre",
+  "x": 25,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:knowledge_book"
+  },
+  "description": "book.mundobros.guia.e.mods.g_informacion.desc",
+  "background_v_index": 1,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.g_informacion.0.t",
+      "title": "book.mundobros.guia.e.mods.g_informacion.0.titulo"
+    }
+  ]
+}

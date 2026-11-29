@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.lootr.nombre",
+  "x": 6,
+  "y": 5,
+  "icon": {
+    "item": "lootr:lootr_chest"
+  },
+  "description": "book.mundobros.guia.e.mods.lootr.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.lootr.0.t",
+      "title": "book.mundobros.guia.e.mods.lootr.0.titulo"
+    }
+  ]
+}

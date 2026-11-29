@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.enhanced_boss_bars_mod.nombre",
+  "x": 7,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:dragon_head"
+  },
+  "description": "book.mundobros.guia.e.bonito.enhanced_boss_bars_mod.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.enhanced_boss_bars_mod.0.t",
+      "title": "book.mundobros.guia.e.bonito.enhanced_boss_bars_mod.0.titulo"
+    }
+  ]
+}

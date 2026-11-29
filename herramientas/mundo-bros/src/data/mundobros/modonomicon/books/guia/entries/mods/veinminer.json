@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.veinminer.nombre",
+  "x": 19,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "description": "book.mundobros.guia.e.mods.veinminer.desc",
+  "parents": [
+    {
+      "entry": "mods/g_minar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.veinminer.0.t",
+      "title": "book.mundobros.guia.e.mods.veinminer.0.titulo"
+    }
+  ]
+}

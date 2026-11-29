@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.artifacts.nombre",
+  "x": 14,
+  "y": 7,
+  "icon": {
+    "item": "artifacts:night_vision_goggles"
+  },
+  "description": "book.mundobros.guia.e.mods.artifacts.desc",
+  "parents": [
+    {
+      "entry": "mods/g_herramientas"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.artifacts.0.t",
+      "title": "book.mundobros.guia.e.mods.artifacts.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.comforts.nombre",
+  "x": 4,
+  "y": 5,
+  "icon": {
+    "item": "comforts:sleeping_bag_red"
+  },
+  "description": "book.mundobros.guia.e.mods.comforts.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.comforts.0.t",
+      "title": "book.mundobros.guia.e.mods.comforts.0.titulo"
+    }
+  ]
+}

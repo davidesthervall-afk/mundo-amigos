@@ -1,0 +1,22 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.encantar.nombre",
+  "x": 21,
+  "y": -2,
+  "icon": {
+    "item": "minecraft:enchanting_table"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.encantar.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/diamante"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.primeros_pasos.encantar.0.t",
+      "title": "book.mundobros.guia.e.primeros_pasos.encantar.0.titulo"
+    }
+  ]
+}

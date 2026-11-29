@@ -1,0 +1,18 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.g_minar.nombre",
+  "x": 20,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "description": "book.mundobros.guia.e.mods.g_minar.desc",
+  "background_v_index": 1,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.g_minar.0.t",
+      "title": "book.mundobros.guia.e.mods.g_minar.0.titulo"
+    }
+  ]
+}

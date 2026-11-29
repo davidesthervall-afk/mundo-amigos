@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.villager_death_messages.nombre",
+  "x": 26,
+  "y": 13,
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "description": "book.mundobros.guia.e.mods.villager_death_messages.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.villager_death_messages.0.t",
+      "title": "book.mundobros.guia.e.mods.villager_death_messages.0.titulo"
+    }
+  ]
+}

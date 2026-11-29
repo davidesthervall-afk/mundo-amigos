@@ -1,0 +1,22 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.hierro.nombre",
+  "x": 15,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:iron_ingot"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.hierro.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/piedra"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.primeros_pasos.hierro.0.t",
+      "title": "book.mundobros.guia.e.primeros_pasos.hierro.0.titulo"
+    }
+  ]
+}

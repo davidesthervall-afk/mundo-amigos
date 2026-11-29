@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.appleskin.nombre",
+  "x": 26,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:golden_apple"
+  },
+  "description": "book.mundobros.guia.e.mods.appleskin.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.appleskin.0.t",
+      "title": "book.mundobros.guia.e.mods.appleskin.0.titulo"
+    }
+  ]
+}

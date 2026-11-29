@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.shulkerboxtooltip.nombre",
+  "x": 9,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:shulker_box"
+  },
+  "description": "book.mundobros.guia.e.mods.shulkerboxtooltip.desc",
+  "parents": [
+    {
+      "entry": "mods/g_inventario"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.shulkerboxtooltip.0.t",
+      "title": "book.mundobros.guia.e.mods.shulkerboxtooltip.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.bettergrassify.nombre",
+  "x": -1,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:grass_block"
+  },
+  "description": "book.mundobros.guia.e.bonito.bettergrassify.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.bettergrassify.0.t",
+      "title": "book.mundobros.guia.e.bonito.bettergrassify.0.titulo"
+    }
+  ]
+}

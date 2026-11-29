@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.jade.nombre",
+  "x": 26,
+  "y": 3,
+  "icon": {
+    "item": "minecraft:spyglass"
+  },
+  "description": "book.mundobros.guia.e.mods.jade.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.jade.0.t",
+      "title": "book.mundobros.guia.e.mods.jade.0.titulo"
+    }
+  ]
+}

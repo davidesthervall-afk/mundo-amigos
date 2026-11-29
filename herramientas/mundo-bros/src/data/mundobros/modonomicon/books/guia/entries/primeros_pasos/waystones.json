@@ -1,0 +1,25 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.waystones.nombre",
+  "x": 18,
+  "y": -3,
+  "icon": {
+    "item": "waystones:waystone"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.waystones.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/mochila"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "text": "book.mundobros.guia.e.primeros_pasos.waystones.0.t",
+      "item": {
+        "item": "waystones:waystone"
+      },
+      "title": "book.mundobros.guia.e.primeros_pasos.waystones.0.titulo"
+    }
+  ]
+}

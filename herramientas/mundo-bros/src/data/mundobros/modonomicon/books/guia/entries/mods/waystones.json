@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.waystones.nombre",
+  "x": -1,
+  "y": 3,
+  "icon": {
+    "item": "waystones:waystone"
+  },
+  "description": "book.mundobros.guia.e.mods.waystones.desc",
+  "parents": [
+    {
+      "entry": "mods/g_moverse"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.waystones.0.t",
+      "title": "book.mundobros.guia.e.mods.waystones.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "bienvenida",
+  "name": "book.mundobros.guia.e.bienvenida.kit.nombre",
+  "x": 0,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:wooden_pickaxe"
+  },
+  "description": "book.mundobros.guia.e.bienvenida.kit.desc",
+  "parents": [
+    {
+      "entry": "bienvenida/servidor"
+    },
+    {
+      "entry": "bienvenida/primer_dia"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bienvenida.kit.0.t",
+      "title": "book.mundobros.guia.e.bienvenida.kit.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "bienvenida",
+  "name": "book.mundobros.guia.e.bienvenida.servidor.nombre",
+  "x": -3,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "description": "book.mundobros.guia.e.bienvenida.servidor.desc",
+  "parents": [
+    {
+      "entry": "bienvenida/como_usar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bienvenida.servidor.0.t",
+      "title": "book.mundobros.guia.e.bienvenida.servidor.0.titulo"
+    },
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bienvenida.servidor.1.t",
+      "title": "book.mundobros.guia.e.bienvenida.servidor.1.titulo"
+    }
+  ]
+}

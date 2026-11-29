@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.chat_heads.nombre",
+  "x": 24,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:player_head"
+  },
+  "description": "book.mundobros.guia.e.mods.chat_heads.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.chat_heads.0.t",
+      "title": "book.mundobros.guia.e.mods.chat_heads.0.titulo"
+    }
+  ]
+}

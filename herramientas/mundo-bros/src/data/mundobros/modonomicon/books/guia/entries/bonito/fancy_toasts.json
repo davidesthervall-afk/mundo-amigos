@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.fancy_toasts.nombre",
+  "x": -7,
+  "y": 11,
+  "icon": {
+    "item": "minecraft:goat_horn"
+  },
+  "description": "book.mundobros.guia.e.bonito.fancy_toasts.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.fancy_toasts.0.t",
+      "title": "book.mundobros.guia.e.bonito.fancy_toasts.0.titulo"
+    }
+  ]
+}

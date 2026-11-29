@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.carry_on.nombre",
+  "x": 9,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "description": "book.mundobros.guia.e.mods.carry_on.desc",
+  "parents": [
+    {
+      "entry": "mods/g_inventario"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.carry_on.0.t",
+      "title": "book.mundobros.guia.e.mods.carry_on.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.iris.nombre",
+  "x": -7,
+  "y": 3,
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "description": "book.mundobros.guia.e.bonito.iris.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.iris.0.t",
+      "title": "book.mundobros.guia.e.bonito.iris.0.titulo"
+    }
+  ]
+}

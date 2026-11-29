@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.village_spawn_point.nombre",
+  "x": 4,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "description": "book.mundobros.guia.e.mods.village_spawn_point.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.village_spawn_point.0.t",
+      "title": "book.mundobros.guia.e.mods.village_spawn_point.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.leaves_be_gone.nombre",
+  "x": 19,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:oak_leaves"
+  },
+  "description": "book.mundobros.guia.e.mods.leaves_be_gone.desc",
+  "parents": [
+    {
+      "entry": "mods/g_minar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.leaves_be_gone.0.t",
+      "title": "book.mundobros.guia.e.mods.leaves_be_gone.0.titulo"
+    }
+  ]
+}

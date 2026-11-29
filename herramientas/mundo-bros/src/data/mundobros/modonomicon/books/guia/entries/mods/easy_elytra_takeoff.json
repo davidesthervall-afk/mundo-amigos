@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.easy_elytra_takeoff.nombre",
+  "x": -1,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:firework_rocket"
+  },
+  "description": "book.mundobros.guia.e.mods.easy_elytra_takeoff.desc",
+  "parents": [
+    {
+      "entry": "mods/g_moverse"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.easy_elytra_takeoff.0.t",
+      "title": "book.mundobros.guia.e.mods.easy_elytra_takeoff.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.modelfix.nombre",
+  "x": 3,
+  "y": 5,
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "description": "book.mundobros.guia.e.bonito.modelfix.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.modelfix.0.t",
+      "title": "book.mundobros.guia.e.bonito.modelfix.0.titulo"
+    }
+  ]
+}

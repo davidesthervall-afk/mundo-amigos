@@ -1,0 +1,24 @@
+{
+  "name": "book.mundobros.guia.cat.mods",
+  "sort_number": 3,
+  "display_mode": "node",
+  "background_width": 512,
+  "background_height": 512,
+  "max_scroll_x": 520,
+  "max_scroll_y": 260,
+  "background_parallax_layers": [
+    {
+      "background": "mundobros:textures/gui/fondos/aurora_0.png",
+      "speed": 0.5
+    },
+    {
+      "background": "mundobros:textures/gui/fondos/aurora_1.png",
+      "speed": 0.8
+    },
+    {
+      "background": "mundobros:textures/gui/fondos/aurora_2.png",
+      "speed": 1.15,
+      "vanish_zoom": 0.85
+    }
+  ]
+}

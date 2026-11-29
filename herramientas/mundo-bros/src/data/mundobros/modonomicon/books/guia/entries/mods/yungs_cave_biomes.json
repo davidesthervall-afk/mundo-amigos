@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.yungs_cave_biomes.nombre",
+  "x": 6,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:pointed_dripstone"
+  },
+  "description": "book.mundobros.guia.e.mods.yungs_cave_biomes.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.yungs_cave_biomes.0.t",
+      "title": "book.mundobros.guia.e.mods.yungs_cave_biomes.0.titulo"
+    }
+  ]
+}

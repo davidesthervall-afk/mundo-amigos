@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.quicker_connect_button.nombre",
+  "x": -1,
+  "y": 9,
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "description": "book.mundobros.guia.e.mods.quicker_connect_button.desc",
+  "parents": [
+    {
+      "entry": "mods/g_moverse"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.quicker_connect_button.0.t",
+      "title": "book.mundobros.guia.e.mods.quicker_connect_button.0.titulo"
+    }
+  ]
+}

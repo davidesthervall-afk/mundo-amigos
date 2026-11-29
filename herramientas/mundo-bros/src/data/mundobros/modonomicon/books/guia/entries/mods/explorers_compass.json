@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.explorers_compass.nombre",
+  "x": 6,
+  "y": 3,
+  "icon": {
+    "item": "explorerscompass:explorerscompass"
+  },
+  "description": "book.mundobros.guia.e.mods.explorers_compass.desc",
+  "parents": [
+    {
+      "entry": "mods/g_explorar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.explorers_compass.0.t",
+      "title": "book.mundobros.guia.e.mods.explorers_compass.0.titulo"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "category": "peligros",
+  "name": "book.mundobros.guia.e.peligros.alerta.nombre",
+  "x": 0,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:redstone_torch"
+  },
+  "description": "book.mundobros.guia.e.peligros.alerta.desc",
+  "pages": [
+    {
+      "type": "modonomicon:entity",
+      "entity_id": "minecraft:zombie",
+      "scale": 0.9,
+      "text": "book.mundobros.guia.e.peligros.alerta.0.t",
+      "name": "book.mundobros.guia.e.peligros.alerta.0.nombre"
+    }
+  ]
+}

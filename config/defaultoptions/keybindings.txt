@@ -51,8 +51,8 @@ key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c:
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown:
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown:
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown:
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown:
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown:
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown:
 key_key.carry.desc:key.keyboard.unknown:
 key_key.corpse.death_history:key.keyboard.j:
@@ -114,3 +114,6 @@ key_iris.keybind.reload:key.keyboard.unknown:
 key_justzoom.keybinds.keybind.open_options:key.keyboard.unknown:
 key_key.geo_mod.open_config:key.keyboard.unknown:
 key_key.raised.options:key.keyboard.unknown:
+key_key.mundobros.guia:key.keyboard.h:
+key_treechop.key.open_settings_overlay:key.keyboard.unknown:
+key_justzoom.keybinds.keybind.zoom:key.keyboard.z:

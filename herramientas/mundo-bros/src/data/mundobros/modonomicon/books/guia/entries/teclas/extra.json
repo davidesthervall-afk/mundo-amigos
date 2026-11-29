@@ -1,0 +1,30 @@
+{
+  "category": "teclas",
+  "name": "book.mundobros.guia.e.teclas.extra.nombre",
+  "x": 9,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:spyglass"
+  },
+  "description": "book.mundobros.guia.e.teclas.extra.desc",
+  "parents": [
+    {
+      "entry": "teclas/mods"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:image",
+      "border": true,
+      "images": [
+        "mundobros:textures/gui/imagenes/teclas_extra.png"
+      ],
+      "title": "book.mundobros.guia.e.teclas.extra.0.titulo"
+    },
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.teclas.extra.1.t",
+      "title": "book.mundobros.guia.e.teclas.extra.1.titulo"
+    }
+  ]
+}

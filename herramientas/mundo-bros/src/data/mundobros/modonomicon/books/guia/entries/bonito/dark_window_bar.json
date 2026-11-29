@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.dark_window_bar.nombre",
+  "x": 5,
+  "y": 7,
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "description": "book.mundobros.guia.e.bonito.dark_window_bar.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.dark_window_bar.0.t",
+      "title": "book.mundobros.guia.e.bonito.dark_window_bar.0.titulo"
+    }
+  ]
+}

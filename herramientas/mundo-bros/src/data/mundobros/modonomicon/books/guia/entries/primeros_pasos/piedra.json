@@ -1,0 +1,25 @@
+{
+  "category": "primeros_pasos",
+  "name": "book.mundobros.guia.e.primeros_pasos.piedra.nombre",
+  "x": 12,
+  "y": 0,
+  "icon": {
+    "item": "minecraft:stone_pickaxe"
+  },
+  "description": "book.mundobros.guia.e.primeros_pasos.piedra.desc",
+  "parents": [
+    {
+      "entry": "primeros_pasos/cama"
+    },
+    {
+      "entry": "primeros_pasos/comida"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.primeros_pasos.piedra.0.t",
+      "title": "book.mundobros.guia.e.primeros_pasos.piedra.0.titulo"
+    }
+  ]
+}
