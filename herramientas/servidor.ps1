@@ -6,12 +6,17 @@
 #   servidor.ps1 Estado                   Muestra dirección, estado, RAM y jugadores
 #   servidor.ps1 Ram -Gb 6                Cambia la RAM
 #   servidor.ps1 Subir                    Deja los mods y configs del servidor igual que el pack publicado
+#   servidor.ps1 Encender / Apagar        Enciende o apaga el servidor
+#   servidor.ps1 Comando -Texto "..."     Manda un comando a la consola (sin la barra /)
+#   servidor.ps1 Log [-Lineas 40]         Muestra las últimas líneas de la consola
 #
 # La clave nunca se guarda en GitHub: vive cifrada en %LOCALAPPDATA%\MundoAmigos.
 param(
     [Parameter(Mandatory = $true, Position = 0)]
-    [ValidateSet('Clave', 'Software', 'Crear', 'Estado', 'Ram', 'Subir')]
+    [ValidateSet('Clave', 'Software', 'Crear', 'Estado', 'Ram', 'Subir', 'Encender', 'Apagar', 'Comando', 'Log')]
     [string]$Accion,
+    [string]$Texto,
+    [int]$Lineas = 40,
     [string]$Software,
     [int]$Gb = 6,
     [string]$Nombre = 'mundoamigos',
@@ -94,6 +99,16 @@ switch ($Accion) {
         Write-Host "Software:  $($s.software.name) $($s.software.version)"
         Write-Host "RAM:       $($ram.ram) GB"
         Write-Host "Jugadores: $($s.players.count)/$($s.players.max) $((@($s.players.list) -join ', '))"
+    }
+    'Encender' { $id = Get-ServidorId; Invoke-Api POST "servers/$id/start/" @{ useOwnCredits = $true } | Out-Null; Write-Host 'Encendiendo…' -ForegroundColor Green }
+    'Apagar' { $id = Get-ServidorId; Invoke-Api GET "servers/$id/stop/" | Out-Null; Write-Host 'Apagando…' -ForegroundColor Green }
+    'Comando' {
+        if (-not $Texto) { throw 'Falta -Texto "comando"' }
+        $id = Get-ServidorId; Invoke-Api POST "servers/$id/command/" @{ command = $Texto } | Out-Null; Write-Host "Enviado: $Texto" -ForegroundColor Green
+    }
+    'Log' {
+        $id = Get-ServidorId; $l = Invoke-Api GET "servers/$id/logs/"
+        ([string]$l.content -split "`n" | Select-Object -Last $Lineas) -join "`n"
     }
     'Ram' {
         $id = Get-ServidorId
