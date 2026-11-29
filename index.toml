@@ -1,8 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/defaultoptions/extra/config/particular-common.toml"
+hash = "bf0073499b7b5f5a7a5e60857868e088a828b96357f4a64db9a56089dbace852"
+
+[[files]]
+file = "config/defaultoptions/extra/servers.dat"
+hash = "6d2d12e92576dbfc1a731fb5e629a801877250e851bd8e0f61d6be3b9f770467"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "c4835ff339d4bd5c7a22c42ec29be481a0cebc8136fc389194214054dadff08d"
+
+[[files]]
+file = "config/defaultoptions/options.txt"
+hash = "6d01e2b67ac5eb4c4739b439809013b28059d6255e2eef3cf696f1c918571c10"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"

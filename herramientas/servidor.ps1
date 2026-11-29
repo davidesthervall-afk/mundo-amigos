@@ -9,13 +9,20 @@
 #   servidor.ps1 Encender / Apagar        Enciende o apaga el servidor
 #   servidor.ps1 Comando -Texto "..."     Manda un comando a la consola (sin la barra /)
 #   servidor.ps1 Log [-Lineas 40]         Muestra las últimas líneas de la consola
+#   servidor.ps1 Propiedades [-Texto '{"clave":"valor"}']   Muestra o cambia server.properties
+#   servidor.ps1 Listar -Ruta config      Lista una carpeta del servidor
+#   servidor.ps1 Bajar -Ruta x -Local y   Descarga un archivo del servidor
+#   servidor.ps1 Poner -Ruta x -Local y   Sube un archivo al servidor
+#   servidor.ps1 Lista -Ruta ops [-Texto "nombre"]   Muestra o agrega a una lista (ops, whitelist)
 #
 # La clave nunca se guarda en GitHub: vive cifrada en %LOCALAPPDATA%\MundoAmigos.
 param(
     [Parameter(Mandatory = $true, Position = 0)]
-    [ValidateSet('Clave', 'Software', 'Crear', 'Estado', 'Ram', 'Subir', 'Encender', 'Apagar', 'Comando', 'Log')]
+    [ValidateSet('Clave', 'Software', 'Crear', 'Estado', 'Ram', 'Subir', 'Encender', 'Apagar', 'Comando', 'Log', 'Propiedades', 'Listar', 'Bajar', 'Poner', 'Lista')]
     [string]$Accion,
     [string]$Texto,
+    [string]$Ruta,
+    [string]$Local,
     [int]$Lineas = 40,
     [string]$Software,
     [int]$Gb = 6,
@@ -110,6 +117,19 @@ switch ($Accion) {
         $id = Get-ServidorId; $l = Invoke-Api GET "servers/$id/logs/"
         ([string]$l.content -split "`n" | Select-Object -Last $Lineas) -join "`n"
     }
+    'Propiedades' {
+        $id = Get-ServidorId
+        if ($Texto) { Invoke-Api POST "servers/$id/files/config/server.properties/" ($Texto | ConvertFrom-Json) | Out-Null; Write-Host 'server.properties actualizado' -ForegroundColor Green }
+        Invoke-Api GET "servers/$id/files/config/server.properties/" | ForEach-Object { $_ } | ForEach-Object { '{0} = {1}' -f $_.key, (@($_.value) -join ',') }
+    }
+    'Listar' { $id = Get-ServidorId; Get-Hijos $id $Ruta | ForEach-Object { '{0}{1}  {2}' -f $_.name, $(if ($_.isDirectory) { '/' } else { '' }), $_.size } }
+    'Bajar' { $id = Get-ServidorId; Invoke-WebRequest -Uri "$api/servers/$id/files/data/$(ConvertTo-RutaApi $Ruta)/" -Headers (Get-Cabeza) -OutFile $Local -UseBasicParsing; Write-Host "Bajado: $Local" }
+    'Poner' { $id = Get-ServidorId; Send-Archivo $id $Local $Ruta; Write-Host "Subido: $Ruta" -ForegroundColor Green }
+    'Lista' {
+        $id = Get-ServidorId
+        if ($Texto) { Invoke-Api PUT "servers/$id/playerlists/$Ruta/" @{ entries = @($Texto -split ',') } | Out-Null }
+        Invoke-Api GET "servers/$id/playerlists/$Ruta/" | ForEach-Object { $_ }
+    }
     'Ram' {
         $id = Get-ServidorId
         $r = Invoke-Api POST "servers/$id/options/ram/" @{ ram = $Gb }
@@ -151,6 +171,15 @@ switch ($Accion) {
                 $padre = $rel.Substring(0, $rel.LastIndexOf('/'))
                 if ($padre -ne 'config' -and $null -eq (Get-Hijos $id $padre)) { New-Carpeta $id $padre }
                 Send-Archivo $id $f.FullName $rel
+            }
+        }
+        # 4. Configs propias del servidor (carpeta servidor\ del repo, con las mismas rutas que en el servidor)
+        $propias = Join-Path $raiz 'servidor'
+        if (Test-Path $propias) {
+            foreach ($f in Get-ChildItem $propias -Recurse -File) {
+                $rel = $f.FullName.Substring($propias.Length + 1) -replace '\\', '/'
+                Send-Archivo $id $f.FullName $rel
+                Write-Host "config del servidor: $rel"
             }
         }
         Write-Host "Listo: $($subir.Count) mods subidos, $($borrar.Count) borrados. El servidor tiene $($locales.Count) mods." -ForegroundColor Green
