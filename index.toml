@@ -25,6 +25,10 @@ file = "config/quickerconnectbutton.json5"
 hash = "5694a64dc6d6401ef46933a16adb3e5317ddee14731b90ec9cfe01298c6232f6"
 
 [[files]]
+file = "config/raised.json"
+hash = "755f2201036543f95a4f50f12966161532bee9f9f9a2f21ffcad68b66458800d"
+
+[[files]]
 file = "config/satisfying_buttons-client.toml"
 hash = "75770107a6aa13f612db1e9640874eb931710683c6b00eba4224b3b831074e56"
 
