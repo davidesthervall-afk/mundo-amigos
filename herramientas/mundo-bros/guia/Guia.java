@@ -41,6 +41,7 @@ public class Guia {
         loBonito(repo);
         peligros(repo);
 
+        LANG.put("", ""); // Tool Belt traduce la clave vacía con un texto que aparecía en el libro
         LANG.put("item.mundobros.guia", "Guía de Mundo Bros");
         LANG.put("key.categories.mundobros", "Mundo Bros");
         LANG.put("key.mundobros.guia", "Abrir la guía");
@@ -81,7 +82,7 @@ public class Guia {
     // ---------- Categorías ----------
     static void categoria(String id, String nombre, String icono, int orden, String fondo, int capas, double[] velocidades, int scrollX, int scrollY) throws Exception {
         JsonObject c = obj("name", t("cat." + id, nombre), "sort_number", orden, "display_mode", "node",
-            "background_width", 512, "background_height", 512, "max_scroll_x", scrollX, "max_scroll_y", scrollY);
+            "background_width", 512, "background_height", 512, "max_scroll_x", scrollX, "max_scroll_y", scrollY, "background_texture_zoom_multiplier", 0.5);
         c.add("icon", iconoObj(icono));
         JsonArray arr = new JsonArray();
         for (int i = 0; i < capas; i++) {
@@ -290,7 +291,7 @@ public class Guia {
     // ===================== 3. Teclas =====================
     static void teclas() throws Exception {
         String c = "teclas";
-        categoria(c, "Teclas", "minecraft:oak_button", 2, "madera", 2, new double[]{0.7, 1.0}, 200, 120);
+        categoria(c, "Teclas", "minecraft:observer", 2, "madera", 2, new double[]{0.7, 1.0}, 200, 120);
         new E(c, "basicas", "Lo básico", "Moverte por el mundo", "minecraft:leather_boots", 0, 0)
             .imagen("Moverte", "teclas_basicas", null)
             .texto("Lo básico", lista(

@@ -6,6 +6,7 @@
   "background_height": 512,
   "max_scroll_x": 260,
   "max_scroll_y": 140,
+  "background_texture_zoom_multiplier": 0.5,
   "icon": {
     "item": "mundobros:guia"
   },

@@ -88,22 +88,15 @@ public class Arte {
         int[] cielo = paleta("#1b2350", "#2e2f6b", "#55407e", "#8a4f86", "#c25f78", "#e47d64", "#f2a36c", "#f7c98d", "#fbe2b3");
         BufferedImage base = lienzo();
         for (int y = 0; y < L; y++) for (int x = 0; x < L; x++) {
-            double t = y / (double) L + (fbm(x, y, 4, 3, 7) - 0.5) * 0.12;
+            double t = 1 - Math.abs(2.0 * y / L - 1) + (fbm(x, y, 4, 3, 7) - 0.5) * 0.12; // oscuro arriba y abajo: se repite sin costura
             base.setRGB(x, y, argb(255, degradado(cielo, t, x, y)));
-        }
-        // colinas lejanas abajo, repetibles a lo ancho
-        for (int x = 0; x < L; x++) {
-            int alto1 = (int) (L * 0.80 + Math.sin(x * 2 * Math.PI / L * 2) * 7 + fbm(x, 0, 8, 2, 3) * 12);
-            int alto2 = (int) (L * 0.88 + Math.sin(x * 2 * Math.PI / L * 3 + 1) * 6 + fbm(x, 9, 8, 2, 5) * 10);
-            for (int y = alto1; y < L; y++) base.setRGB(x, y, argb(255, y < alto2 ? rgb("#6b4a7a") : rgb("#3d2d55")));
-            for (int y = alto2; y < L; y++) base.setRGB(x, y, argb(255, mezcla(rgb("#2b2245"), rgb("#1b1630"), (y - alto2) / 30.0)));
         }
         guardar(base, "gui/fondos/amanecer_0.png", ESC);
 
         BufferedImage nubes = lienzo();
         for (int y = 0; y < L; y++) for (int x = 0; x < L; x++) {
             double n = fbm(x * 1.0, y * 2.2, 4, 4, 11);
-            if (n > 0.56 && y < L * 0.72) {
+            if (n > 0.56) {
                 double luz = fbm(x, y - 3, 4, 4, 11) - n; // borde superior más claro
                 int c = luz < -0.01 ? rgb("#fff1e6") : (n > 0.63 ? rgb("#f6c2b4") : rgb("#e9a3a3"));
                 nubes.setRGB(x, y, argb(n > 0.6 ? 235 : 150, c));
@@ -203,8 +196,8 @@ public class Arte {
         BufferedImage base = lienzo();
         int[] noche = paleta("#040812", "#071226", "#0b1c36", "#0f2843", "#123548");
         Random r = new Random(23);
-        for (int y = 0; y < L; y++) for (int x = 0; x < L; x++) base.setRGB(x, y, argb(255, degradado(noche, y / (double) L + (fbm(x, y, 4, 3, 90) - 0.5) * 0.1, x, y)));
-        for (int i = 0; i < 160; i++) punto(base, r.nextInt(L), r.nextInt((int) (L * 0.8)), argb(255, mezcla(rgb("#0b1c36"), rgb("#ffffff"), 0.4 + r.nextDouble() * 0.6)));
+        for (int y = 0; y < L; y++) for (int x = 0; x < L; x++) base.setRGB(x, y, argb(255, degradado(noche, 1 - Math.abs(2.0 * y / L - 1) + (fbm(x, y, 4, 3, 90) - 0.5) * 0.1, x, y)));
+        for (int i = 0; i < 160; i++) punto(base, r.nextInt(L), r.nextInt(L), argb(255, mezcla(rgb("#0b1c36"), rgb("#ffffff"), 0.4 + r.nextDouble() * 0.6)));
         guardar(base, "gui/fondos/aurora_0.png", ESC);
         BufferedImage luz = lienzo();
         for (int y = 0; y < L; y++) for (int x = 0; x < L; x++) {
