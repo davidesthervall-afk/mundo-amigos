@@ -1,6 +1,6 @@
 name = "BeagleNF404's UI Pack"
 filename = "BeagleNF404's UI - v1.4.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/OkyOmayE/versions/uXVUEJWE/BeagleNF404%27s%20UI%20-%20v1.4.zip"

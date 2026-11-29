@@ -1,6 +1,6 @@
 name = "Enchant Icons"
 filename = "enchant icons 1.21 v1.3.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/6vhHOIKw/versions/L6NvKcZN/enchant%20icons%201.21%20v1.3.zip"

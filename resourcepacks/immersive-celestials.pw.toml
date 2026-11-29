@@ -1,6 +1,6 @@
 name = "Immersive Celestials"
 filename = "Immersive Celestials.zip"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/vyVfbWw3/versions/JWyCpMo9/Immersive%20Celestials.zip"

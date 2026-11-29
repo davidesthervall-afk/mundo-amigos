@@ -18,7 +18,7 @@ hash = "9a0d481a4e5068b0e6b944222199ebf88789f27b9d593080252d9be5d308a981"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "d570e6aa37e2a424cf95d55b01790ffa52a6643ff5069bd58140d17a0ad4c1f3"
+hash = "a2b3149abc661d577caad80cbd927c98186a187933f9dcb25476a3bf7f1dd23c"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"
@@ -418,6 +418,11 @@ hash = "9163b758163681f75e2048c798be880c50392684b127d7d87f42ea588deceb62"
 metafile = true
 
 [[files]]
+file = "mods/jacaranda.pw.toml"
+hash = "b804e233f9e3a2adccd32abb493a6c2e4879db3874e6d8d37e2052082efe34a6"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
 metafile = true
@@ -515,11 +520,6 @@ metafile = true
 [[files]]
 file = "mods/minecraft-cursor.pw.toml"
 hash = "e33eecdf643bb0f6d9401c4b7e8fa84ec5f8c38eefc815256c488fee643b1b34"
-metafile = true
-
-[[files]]
-file = "mods/modefite-item-definition-backport.pw.toml"
-hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
 metafile = true
 
 [[files]]
@@ -779,37 +779,32 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/beaglenf404s-ui-pack.pw.toml"
-hash = "415e82e0420bf9e214507311282582d258a257254a830138cbd3623512cd7b62"
+hash = "1606d4942e7f7546cc4038419aa332b42d32b8aa07a21d4a4fbfcbd9df627088"
 metafile = true
 
 [[files]]
 file = "resourcepacks/cubic-sun-moon.pw.toml"
-hash = "ebfdff9b02642888c669cacd36e764b48b27d78744b958e330f5f6d20a48e116"
+hash = "6d198fcead3ae516d33d9011f3ecf9717a72b963aadea7a6b3ad7f0c7cada070"
 metafile = true
 
 [[files]]
 file = "resourcepacks/enchant-icons-countxd.pw.toml"
-hash = "4bb8ca44a3571fed5b37220e96071527f81aa184ba0e2b26eaeaa1386f4545c1"
+hash = "bb2b6a511327bc8782c7c12c6be81c11fa3fcb7fa4fd10d4093a5170862e1ad5"
 metafile = true
 
 [[files]]
 file = "resourcepacks/even-better-enchants.pw.toml"
-hash = "123aedbad1318ddfaef3173c56994542077ff0f8fd9982bfb3430b331d46323a"
-metafile = true
-
-[[files]]
-file = "resourcepacks/glowing-glints.pw.toml"
-hash = "c8c6acf43045beebf4174f4e1bcf3dccd2cbb6485b4eeddaacf652784e57d1c9"
+hash = "590d63ddd680c1a9ce96945cec48c1b1dca146090003c850cf7a9cb855452699"
 metafile = true
 
 [[files]]
 file = "resourcepacks/icons.pw.toml"
-hash = "1e34347e78a18e3d1b25969a841d78ea61ab4380cc1bb87899b0ad5ab0b7e788"
+hash = "ebba2a571a5a4a50341b0c6aab8a4b8a84a1fc68a7d5aa6ddaf4f85a0c91eb5b"
 metafile = true
 
 [[files]]
 file = "resourcepacks/immersive-celestials.pw.toml"
-hash = "681d9af4b081dd84f57084a9c878f0c8f9283b28a6b3800532f9c7aae097fcfb"
+hash = "e2d03187f9fbbbcb8694946ebfeffd034a8971d6880113712b7eda132c729da8"
 metafile = true
 
 [[files]]
