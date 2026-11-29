@@ -34,7 +34,8 @@ while ((Get-Date) -lt $fin) {
         } else { & $s Comando -Texto 'chunky continue' | Out-Null }
         Write-Host "$(Get-Date -Format HH:mm) servidor encendido, Chunky trabajando"
     }
-    $log = (& $s Log -Lineas 80 | Out-String)
+    # Mientras el servidor se apaga o guarda, exaroton no entrega el log: se reintenta en la siguiente vuelta
+    try { $log = (& $s Log -Lineas 80 | Out-String) } catch { $log = ''; Start-Sleep -Seconds 30; continue }
     if ($log -match 'Task finished') {
         Write-Host "$(Get-Date -Format HH:mm) Pregeneración terminada" -ForegroundColor Green
         & $s Apagar | Out-Null
