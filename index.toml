@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/aggroindicator-client.json"
-hash = "29d7f0f5a09ae9d0a3a58dac739eeb1b4dd6c79c7924223a1a821ca6695f5d51"
+hash = "9e444f9d301f641a0b7fa6b4880a458043462b96813001d61b8d27a8fdf6027e"
 
 [[files]]
 file = "config/defaultoptions/extra/config/particular-common.toml"
@@ -49,7 +49,7 @@ metafile = true
 
 [[files]]
 file = "mods/alerta-roja.pw.toml"
-hash = "11b3e304dd70d7582e6f00691a238e71bac536d9f025ed63829a70d6f7395cce"
+hash = "df5d7c00166cd7c0213607954a5d20dcb4faead879f4d294c0699028cb972328"
 metafile = true
 
 [[files]]

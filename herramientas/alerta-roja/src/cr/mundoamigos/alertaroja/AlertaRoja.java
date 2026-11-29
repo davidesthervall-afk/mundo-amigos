@@ -1,48 +1,118 @@
 package cr.mundoamigos.alertaroja;
 
-import com.mojang.blaze3d.platform.NativeImage;
-import net.minecraft.Util;
+import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.texture.DynamicTexture;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.network.syncher.EntityDataAccessor;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.scores.PlayerTeam;
+import net.minecraft.world.scores.Scoreboard;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.client.event.RenderFrameEvent;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.common.NeoForge;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import java.lang.reflect.Field;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+import java.util.UUID;
 
 /**
- * Alerta Roja: reemplaza el signo de Aggro Indicator por un "!" rojo en pixel art
- * que brilla y se mueve. Aggro Indicator dibuja su icono sin luz, así que se ve
- * igual de fuerte de día que en una cueva; aquí solo se cambia la imagen, cuadro por cuadro.
+ * Alerta Roja: los mobs que te persiguen o te atacan brillan con un contorno rojo que se ve a través de los bloques.
+ * Aggro Indicator ya le avisa al juego qué mobs te tienen en la mira; este mod lee esa lista y pinta el contorno.
+ * Todo pasa en tu juego: el servidor y los demás jugadores no ven nada distinto.
  * NeoForge exige que esta clase tenga un solo constructor público.
  */
 @Mod(value = "alertaroja", dist = Dist.CLIENT)
 public final class AlertaRoja {
-    private static final int LADO = Dibujo.LADO;
-    private final Dibujo dibujo = new Dibujo();
-    private final int[] cuadro = new int[LADO * LADO];
-    private DynamicTexture textura;
+    private static final Logger LOG = LoggerFactory.getLogger("Alerta Roja");
+    private static final String EQUIPO = "mundoamigos_alerta";
+    private static final byte BRILLO = 0x40; // bandera 6 de Entity: "brillando"
+
+    private final Set<UUID> marcados = new HashSet<>();
+    private Field mapaAggro;
+    private EntityDataAccessor<Byte> banderas;
+    private boolean roto;
 
     public AlertaRoja(IEventBus busDelMod) {
-        NeoForge.EVENT_BUS.addListener(this::cadaCuadro);
+        NeoForge.EVENT_BUS.addListener(this::cadaTick);
     }
 
-    private void cadaCuadro(RenderFrameEvent.Pre evento) {
+    private void cadaTick(ClientTickEvent.Post evento) {
+        if (roto) return;
         Minecraft mc = Minecraft.getInstance();
-        if (mc.getTextureManager() == null) return;
-        if (textura == null) {
-            textura = new DynamicTexture(new NativeImage(LADO, LADO, true));
-            for (int i = 0; i < 3; i++) {
-                mc.getTextureManager().register(
-                    ResourceLocation.fromNamespaceAndPath("aggroindicator", "textures/alert_icon_" + i + ".png"), textura);
+        ClientLevel nivel = mc.level;
+        if (nivel == null || mc.player == null) {
+            marcados.clear();
+            return;
+        }
+        try {
+            Set<UUID> enLaMira = leerAggro();
+            Scoreboard tabla = nivel.getScoreboard();
+            PlayerTeam equipo = equipo(tabla);
+            Set<UUID> ahora = new HashSet<>();
+            for (Entity ent : nivel.entitiesForRendering()) {
+                UUID id = ent.getUUID();
+                if (enLaMira.contains(id) && ent.isAlive()) {
+                    ahora.add(id);
+                    brillo(ent, true);
+                    if (tabla.getPlayersTeam(ent.getScoreboardName()) == null) {
+                        tabla.addPlayerToTeam(ent.getScoreboardName(), equipo);
+                    }
+                } else if (marcados.contains(id)) {
+                    boolean efecto = ent instanceof LivingEntity vivo && vivo.hasEffect(MobEffects.GLOWING);
+                    if (!efecto) brillo(ent, false);
+                    if (tabla.getPlayersTeam(ent.getScoreboardName()) == equipo) {
+                        tabla.removePlayerFromTeam(ent.getScoreboardName(), equipo);
+                    }
+                }
             }
+            marcados.clear();
+            marcados.addAll(ahora);
+        } catch (Throwable t) {
+            roto = true;
+            LOG.error("Alerta Roja se desactivó por un error", t);
         }
-        dibujo.dibujar(cuadro, (Util.getMillis() % 600000L) / 1000.0);
-        NativeImage img = textura.getPixels();
-        for (int y = 0; y < LADO; y++) {
-            for (int x = 0; x < LADO; x++) img.setPixelRGBA(x, y, cuadro[y * LADO + x]);
+    }
+
+    /** UUID de los mobs que te tienen en la mira, según Aggro Indicator. */
+    @SuppressWarnings("unchecked")
+    private Set<UUID> leerAggro() throws ReflectiveOperationException {
+        if (mapaAggro == null) {
+            Class<?> c = Class.forName("io.github.raverbury.aggroindicator.client.AlertRenderer");
+            mapaAggro = c.getDeclaredField("entityUuidSet");
+            mapaAggro.setAccessible(true);
         }
-        textura.upload();
+        Map<UUID, ?> mapa = (Map<UUID, ?>) mapaAggro.get(null);
+        return mapa == null ? Collections.emptySet() : new HashSet<>(mapa.keySet());
+    }
+
+    /** Equipo local (solo en tu juego) de color rojo: el contorno toma el color del equipo. */
+    private static PlayerTeam equipo(Scoreboard tabla) {
+        PlayerTeam equipo = tabla.getPlayerTeam(EQUIPO);
+        if (equipo == null) {
+            equipo = tabla.addPlayerTeam(EQUIPO);
+            equipo.setColor(ChatFormatting.RED);
+        }
+        return equipo;
+    }
+
+    @SuppressWarnings("unchecked")
+    private void brillo(Entity ent, boolean encendido) throws ReflectiveOperationException {
+        if (banderas == null) {
+            Field f = Entity.class.getDeclaredField("DATA_SHARED_FLAGS_ID");
+            f.setAccessible(true);
+            banderas = (EntityDataAccessor<Byte>) f.get(null);
+        }
+        byte actual = ent.getEntityData().get(banderas);
+        byte nuevo = (byte) (encendido ? actual | BRILLO : actual & ~BRILLO);
+        if (nuevo != actual) ent.getEntityData().set(banderas, nuevo);
     }
 }

@@ -4,11 +4,11 @@ license = "MIT"
 
 [[mods]]
 modId = "alertaroja"
-version = "1.0.1"
+version = "2.0.0"
 displayName = "Alerta Roja"
 authors = "Mundo Amigos"
 description = '''
-Signo de alerta rojo, brillante y animado para Aggro Indicator.
+Los mobs que te persiguen o atacan brillan con un contorno rojo que se ve a través de los bloques (usa Aggro Indicator).
 '''
 
 [[dependencies.alertaroja]]
@@ -23,4 +23,11 @@ modId = "minecraft"
 type = "required"
 versionRange = "[1.21.1,1.21.2)"
 ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.alertaroja]]
+modId = "aggroindicator"
+type = "required"
+versionRange = "[2,)"
+ordering = "AFTER"
 side = "CLIENT"

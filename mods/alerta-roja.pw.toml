@@ -1,8 +1,8 @@
 name = "Alerta Roja"
-filename = "alerta-roja-1.0.1.jar"
+filename = "alerta-roja-2.0.0.jar"
 side = "client"
 
 [download]
-url = "https://davidesthervall-afk.github.io/mundo-amigos/archivos/alerta-roja-1.0.1.jar"
+url = "https://davidesthervall-afk.github.io/mundo-amigos/archivos/alerta-roja-2.0.0.jar"
 hash-format = "sha256"
-hash = "67163a24419e3f0efbeb57d3c8eef63bf653c1df2e643c15534defc5e46270f5"
+hash = "cdb7f59c0ad79f05ba3b20d00eeba637b58f99cae7546bdad1ff0098c6add68a"
