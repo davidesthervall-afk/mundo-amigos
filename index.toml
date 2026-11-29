@@ -6,7 +6,7 @@ hash = "3dc605185e50d44b62dbe9d9938588e16940cbc22240faed77ddefbd40623368"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"
-hash = "b98941f5daf5d6123640246a6846445abbd6f3f36a2bd61a3685e54cc60d3939"
+hash = "5694a64dc6d6401ef46933a16adb3e5317ddee14731b90ec9cfe01298c6232f6"
 
 [[files]]
 file = "config/satisfying_buttons-client.toml"

@@ -1,6 +1,6 @@
 {
-  /* Direccion del servidor de exaroton (cambiar cuando exista) */
-  ip: "localhost",
+  /* Servidor de exaroton. Con el puerto 25565 el juego busca el puerto real solo (registro SRV) */
+  ip: "mundoamigos.exaroton.me",
   port: 25565,
   buttonLocation: "REPLACE_REALMS_BUTTON",
   text: "Entrar con los amigos",
