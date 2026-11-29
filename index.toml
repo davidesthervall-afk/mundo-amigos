@@ -298,6 +298,11 @@ hash = "03e0f9ad9cc9d5376496eb72566890aa32cfbbaa94dedea6588dc6d841e94121"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
+metafile = true
+
+[[files]]
 file = "mods/geophilic.pw.toml"
 hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
 metafile = true
@@ -390,6 +395,11 @@ metafile = true
 [[files]]
 file = "mods/konkrete.pw.toml"
 hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "0a14dcab50469a24c6447da0c5aa518615de043590be6fd213e9cb33d5dd95e9"
 metafile = true
 
 [[files]]
