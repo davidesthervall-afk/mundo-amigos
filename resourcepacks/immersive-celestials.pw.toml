@@ -1,0 +1,13 @@
+name = "Immersive Celestials"
+filename = "Immersive Celestials.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vyVfbWw3/versions/JWyCpMo9/Immersive%20Celestials.zip"
+hash-format = "sha512"
+hash = "384ec402168381f21d30c03df73b17ed5dca0f31d8bed279f1638aac8605a089e0e68e47927947f27f32fac5472c8b919aa299b805f7a551f35c309e32c88f01"
+
+[update]
+[update.modrinth]
+mod-id = "vyVfbWw3"
+version = "JWyCpMo9"

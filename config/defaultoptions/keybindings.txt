@@ -67,9 +67,6 @@ key_key.jade.show_recipes:key.keyboard.keypad.3:
 key_key.jade.show_uses:key.keyboard.keypad.4:
 key_key.jade.narrate:key.keyboard.keypad.5:
 key_key.jade.show_details:key.keyboard.left.shift:
-key_key.ftbultimine:key.keyboard.grave.accent:
-key_ftbultimine.change_shape.next:key.keyboard.up:
-key_ftbultimine.change_shape.prev:key.keyboard.down:
 key_key.jei.toggleOverlay:key.keyboard.o:CONTROL
 key_key.jei.focusSearch:key.keyboard.f:CONTROL
 key_key.jei.previousPage:key.keyboard.unknown:

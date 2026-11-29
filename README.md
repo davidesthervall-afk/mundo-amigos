@@ -26,7 +26,7 @@ Mods de utilidad para avanzar más rápido, y muchos detalles visuales y de soni
 | Moverse | **Waystones**: piedras para teletransportarse entre lugares que ya descubriste. Aparecen en el mapa. **Elytra Slot** (élitra y armadura de pecho a la vez), **Better Climbing** (subir escaleras más rápido) |
 | Explorar | **Nature's Compass** (brújula que busca biomas), **Explorer's Compass** (brújula que busca estructuras), **Traveler's Compass** (brújula que encuentra un mob, bloque o cofre cercano), **Comforts** (sacos de dormir que no cambian tu punto de aparición), **Lootr** (cada uno tiene su propio botín en los cofres) |
 | Mundo | **Geophilic** (biomas mejorados), **YUNG's Cave Biomes** (cuevas nuevas). Se ven en las zonas que todavía no se han explorado. |
-| Minar y talar | **FTB Ultimine**: mantén presionada la tecla de arriba a la izquierda, al lado del 1, y rompe una veta o un árbol entero de un golpe. Gasta hambre. **Just Hammers**: martillos que rompen 3 × 3 bloques. |
+| Minar | **Just Hammers**: martillos que rompen 3 × 3 bloques. |
 | Inventario | **Sophisticated Backpacks** (mochilas), **Sophisticated Storage** (cofres que se mejoran), **Client Sort** (ordenar con un clic), **Mouse Tweaks**, **Carry On** (Shift + clic derecho con la mano vacía para cargar un cofre lleno), **Trash Slot** |
 | Equipo y base | **Tool Belt** (cinturón para cambiar de herramienta rápido), **Iron Furnaces** (hornos más rápidos por nivel), **Torchmaster** (antorcha gigante que evita monstruos), **Easy Anvils** (sin el "demasiado caro"), **Easy Magic** (la mesa de encantar guarda el lapislázuli), **Visual Workbench** (los objetos se quedan en la mesa de crafteo), **Artifacts** (accesorios que se encuentran explorando) |
 | Información | **Diorama** (minimapa y mapa completo en forma de maqueta; muestra tus Waystones), **JEI** (recetas de todo), **Just Enough Resources** (dónde salen los minerales), **Jade** (qué estás mirando), **AppleSkin**, **Enchantment Descriptions**, **Loot Journal** (aviso animado al recoger objetos), **Item Highlighter**, **Overflowing Bars**, **Chat Heads**, **Just Zoom**, **Polymorph**, **Controlling** (buscador de teclas) |
@@ -43,7 +43,6 @@ Mods de utilidad para avanzar más rápido, y muchos detalles visuales y de soni
 
 | Tecla | Qué hace |
 |---|---|
-| Mantener la tecla de al lado del 1 | FTB Ultimine: romper una veta o un árbol entero |
 | **B** | Abrir la mochila |
 | **R** / **V** | Cinturón de herramientas: abrir / usar la ranura |
 | **M** | Mapa completo |

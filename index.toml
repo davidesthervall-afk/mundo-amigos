@@ -10,7 +10,7 @@ hash = "6d2d12e92576dbfc1a731fb5e629a801877250e851bd8e0f61d6be3b9f770467"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "c4835ff339d4bd5c7a22c42ec29be481a0cebc8136fc389194214054dadff08d"
+hash = "9a0d481a4e5068b0e6b944222199ebf88789f27b9d593080252d9be5d308a981"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -325,16 +325,6 @@ hash = "2479a84418aec6eb474e642b0fc1095d218d407b368a5b5c16437822fe69aa92"
 metafile = true
 
 [[files]]
-file = "mods/ftb-library-forge.pw.toml"
-hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
-metafile = true
-
-[[files]]
-file = "mods/ftb-ultimine-forge.pw.toml"
-hash = "3529bc9c3a7b54933869be1d1d84a948d091c3d6064bbb6b17874d7c153b4dca"
-metafile = true
-
-[[files]]
 file = "mods/fwa.pw.toml"
 hash = "a58c6cd1997cead2d14a2f70a3d9d8ebee00cd48e1f346ad7bace84efda6e319"
 metafile = true
@@ -452,6 +442,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "0a14dcab50469a24c6447da0c5aa518615de043590be6fd213e9cb33d5dd95e9"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "b7b3859d4fa0ada6ffe66bb64a880b903c85a89240de78b38583eb8b1268010c"
 metafile = true
 
 [[files]]
@@ -695,8 +690,18 @@ hash = "667ad48387ba9bb57c0acb5398f991c7db12391a1a04a5e8f0fd0e6e65770804"
 metafile = true
 
 [[files]]
+file = "mods/treechop.pw.toml"
+hash = "da1c1cf28e8d5ffe377998d29d59eae29a2020f2de7a0aea7f7253acdc695cfd"
+metafile = true
+
+[[files]]
 file = "mods/txnilib.pw.toml"
 hash = "bbf8f2ba1e4bba18c1f61b2f003063052f56dd9951ceae3e227b6cbf9affd29f"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "787f466d0c45149b76cca4c642820c4d1951211ae5d86a8fd358f0ad87f5176a"
 metafile = true
 
 [[files]]
@@ -755,8 +760,38 @@ hash = "a0d823abe0f59e943433820b7564d69cc453aa64b0ca472d242bd92dcb7cb215"
 metafile = true
 
 [[files]]
+file = "resourcepacks/beaglenf404s-ui-pack.pw.toml"
+hash = "415e82e0420bf9e214507311282582d258a257254a830138cbd3623512cd7b62"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cubic-sun-moon.pw.toml"
+hash = "ebfdff9b02642888c669cacd36e764b48b27d78744b958e330f5f6d20a48e116"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enchant-icons-countxd.pw.toml"
+hash = "4bb8ca44a3571fed5b37220e96071527f81aa184ba0e2b26eaeaa1386f4545c1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/even-better-enchants.pw.toml"
+hash = "123aedbad1318ddfaef3173c56994542077ff0f8fd9982bfb3430b331d46323a"
+metafile = true
+
+[[files]]
 file = "resourcepacks/glowing-glints.pw.toml"
 hash = "c8c6acf43045beebf4174f4e1bcf3dccd2cbb6485b4eeddaacf652784e57d1c9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/icons.pw.toml"
+hash = "1e34347e78a18e3d1b25969a841d78ea61ab4380cc1bb87899b0ad5ab0b7e788"
+metafile = true
+
+[[files]]
+file = "resourcepacks/immersive-celestials.pw.toml"
+hash = "681d9af4b081dd84f57084a9c878f0c8f9283b28a6b3800532f9c7aae097fcfb"
 metafile = true
 
 [[files]]

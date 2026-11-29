@@ -1,0 +1,13 @@
+name = "BeagleNF404's UI Pack"
+filename = "BeagleNF404's UI - v1.4.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OkyOmayE/versions/uXVUEJWE/BeagleNF404%27s%20UI%20-%20v1.4.zip"
+hash-format = "sha512"
+hash = "a927342369dadd52ab0dd200b795e15fd95bea7597ae52fd88a5b9267f0b6ab9ad1c01cfbc12f4eb497aac92024408e9dc6c64b8283627350021ef3008f24d33"
+
+[update]
+[update.modrinth]
+mod-id = "OkyOmayE"
+version = "uXVUEJWE"
