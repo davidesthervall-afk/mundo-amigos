@@ -76,8 +76,8 @@ foreach ($t in Get-ChildItem (Join-Path $raiz 'mods') -Filter *.pw.toml) {
                 if ($u -notmatch 'shields\.io|badge|kofi|ko-fi|patreon|discord|bisect|curseforge\.com/api|\.svg|banner|logo|button|support') { $urls += $u; $titulos += '' }
             }
         }
-        # Las piezas no llevan capturas y los invisibles solo una: así el catálogo no pasa de 512 archivos
-        $maxFotos = if ($ficha.c -eq 'piezas') { 0 } elseif ($ficha.peso -eq 'invisible') { 1 } else { 3 }
+        # Las piezas no llevan capturas, los invisibles una y el resto dos: así el catálogo no pasa de 512 archivos
+        $maxFotos = if ($ficha.c -eq 'piezas') { 0 } elseif ($ficha.peso -eq 'invisible') { 1 } else { 2 }
         $n = 0
         for ($k = 0; $k -lt $urls.Count -and $n -lt $maxFotos; $k++) {
             $arch = Get-Imagen $urls[$k] "$slug-$($n + 1)" $false
