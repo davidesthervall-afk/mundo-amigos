@@ -82,6 +82,7 @@ public class Guia {
     static void categoria(String id, String nombre, String icono, int orden, String fondo, int capas, double[] velocidades, int scrollX, int scrollY) throws Exception {
         JsonObject c = obj("name", t("cat." + id, nombre), "sort_number", orden, "display_mode", "node",
             "background_width", 512, "background_height", 512, "max_scroll_x", scrollX, "max_scroll_y", scrollY);
+        c.add("icon", iconoObj(icono));
         JsonArray arr = new JsonArray();
         for (int i = 0; i < capas; i++) {
             JsonObject l = new JsonObject();

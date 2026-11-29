@@ -6,6 +6,9 @@
   "background_height": 512,
   "max_scroll_x": 200,
   "max_scroll_y": 120,
+  "icon": {
+    "item": "minecraft:oak_button"
+  },
   "background_parallax_layers": [
     {
       "background": "mundobros:textures/gui/fondos/madera_0.png",

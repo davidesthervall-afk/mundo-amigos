@@ -6,6 +6,9 @@
   "background_height": 512,
   "max_scroll_x": 360,
   "max_scroll_y": 220,
+  "icon": {
+    "item": "minecraft:painting"
+  },
   "background_parallax_layers": [
     {
       "background": "mundobros:textures/gui/fondos/cosmos_0.png",
