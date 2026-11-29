@@ -40,7 +40,12 @@ if (Test-Path $lista) {
         if (-not $l -or $l.StartsWith('#')) { continue }
         try {
             Write-Host "Agregando $l" -ForegroundColor Cyan
-            if ($l -match 'curseforge\.com') { Invoke-Packwiz -y curseforge add $l } else { Invoke-Packwiz -y modrinth add $l }
+            if ($l -match 'curseforge\.com/minecraft/[^/]+/([^/?#]+)') {
+                # CurseForge mezcla archivos de Forge y NeoForge; primero se prueba el mismo mod en Modrinth
+                $slug = $Matches[1]
+                try { Invoke-Packwiz -y modrinth add $slug; Write-Host "  (usé la versión de Modrinth)" -ForegroundColor DarkGray }
+                catch { Invoke-Packwiz -y curseforge add $l }
+            } else { Invoke-Packwiz -y modrinth add $l }
         } catch {
             Write-Host "  No se pudo agregar: $l" -ForegroundColor Yellow
             $pendientes += $l; $noEncontrados += $l
@@ -68,6 +73,10 @@ function Test-Pack {
             Push-Location $d
             try { & $java -jar packwiz-installer-bootstrap.jar -g -s $lado http://localhost:8089/pack.toml | Out-Null } finally { Pop-Location }
             $salida = & (Join-Path $PSScriptRoot 'revisar-dependencias.ps1') -Carpeta $d -Lado $lado 6>&1 | Out-String
+            if ($salida -match 'son de Forge') {
+                $jars = [regex]::Matches($salida, '(?m)^\s+(\S+\.jar)\s*$') | ForEach-Object { $_.Groups[1].Value }
+                throw "Estos mods son de Forge y no cargan en NeoForge: $($jars -join ', '). No se publicó nada; quítalos o pon el enlace de Modrinth."
+            }
             $faltan += [regex]::Matches($salida, 'necesita (\S+)') | ForEach-Object { $_.Groups[1].Value }
         }
     } finally { Stop-Process -Id $srv.Id -Force -ErrorAction SilentlyContinue }

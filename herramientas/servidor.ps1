@@ -138,7 +138,7 @@ switch ($Accion) {
     'Subir' {
         $id = Get-ServidorId
         $s = Invoke-Api GET "servers/$id"
-        if ([int]$s.status -ne 0 -and -not $Forzar) { throw "El servidor está $($estados[[int]$s.status]). Apágalo antes de cambiar mods (o usa -Forzar)." }
+        if (@(0, 7) -notcontains [int]$s.status -and -not $Forzar) { throw "El servidor está $($estados[[int]$s.status]). Apágalo antes de cambiar mods (o usa -Forzar)." }
 
         # 1. Instala el pack del lado del servidor en una carpeta local, igual que lo haría el servidor
         $local = Join-Path $datos 'servidor'

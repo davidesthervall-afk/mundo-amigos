@@ -1,13 +1,13 @@
-name = "YUNG's Better Nether Fortresses (Forge/NeoForge)"
-filename = "YungsBetterNetherFortresses-1.21.1-Forge-3.1.5.jar"
+name = "YUNG's Better Nether Fortresses"
+filename = "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b2810fe62e1ba28aa107f71eabca71245e4e0683"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+hash-format = "sha512"
+hash = "18b461298d3df1215fa3b4d2c0cb2ef1c7ed76701d8a0bb140277b21923e31abd939f0fd9b400c5bd676d739f1cda31c43b4dc753f9187251542223f3424d336"
 
 [update]
-[update.curseforge]
-file-id = 6606620
-project-id = 817651
+[update.modrinth]
+mod-id = "Z2mXHnxP"
+version = "iopJiJQp"

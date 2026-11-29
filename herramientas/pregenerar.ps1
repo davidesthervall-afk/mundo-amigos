@@ -13,16 +13,20 @@ while ((Get-Indice) -notmatch 'chunky') {
     if ((Get-Date) -gt $limite) { throw 'GitHub Pages todavía no tiene Chunky.' }
     Start-Sleep -Seconds 15
 }
-if ((& $s Estado 6>&1 | Out-String) -match 'Estado:\s+apagado') { & $s Subir 6>&1 | Select-String 'subiendo|Listo' | ForEach-Object { $_.Line } }
+if ((& $s Estado 6>&1 | Out-String) -match 'Estado:\s+(apagado|se cay)') { & $s Subir 6>&1 | Select-String 'subiendo|Listo' | ForEach-Object { $_.Line } }
 
 # 2. Enciende, arranca la tarea y la retoma cada vez que el servidor se apaga
 $primera = -not $Continuar
 $fin = (Get-Date).AddHours(5)
 while ((Get-Date) -lt $fin) {
-    if ((& $s Estado 6>&1 | Out-String) -match 'Estado:\s+apagado') {
+    if ((& $s Estado 6>&1 | Out-String) -match 'Estado:\s+(apagado|se cay)') {
         & $s Encender | Out-Null
         $espera = (Get-Date).AddMinutes(6)
-        while ((& $s Estado 6>&1 | Out-String) -notmatch 'Estado:\s+encendido') { if ((Get-Date) -gt $espera) { throw 'El servidor no terminó de encender.' }; Start-Sleep -Seconds 15 }
+        while (($e = & $s Estado 6>&1 | Out-String) -notmatch 'Estado:\s+encendido') {
+            if ($e -match 'se cay') { & $s Log -Lineas 25 | Out-Host; throw 'El servidor se cayó al encender (arriba está el final del log).' }
+            if ((Get-Date) -gt $espera) { throw 'El servidor no terminó de encender.' }
+            Start-Sleep -Seconds 15
+        }
         Start-Sleep -Seconds 20
         if ($primera) {
             foreach ($c in 'gamerule doInsomnia false', 'chunky spawn', "chunky radius $Radio", 'chunky start') { & $s Comando -Texto $c | Out-Null; Start-Sleep -Seconds 2 }

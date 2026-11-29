@@ -18,11 +18,14 @@ function Read-Toml($zip, $name) {
 $provee = New-Object 'System.Collections.Generic.HashSet[string]'
 foreach ($x in 'minecraft', 'neoforge', 'java', 'forge') { [void]$provee.Add($x) }
 $pedidos = @()
+$deForge = @()
 
 foreach ($j in Get-ChildItem (Join-Path $Carpeta 'mods') -Filter *.jar) {
     $z = [IO.Compression.ZipFile]::OpenRead($j.FullName)
     try {
         $tomls = @('META-INF/neoforge.mods.toml', 'META-INF/mods.toml') | ForEach-Object { Read-Toml $z $_ } | Where-Object { $_ }
+        # NeoForge 1.21.1 solo lee neoforge.mods.toml: un jar que solo trae mods.toml es de Forge y no carga
+        if (-not $z.GetEntry('META-INF/neoforge.mods.toml') -and $z.GetEntry('META-INF/mods.toml')) { $deForge += $j.Name }
         # Mods que vienen metidos dentro de otro jar
         foreach ($e in $z.Entries | Where-Object { $_.FullName -match '^META-INF/(jarjar|jars)/.+\.jar$' }) {
             $ms = New-Object IO.MemoryStream
@@ -58,6 +61,11 @@ foreach ($j in Get-ChildItem (Join-Path $Carpeta 'mods') -Filter *.jar) {
     }
 }
 
+if ($deForge.Count) {
+    Write-Host "Estos jars son de Forge, no de NeoForge (busca la versión NeoForge en Modrinth):" -ForegroundColor Red
+    $deForge | ForEach-Object { Write-Host "  $_" }
+    exit 1
+}
 $faltan = @($pedidos | Where-Object { -not $provee.Contains($_.Necesita) })
 if ($faltan.Count) {
     Write-Host "Faltan dependencias ($Lado):" -ForegroundColor Yellow
