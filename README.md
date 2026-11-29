@@ -32,7 +32,9 @@ Mods de utilidad para avanzar más rápido. No cambian el estilo de Minecraft.
 | Información | **Xaero's Minimap y World Map**, **JEI** (recetas de todo), **Just Enough Resources** (dónde salen los minerales), **Jade** (qué estás mirando), **AppleSkin**, **Enchantment Descriptions**, **Durability Tooltip**, **Pick Up Notifier**, **Item Highlighter**, **Overflowing Bars**, **Chat Heads**, **Just Zoom**, **Polymorph**, **Controlling** (buscador de teclas) |
 | Si mueres | **Corpse**: tus cosas quedan en un cuerpo donde moriste. **Charm of Undying**: el tótem funciona desde una ranura de accesorios. |
 | Se ve mejor | **Iris** (shaders opcionales: solo si tu PC aguanta), **Legendary Tooltips**, **Item Borders** |
-| Rendimiento (no se notan) | Sodium, Sodium Extra, Lithium, ModernFix, FerriteCore, Entity Culling, ImmediatelyFast, Clumps, Default Options (teclas del pack sin choques) |
+| Vanilla mejorado (van en el servidor, no descargas nada) | **RightClickHarvest** (clic derecho cosecha y resiembra), **Leaves Be Gone**, **Double Doors**, **Easy Elytra Takeoff**, **NetherPortalFix**, **Smarter Farmers**, **Infinite Trading**, **Villager Death Messages**, **Healing Campfire** (la fogata cura), **Village Spawn Point** (el mundo empieza en una aldea), **Dynamic Lights** (la antorcha en la mano ilumina) |
+| Vanilla mejorado (en tu PC, muy ligeros) | **Shulker Box Tooltip**, **Cut Through** (golpear a través del pasto), **Grind Enchantments** (pasar encantamientos a libros con la piedra de afilar), **Bad Wither No Cookie** |
+| Rendimiento (no se notan) | Sodium, Sodium Extra, Lithium, ModernFix, FerriteCore, Entity Culling, ImmediatelyFast, Clumps, Default Options (teclas del pack sin choques), Let Me Despawn, AI Improvements, Alternate Current, Neruina |
 
 ## Teclas útiles
 
