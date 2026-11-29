@@ -1,7 +1,7 @@
 {
   "category": "teclas",
   "name": "book.mundobros.guia.e.teclas.inventario.nombre",
-  "x": 3,
+  "x": -3,
   "y": 0,
   "icon": {
     "item": "minecraft:chest"

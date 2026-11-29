@@ -4,7 +4,7 @@
   "x": 7,
   "y": 5,
   "icon": {
-    "item": "minecraft:torch"
+    "item": "minecraft:lantern"
   },
   "description": "book.mundobros.guia.e.bonito.lambdynamiclights.desc",
   "pages": [

@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.item_highlighter.nombre",
-  "x": 24,
+  "x": 12,
   "y": 11,
   "icon": {
     "item": "minecraft:glow_ink_sac"

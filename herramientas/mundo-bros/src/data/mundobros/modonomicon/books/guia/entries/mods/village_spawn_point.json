@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.village_spawn_point.nombre",
-  "x": 4,
+  "x": -8,
   "y": 9,
   "icon": {
     "item": "minecraft:bell"

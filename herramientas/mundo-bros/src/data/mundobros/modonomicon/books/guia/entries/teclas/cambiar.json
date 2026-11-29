@@ -1,7 +1,7 @@
 {
   "category": "teclas",
   "name": "book.mundobros.guia.e.teclas.cambiar.nombre",
-  "x": 12,
+  "x": 6,
   "y": 0,
   "icon": {
     "item": "minecraft:lever"

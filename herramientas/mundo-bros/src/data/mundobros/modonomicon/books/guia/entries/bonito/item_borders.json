@@ -4,7 +4,7 @@
   "x": -5,
   "y": 3,
   "icon": {
-    "item": "minecraft:painting"
+    "item": "minecraft:gold_ingot"
   },
   "description": "book.mundobros.guia.e.bonito.item_borders.desc",
   "pages": [

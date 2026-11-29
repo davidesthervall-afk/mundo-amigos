@@ -4,7 +4,7 @@
   "x": 3,
   "y": 3,
   "icon": {
-    "item": "minecraft:painting"
+    "item": "minecraft:tinted_glass"
   },
   "description": "book.mundobros.guia.e.bonito.blur_plus.desc",
   "pages": [

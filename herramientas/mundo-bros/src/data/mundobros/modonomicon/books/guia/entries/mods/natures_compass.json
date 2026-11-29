@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.natures_compass.nombre",
-  "x": 4,
+  "x": -8,
   "y": 3,
   "icon": {
     "item": "naturescompass:naturescompass"

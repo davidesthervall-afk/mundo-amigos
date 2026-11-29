@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.lootr.nombre",
-  "x": 6,
+  "x": -6,
   "y": 5,
   "icon": {
     "item": "lootr:lootr_chest"

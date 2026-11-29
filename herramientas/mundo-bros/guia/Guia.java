@@ -82,7 +82,7 @@ public class Guia {
     // ---------- Categorías ----------
     static void categoria(String id, String nombre, String icono, int orden, String fondo, int capas, double[] velocidades, int scrollX, int scrollY) throws Exception {
         JsonObject c = obj("name", t("cat." + id, nombre), "sort_number", orden, "display_mode", "node",
-            "background_width", 512, "background_height", 512, "max_scroll_x", scrollX, "max_scroll_y", scrollY, "background_texture_zoom_multiplier", 0.5);
+            "background_width", 512, "background_height", 512, "max_scroll_x", scrollX, "max_scroll_y", scrollY);
         c.add("icon", iconoObj(icono));
         JsonArray arr = new JsonArray();
         for (int i = 0; i < capas; i++) {
@@ -141,7 +141,8 @@ public class Guia {
         }
         E abre(String categoria) { abreCategoria = categoria; return this; }
         void guardar() throws Exception {
-            JsonObject o = obj("category", cat, "name", t(clave("nombre"), nombre), "x", x, "y", y);
+            int dx = cat.equals("primeros_pasos") ? -12 : cat.equals("teclas") ? -6 : cat.equals("mods") ? -12 : 0;
+            JsonObject o = obj("category", cat, "name", t(clave("nombre"), nombre), "x", x + dx, "y", y);
             o.add("icon", iconoObj(icono));
             if (desc != null) o.addProperty("description", t(clave("desc"), desc));
             if (fondo != 0) o.addProperty("background_v_index", fondo);
@@ -372,6 +373,7 @@ public class Guia {
             {"visuality-forge", "minecraft:amethyst_shard"}, {"bettergrassify", "minecraft:grass_block"}, {"fwa", "minecraft:chest"}, {"reimagined-intro", "minecraft:painting"},
             {"immersive-hotbar", "minecraft:iron_sword"}, {"immersive-armor-hud", "minecraft:iron_chestplate"}, {"aggroindicator", "minecraft:zombie_head"},
             {"cinematic-respawn", "minecraft:recovery_compass"}, {"fancy-toasts", "minecraft:goat_horn"}, {"distinct-potions", "minecraft:potion"}, {"stylish-effects", "minecraft:brewing_stand"},
+            {"item-borders", "minecraft:gold_ingot"}, {"chatanimation", "minecraft:oak_sign"}, {"blur-plus", "minecraft:tinted_glass"}, {"particular-reforged", "minecraft:blaze_powder"}, {"modelfix", "minecraft:scaffolding"}, {"loading-backgrounds", "minecraft:map"}, {"better-world-loading", "minecraft:clock"}, {"rrls", "minecraft:ender_pearl"}, {"yungs-menu-tweaks", "minecraft:oak_hanging_sign"}, {"dark-window-bar", "minecraft:black_stained_glass"}, {"smooth-gui", "minecraft:feather"}, {"minecraft-cursor", "minecraft:arrow"}, {"satisfying-buttons", "minecraft:stone_button"}, {"clean-tooltips", "minecraft:paper"}, {"raised", "minecraft:piston"}, {"beautified-chat-client", "minecraft:name_tag"}, {"lambdynamiclights", "minecraft:lantern"},
             {"enhanced-boss-bars-mod", "minecraft:dragon_head"}, {"cubes-without-borders", "minecraft:item_frame"}, {"no_fog", "minecraft:white_stained_glass"},
         };
         for (String[] p : m) ICONOS.put(p[0], p[1]);

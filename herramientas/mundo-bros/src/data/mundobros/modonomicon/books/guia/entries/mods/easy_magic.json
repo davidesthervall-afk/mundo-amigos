@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.easy_magic.nombre",
-  "x": 16,
+  "x": 4,
   "y": 5,
   "icon": {
     "item": "minecraft:enchanting_table"

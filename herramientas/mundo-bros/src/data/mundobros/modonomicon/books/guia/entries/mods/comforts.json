@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.comforts.nombre",
-  "x": 4,
+  "x": -8,
   "y": 5,
   "icon": {
     "item": "comforts:sleeping_bag_red"

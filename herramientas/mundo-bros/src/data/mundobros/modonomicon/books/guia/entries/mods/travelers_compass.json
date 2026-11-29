@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.travelers_compass.nombre",
-  "x": 6,
+  "x": -6,
   "y": 9,
   "icon": {
     "item": "minecraft:recovery_compass"

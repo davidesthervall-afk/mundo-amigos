@@ -4,7 +4,7 @@
   "x": -1,
   "y": 7,
   "icon": {
-    "item": "minecraft:painting"
+    "item": "minecraft:clock"
   },
   "description": "book.mundobros.guia.e.bonito.better_world_loading.desc",
   "pages": [

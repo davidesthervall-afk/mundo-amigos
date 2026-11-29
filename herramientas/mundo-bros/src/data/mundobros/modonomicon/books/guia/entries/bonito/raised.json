@@ -4,7 +4,7 @@
   "x": 5,
   "y": 9,
   "icon": {
-    "item": "minecraft:painting"
+    "item": "minecraft:piston"
   },
   "description": "book.mundobros.guia.e.bonito.raised.desc",
   "pages": [

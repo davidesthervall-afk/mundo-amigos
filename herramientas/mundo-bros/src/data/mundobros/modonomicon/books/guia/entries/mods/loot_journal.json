@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.loot_journal.nombre",
-  "x": 24,
+  "x": 12,
   "y": 17,
   "icon": {
     "item": "minecraft:writable_book"

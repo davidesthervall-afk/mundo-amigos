@@ -4,7 +4,7 @@
   "x": 5,
   "y": 7,
   "icon": {
-    "item": "minecraft:painting"
+    "item": "minecraft:black_stained_glass"
   },
   "description": "book.mundobros.guia.e.bonito.dark_window_bar.desc",
   "pages": [

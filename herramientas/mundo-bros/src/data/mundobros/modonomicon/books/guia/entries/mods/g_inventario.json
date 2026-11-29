@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.g_inventario.nombre",
-  "x": 10,
+  "x": -2,
   "y": 0,
   "icon": {
     "item": "minecraft:chest"

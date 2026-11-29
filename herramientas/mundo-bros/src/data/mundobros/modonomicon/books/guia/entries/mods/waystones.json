@@ -1,7 +1,7 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.waystones.nombre",
-  "x": -1,
+  "x": -13,
   "y": 3,
   "icon": {
     "item": "waystones:waystone"

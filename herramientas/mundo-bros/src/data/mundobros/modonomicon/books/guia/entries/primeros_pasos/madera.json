@@ -1,7 +1,7 @@
 {
   "category": "primeros_pasos",
   "name": "book.mundobros.guia.e.primeros_pasos.madera.nombre",
-  "x": 0,
+  "x": -12,
   "y": 0,
   "icon": {
     "item": "minecraft:oak_log"
