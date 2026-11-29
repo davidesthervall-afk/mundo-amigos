@@ -16,6 +16,9 @@ function Show-Menu {
     Write-Host '   3) Ver la lista de mods'
     Write-Host '   4) Actualizar todos los mods'
     Write-Host '   5) Sincronizar el servidor de exaroton'
+    Write-Host '   6) Agregar lo que está en la carpeta buzon'
+    Write-Host '   7) Revisar teclas repetidas (y arreglar las de configuración)'
+    Write-Host '   8) Ver el estado del servidor'
     Write-Host '   0) Salir'
     Write-Host ''
 }
@@ -43,6 +46,9 @@ while ($true) {
                 if (Test-Path $sincronizar) { & $sincronizar }
                 else { Write-Host '  La sincronización con exaroton todavía no está configurada.' -ForegroundColor Yellow }
             }
+            '6' { & (Join-Path $PSScriptRoot 'procesar-buzon.ps1') }
+            '7' { & (Join-Path $PSScriptRoot 'revisar-teclas.ps1') -Arreglar }
+            '8' { & (Join-Path $PSScriptRoot 'servidor.ps1') Estado }
             '0' { return }
             default { Write-Host '  Opción no válida.' -ForegroundColor Yellow }
         }
