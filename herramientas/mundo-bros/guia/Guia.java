@@ -25,7 +25,7 @@ public class Guia {
     static String parrafos(String... ps) {
         StringBuilder b = new StringBuilder();
         for (int i = 0; i < ps.length; i++) {
-            if (i > 0) b.append(ps[i].startsWith("- ") ? "\\\n\n" : "\\\n\\\n"); // antes de una lista basta una línea vacía
+            if (i > 0) b.append(ps[i].startsWith("- ") ? "\n\n" : "\\\n\\\n"); // antes de una lista basta una línea vacía
             b.append(ps[i]);
         }
         return b.toString();
@@ -481,7 +481,7 @@ public class Guia {
         String id = s.replaceAll("[^a-z0-9_]", "_");
         E e = new E(cat, id, nombre, corto(que), ICONOS.getOrDefault(s, cat.equals("bonito") ? "minecraft:painting" : "minecraft:book"), x, y);
         if (padre != null) e.padre(padre);
-        String texto = que + (usos.isEmpty() ? "" : "\\\n\\\n" + ORO + "Cómo se usa" + FIN + "\\\n\n" + lista(usos.toArray(new String[0]))) + teclaTxt;
+        String texto = que + (usos.isEmpty() ? "" : "\\\n\\\n" + ORO + "Cómo se usa" + FIN + "\n\n" + lista(usos.toArray(new String[0]))) + teclaTxt;
         e.texto(nombre, texto).guardar();
     }
     static String corto(String s) { return s.length() <= 48 ? s : s.substring(0, 45).replaceAll("\\s+\\S*$", "") + "…"; }
