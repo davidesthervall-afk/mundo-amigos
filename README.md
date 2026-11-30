@@ -9,9 +9,9 @@ Solo se hace una vez:
 
 1. Descarga **[Instalar.bat](https://davidesthervall-afk.github.io/mundo-amigos/instalador/Instalar.bat)** y ábrelo con doble clic.
    - Si Windows muestra *"Windows protegió su PC"*, toca **Más información** → **Ejecutar de todas formas**.
-2. Se abre **Prism Launcher** con la instancia **Mundo Amigos** ya agregada.
+2. Se abre **Prism Launcher** con la instancia **Mundo Bros** ya agregada.
 3. Inicia sesión con tu **cuenta de Microsoft** (el botón de cuentas, arriba a la derecha).
-4. Selecciona **Mundo Amigos** y dale a **Iniciar**.
+4. Selecciona **Mundo Bros** y dale a **Iniciar**.
 
 Cada vez que abras el juego, primero aparece una ventanita que descarga los mods nuevos y borra los que ya no se usan. Después abre Minecraft normal.
 
