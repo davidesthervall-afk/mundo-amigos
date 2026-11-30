@@ -13,7 +13,7 @@ if not exist "%PRISM%" set "PRISM=%ProgramFiles%\PrismLauncher\prismlauncher.exe
 if not exist "%PRISM%" goto :manual
 echo.
 echo  [2/2] Agregando la instancia "Mundo Bros" a Prism Launcher...
-start "" "%PRISM%" --import "https://davidesthervall-afk.github.io/mundo-amigos/instalador/MundoAmigos.zip"
+start "" "%PRISM%" --import "https://davidesthervall-afk.github.io/mundo-amigos/instalador/Mundo%%20Bros.zip"
 echo.
 echo  En la ventana de Prism Launcher:
 echo    1. Si pregunta, dale OK para importar "Mundo Bros".
@@ -29,8 +29,8 @@ exit /b 0
 echo.
 echo  No se pudo instalar Prism Launcher automaticamente.
 echo  1. Descargalo de https://prismlauncher.org e instalalo.
-echo  2. Descarga https://davidesthervall-afk.github.io/mundo-amigos/instalador/MundoAmigos.zip
-echo  3. Arrastra MundoAmigos.zip a la ventana de Prism Launcher.
+echo  2. Descarga https://davidesthervall-afk.github.io/mundo-amigos/instalador/Mundo%%20Bros.zip
+echo  3. Arrastra Mundo Bros.zip a la ventana de Prism Launcher.
 echo.
 pause
 exit /b 1

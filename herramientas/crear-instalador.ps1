@@ -10,7 +10,7 @@ $ErrorActionPreference = 'Stop'
 $raiz = Split-Path $PSScriptRoot -Parent
 $config = [System.IO.File]::ReadAllText((Join-Path $PSScriptRoot 'config.json')) | ConvertFrom-Json
 $plantilla = Join-Path $raiz 'instalador\plantilla'
-$zip = Join-Path $raiz 'instalador\MundoAmigos.zip'
+$zip = Join-Path $raiz 'instalador\Mundo Bros.zip'
 $bat = Join-Path $raiz 'instalador\Instalar.bat'
 $utf8 = New-Object System.Text.UTF8Encoding $false
 
@@ -58,7 +58,7 @@ $lineas = @(
     'if not exist "%PRISM%" goto :manual'
     'echo.'
     'echo  [2/2] Agregando la instancia "Mundo Bros" a Prism Launcher...'
-    ('start "" "%PRISM%" --import "' + $config.zipUrl + '"')
+    ('start "" "%PRISM%" --import "' + $config.zipUrl.Replace('%', '%%') + '"')
     'echo.'
     'echo  En la ventana de Prism Launcher:'
     'echo    1. Si pregunta, dale OK para importar "Mundo Bros".'
@@ -74,8 +74,8 @@ $lineas = @(
     'echo.'
     'echo  No se pudo instalar Prism Launcher automaticamente.'
     'echo  1. Descargalo de https://prismlauncher.org e instalalo.'
-    ('echo  2. Descarga ' + $config.zipUrl)
-    'echo  3. Arrastra MundoAmigos.zip a la ventana de Prism Launcher.'
+    ('echo  2. Descarga ' + $config.zipUrl.Replace('%', '%%'))
+    'echo  3. Arrastra Mundo Bros.zip a la ventana de Prism Launcher.'
     'echo.'
     'pause'
     'exit /b 1'
