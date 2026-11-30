@@ -5,9 +5,9 @@ simulationDistance:8
 graphicsMode:1
 ao:true
 biomeBlendRadius:2
-maxFps:120
+maxFps:150
 enableVsync:false
-fullscreen:false
+fullscreen:true
 guiScale:0
 particles:0
 mipmapLevels:4
@@ -21,6 +21,28 @@ tutorialStep:none
 joinedFirstServer:true
 syncChunkWrites:false
 telemetryOptInExtra:false
-soundCategory_music:0.5
-resourcePacks:["vanilla","fabric","file/LowOnFire v26.2§8.zip","file/Saturated-mc1.21.4-v3.5.zip"]
+soundCategory_music:0.5052816901408451
+resourcePacks:["serilum_mod_translations","vanilla","fabric","generated/fragmentum_layer","mod_resources","moonlight:merged_pack","file/EvenBetterEnchants_v2_r1.zip","file/Icons v.1.14.zip","file/LowOnFire v26.2§8.zip","file/cubic-sun-moon-v1.8.5.zip","file/enchant icons 1.21 v1.3.zip","file/Saturated-mc1.21.4-v3.5.zip","file/BeagleNF404\u0027s UI - v1.4.zip"]
 incompatibleResourcePacks:["file/Saturated-mc1.21.4-v3.5.zip"]
+fov:0.5
+fovEffectScale:1.0
+glintSpeed:0.5
+glintStrength:0.75
+gamma:0.5
+menuBackgroundBlurriness:5
+attackIndicator:1
+bobView:true
+showSubtitles:false
+darkMojangStudiosBackground:false
+soundCategory_master:1.0
+soundCategory_ambient:1.0
+soundCategory_weather:1.0
+soundCategory_block:1.0
+soundCategory_hostile:1.0
+soundCategory_neutral:1.0
+soundCategory_player:1.0
+soundCategory_record:1.0
+soundCategory_voice:1.0
+chatScale:1.0
+chatOpacity:1.0
+entityDistanceScaling:1.0

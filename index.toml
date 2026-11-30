@@ -18,7 +18,7 @@ hash = "361db0972c3929c01b3c5feacf1734f50f98fe300aaf7d7b12b641ed6c9b247e"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "a2b3149abc661d577caad80cbd927c98186a187933f9dcb25476a3bf7f1dd23c"
+hash = "46cbb46cca202d8f23151ccf89548e8621e69237010b4d1ae1d37ebf560423fa"
 
 [[files]]
 file = "config/quickerconnectbutton.json5"
