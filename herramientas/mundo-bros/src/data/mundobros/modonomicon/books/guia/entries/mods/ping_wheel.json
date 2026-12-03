@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.ping_wheel.nombre",
+  "x": 12,
+  "y": 19,
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "description": "book.mundobros.guia.e.mods.ping_wheel.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.ping_wheel.0.t",
+      "title": "book.mundobros.guia.e.mods.ping_wheel.0.titulo"
+    }
+  ]
+}

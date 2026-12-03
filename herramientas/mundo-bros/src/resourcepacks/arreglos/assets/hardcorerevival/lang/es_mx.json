@@ -1,0 +1,16 @@
+{
+    "gui.hardcorerevival.knocked_out":  "Estás noqueado",
+    "gui.hardcorerevival.die":  "%1$s Aceptar tu destino %1$s",
+    "gui.hardcorerevival.open_death_screen":  "Presiona %s para morir.",
+    "gui.hardcorerevival.close_death_screen":  "Presiona Esc para mirar alrededor.",
+    "gui.hardcorerevival.hold_to_rescue":  "Mantén %s para levantarlo.",
+    "gui.hardcorerevival.rescue_time_left":  "Quedan %d segundos para que te rescaten",
+    "gui.hardcorerevival.wait_for_rescue":  "Espera a que un amigo te levante o acepta tu destino.",
+    "gui.hardcorerevival.being_rescued":  "Te están levantando...",
+    "gui.hardcorerevival.rescuing":  "Levantando a %s",
+    "death.attack.not_rescued_in_time":  "%1$s no fue rescatado a tiempo",
+    "death.attack.not_rescued_in_time.player":  "%1$s no fue rescatado a tiempo",
+    "stat.hardcorerevival.knockouts":  "Veces noqueado",
+    "stat.hardcorerevival.times_rescued":  "Veces rescatado",
+    "stat.hardcorerevival.players_revived":  "Jugadores levantados"
+}

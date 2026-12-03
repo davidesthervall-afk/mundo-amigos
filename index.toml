@@ -14,7 +14,7 @@ hash = "7a144f197fcbedfe6537297bfea4287f0c72b5012db36b54fe8a519d306afd68"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "361db0972c3929c01b3c5feacf1734f50f98fe300aaf7d7b12b641ed6c9b247e"
+hash = "b5a28ce7044bade11ad9ec45c73cf72261a68a9b6dc11c77255a2c9c266db40f"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -161,6 +161,11 @@ hash = "fcfacd2acbc4c9d3e62406ff7d212412324dd7767a0fd2ff4f58c91ac51c8850"
 metafile = true
 
 [[files]]
+file = "mods/chatimage.pw.toml"
+hash = "ab86397cfb46c63da961139edf09c8511f0bcafcfaac04844e43e756521330ef"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 hash = "68cc51e721e993a8b7a2cbaf45369933b22b07a9c82327ab14757ee10684aa81"
 metafile = true
@@ -226,6 +231,11 @@ hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
+file = "mods/coroutil.pw.toml"
+hash = "d901f874a1e09747b8d0d072c38c426eceead1f29c8ba36680f8f0082996b152"
+metafile = true
+
+[[files]]
 file = "mods/corpse.pw.toml"
 hash = "50f0fe22bec82ed6336a259931394271a1ebb71bb77e682ee233d96134305ccd"
 metafile = true
@@ -253,6 +263,11 @@ metafile = true
 [[files]]
 file = "mods/dark-window-bar.pw.toml"
 hash = "fdd46c7e64a7cfbd91b0bfc838cc79caf6ab081ae481e49e8b7e529d476fc4ab"
+metafile = true
+
+[[files]]
+file = "mods/death-backup.pw.toml"
+hash = "38a5cdf417d0466c83bac958717ac4eb9dfd1da71d6fa32434628e630c1ba852"
 metafile = true
 
 [[files]]
@@ -331,6 +346,11 @@ hash = "a45c329c4b342e78f2f8b7fd8263b6fd5a133e088d7738900f18c6b8fb31eca3"
 metafile = true
 
 [[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "a72d0e28aaf0b93d674ac2ba92d9713e63cb91df21739bc7d72db5477a299f32"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
@@ -373,6 +393,11 @@ metafile = true
 [[files]]
 file = "mods/grind-enchantments.pw.toml"
 hash = "c0b2d4b3c5f658cbcdf2cd3fee5af0b3591aa0d9fe46ace7bf32411112b48234"
+metafile = true
+
+[[files]]
+file = "mods/hardcore-revival.pw.toml"
+hash = "b40bf18d55e384abd8799b611c84a264518e4fc6aed6f49aa568a49578bae083"
 metafile = true
 
 [[files]]
@@ -557,7 +582,7 @@ metafile = true
 
 [[files]]
 file = "mods/mundo-bros.pw.toml"
-hash = "a2c41845fcb983e655b765c1d07e61e472a4fae574058a4c0b6a0f41dd9396eb"
+hash = "598d874e1f5b27f36737f6d0e1dc0d601443f88c36f19465e5becc89fd86d140"
 metafile = true
 
 [[files]]
@@ -586,8 +611,23 @@ hash = "cb40fc0e1e0a3338d57b34a5ba2612ae9a9f0e32619695c4da637a98b4e52cf3"
 metafile = true
 
 [[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
+metafile = true
+
+[[files]]
 file = "mods/particular-reforged.pw.toml"
 hash = "45d6f9ac203536d03136d75dff52c381daf72311af19bc12805a007b31c8f112"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "650330109d21831664d2ff597c7a90200eda69a1efaca4e9b0b6b6297ac3c364"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
@@ -631,6 +671,11 @@ hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
 metafile = true
 
 [[files]]
+file = "mods/reworked-locator-bar.pw.toml"
+hash = "dfabefb181829e43daa5cc4efaaa116e44a7d7169cfed4b114fab909201597cd"
+metafile = true
+
+[[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "ab9fa0420ffe992478359b25d95b2ecf92a87d63b1e12c948132652d4c1ea027"
 metafile = true
@@ -653,6 +698,11 @@ metafile = true
 [[files]]
 file = "mods/sensible-stackables.pw.toml"
 hash = "d68120fbb2e90e41b398c8168b87a8397fbe4b65e6771240f5ae2ef31ee2d5a6"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "33454564d216f62d011ac78fc0aa2a49977ac1161f10f4accb1d33a9934969df"
 metafile = true
 
 [[files]]
@@ -696,6 +746,11 @@ hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
 file = "mods/stylish-effects.pw.toml"
 hash = "bb1a2b476e6ebd3b6deef2047f7a4ae3a0b8dfcd967bff710dede2803bd9b5bd"
 metafile = true
@@ -718,6 +773,11 @@ metafile = true
 [[files]]
 file = "mods/torchmaster.pw.toml"
 hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "b2dcebb6846f2835104715e6baf93a54fb6e606f2731b2fbfa35c3dd22c01874"
 metafile = true
 
 [[files]]
@@ -768,6 +828,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "870219130f6ab3005d0ed77ff73070074bd2780f09ef67f57d5d9a2199b40e9f"
+metafile = true
+
+[[files]]
+file = "mods/what-are-they-up-to.pw.toml"
+hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]

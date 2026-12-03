@@ -117,3 +117,4 @@ key_key.raised.options:key.keyboard.unknown:
 key_key.mundobros.guia:key.keyboard.h:
 key_treechop.key.open_settings_overlay:key.keyboard.unknown:
 key_justzoom.keybinds.keybind.zoom:key.keyboard.z:
+key_key.trade_cycling.cycle_trades:key.keyboard.unknown:

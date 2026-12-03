@@ -1,0 +1,17 @@
+{
+  "category": "bonito",
+  "name": "book.mundobros.guia.e.bonito.what_are_they_up_to.nombre",
+  "x": -7,
+  "y": 13,
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "description": "book.mundobros.guia.e.bonito.what_are_they_up_to.desc",
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.bonito.what_are_they_up_to.0.t",
+      "title": "book.mundobros.guia.e.bonito.what_are_they_up_to.0.titulo"
+    }
+  ]
+}

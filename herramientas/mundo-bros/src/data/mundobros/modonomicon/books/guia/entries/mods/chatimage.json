@@ -1,0 +1,22 @@
+{
+  "category": "mods",
+  "name": "book.mundobros.guia.e.mods.chatimage.nombre",
+  "x": 14,
+  "y": 19,
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "description": "book.mundobros.guia.e.mods.chatimage.desc",
+  "parents": [
+    {
+      "entry": "mods/g_informacion"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "book.mundobros.guia.e.mods.chatimage.0.t",
+      "title": "book.mundobros.guia.e.mods.chatimage.0.titulo"
+    }
+  ]
+}

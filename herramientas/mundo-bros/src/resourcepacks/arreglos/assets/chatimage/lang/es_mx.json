@@ -1,0 +1,15 @@
+{
+    "codename.chatimage.default":  "Imagen",
+    "process.chatimage.message":  "Cargando imagen...%s%%",
+    "loading.chatimage.exception":  "Cargando imagen...",
+    "file_not_found.chatimage.exception":  "\n↑No se encontró el archivo",
+    "file_load_error.chatimage.exception":  "No se pudo cargar la imagen",
+    "other_error.chatimage.exception":  "Error desconocido",
+    "server_file_load_error.chatimage.exception":  "No se pudo cargar la imagen desde el servidor",
+    "image_type_not_support.chatimage.exception":  "Tipo de imagen no compatible",
+    "file_too_large.chatimage.exception":  "La imagen es demasiado grande",
+    "timeout.chatimage.exception":  "Tardó demasiado",
+    "invalid_image_url.chatimage.exception":  "\n↑Enlace de imagen no válido",
+    "invalid_url.chatimage.exception":  "\n↑Enlace no válido",
+    "loading_from_server.chatimage.exception":  "Cargando imágenes del servidor..."
+}

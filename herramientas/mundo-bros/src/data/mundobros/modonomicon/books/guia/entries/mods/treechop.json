@@ -1,8 +1,8 @@
 {
   "category": "mods",
   "name": "book.mundobros.guia.e.mods.treechop.nombre",
-  "x": 9,
-  "y": 7,
+  "x": 7,
+  "y": 9,
   "icon": {
     "item": "minecraft:iron_axe"
   },
