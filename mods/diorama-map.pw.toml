@@ -1,13 +1,13 @@
 name = "Diorama"
-filename = "diorama-0.11.0+neoforge-1.21.1.jar"
+filename = "diorama-0.12.0-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/NdN1l4hm/diorama-0.11.0%2Bneoforge-1.21.1.jar"
-hash-format = "sha512"
-hash = "7c757f971c0c154d30776b5e17f91e1d4d3848cf0109bc80677b71059f0a73851540e924a76f56942bbd3131ce0c15e64508fe65cb833021cc1f5c5d6e456e09"
+hash-format = "sha1"
+hash = "ada0f21e096c66f5b172760f82669572ca9a2579"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "kwpTgbCk"
-version = "NdN1l4hm"
+[update.curseforge]
+file-id = 9858916
+project-id = 1748961
