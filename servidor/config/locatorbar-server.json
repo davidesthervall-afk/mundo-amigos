@@ -1,0 +1,15 @@
+{
+  "style": "REWORKED",
+  "showCoordinates": false,
+  "showDays": false,
+  "showWorldDirections": true,
+  "playerMarkerType": "HEADS",
+  "maxVisiblePlayers": 16,
+  "playerMarkerFadeStartDistance": 150.0,
+  "playerMarkerFadeToMinDistance": 350.0,
+  "playerMarkerHideDistance": 6.0E7,
+  "playerMarkerMinAlphaPercent": 40.0,
+  "showWaypoints": false,
+  "maxVisibleWaypoints": 16,
+  "showDeathWaypoint": false
+}
