@@ -33,6 +33,10 @@ file = "config/inventoryhud-client.toml"
 hash = "0f95e36e6c50534feb2a2219f153b367c3505b679719e19ca9f078bb158f57c1"
 
 [[files]]
+file = "config/jade/jade.json"
+hash = "f6b3facb3f6663e943794c852081437b7e66a3eba4d92e9b950bb2b08c257445"
+
+[[files]]
 file = "config/lambdynlights.toml"
 hash = "46ba345b29c28b078248a023a5c8927e952ce52535e6fc561bb72541e7db334a"
 
