@@ -1,0 +1,13 @@
+name = "XPlus Autofish (Fabric / Forge / NeoForge)"
+filename = "xplus-autofish-2.0.0-neoforged-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2H1rLgy4/versions/g9LOAUWw/xplus-autofish-2.0.0-neoforged-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "d395f6bfcae8bdc656d7132a048660903df5caff4ca2cacde475cb69058889b79db0ce99ed6456acea2ffd232c584fa3a715be12a66a23d43cc48d04f14b4d5c"
+
+[update]
+[update.modrinth]
+mod-id = "2H1rLgy4"
+version = "g9LOAUWw"

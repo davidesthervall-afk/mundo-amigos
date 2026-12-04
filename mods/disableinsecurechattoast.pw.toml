@@ -1,0 +1,13 @@
+name = "Disable Insecure Chat Toast"
+filename = "disableinsecurechattoast-neoforge-mc1.21-1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/i090SePT/versions/xaLqsj2q/disableinsecurechattoast-neoforge-mc1.21-1.2.1.jar"
+hash-format = "sha512"
+hash = "75055bc3c20ed689a24be4f601652ab0f49a2cb74f07f4806f604b995ac171f2b9b3ca5ff7bd888aa9442681b084cdc33a20ba380f0f635d208b01d280af845a"
+
+[update]
+[update.modrinth]
+mod-id = "i090SePT"
+version = "xaLqsj2q"

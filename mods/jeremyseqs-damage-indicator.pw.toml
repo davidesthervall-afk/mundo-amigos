@@ -1,0 +1,13 @@
+name = "JeremySeq's Damage Indicator"
+filename = "jdamageindicators-neoforge-1.21.1-2.3.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SGJfwZzw/versions/ha0cOPOW/jdamageindicators-neoforge-1.21.1-2.3.1.jar"
+hash-format = "sha512"
+hash = "1ba65cf95fbb2c8de98978d123d3a7df6f385c9d8a8f13278082b9c4f1a8f95324cc86e8f7dfa37ee3b6485aa2377c5ab3ed5220275c2eea8f33fafabc7828c7"
+
+[update]
+[update.modrinth]
+mod-id = "SGJfwZzw"
+version = "ha0cOPOW"

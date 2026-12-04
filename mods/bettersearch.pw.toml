@@ -1,0 +1,13 @@
+name = "Better Search"
+filename = "bettersearch-neoforge-1.21.1-1.6.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/URxm65AM/versions/pgGNoNZc/bettersearch-neoforge-1.21.1-1.6.4.jar"
+hash-format = "sha512"
+hash = "e0edc578615b2f809e9ee780e0afa32fc0d225f151198d565d73e843bbe1af26d1a2e792a46c12526687c0a30d2f8443a1a44d2f4a8ff012c3c972dc0ed675fd"
+
+[update]
+[update.modrinth]
+mod-id = "URxm65AM"
+version = "pgGNoNZc"
