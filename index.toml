@@ -21,6 +21,14 @@ file = "config/defaultoptions/options.txt"
 hash = "46cbb46cca202d8f23151ccf89548e8621e69237010b4d1ae1d37ebf560423fa"
 
 [[files]]
+file = "config/hardcorerevival-common.toml"
+hash = "f342a053e3646a115c4d18646c3f1ebde3ea6adc5a92f1c7775c8a08714956be"
+
+[[files]]
+file = "config/pingwheel.json"
+hash = "b4e889c6713522d125c54d65e8685ac039237f47da7da53a75d2d3e516248478"
+
+[[files]]
 file = "config/quickerconnectbutton.json5"
 hash = "caba4e27d0cbc04e3f3ac94da79d82f19b284bd903808d72cdea90dc66c39c92"
 
@@ -43,6 +51,10 @@ hash = "935f54744427febaa748aa9e96896eb4212295542adbedea1bceedfdbdec2384"
 [[files]]
 file = "config/watut-client.toml"
 hash = "5ab8d476b56be1caf4bc0e67e3c7578da6b5c3e113410b8f8a1271fd703ddd6f"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "0493e7b4425f127bb24e6df2faa26f5727a4dcaeefcfd322ecd97c6b3201d7b9"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
