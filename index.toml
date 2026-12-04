@@ -33,6 +33,10 @@ file = "config/inventoryhud-client.toml"
 hash = "0f95e36e6c50534feb2a2219f153b367c3505b679719e19ca9f078bb158f57c1"
 
 [[files]]
+file = "config/lambdynlights.toml"
+hash = "46ba345b29c28b078248a023a5c8927e952ce52535e6fc561bb72541e7db334a"
+
+[[files]]
 file = "config/obscuria/loot_journal-client.toml"
 hash = "503c7a7fbba50201847a53ee1547b35e4b15bd0020d222f900904c80e55c8841"
 
