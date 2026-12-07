@@ -3,11 +3,6 @@ filename = "jeiingredientalerts-1.21.1-neoforge-1.0.0.jar"
 side = "server"
 
 [download]
-hash-format = "sha1"
-hash = "d7f8f0eb1fb0f76ef4243b13a91fd6bfd0328245"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9769344
-project-id = 1825677
+url = "https://davidesthervall-afk.github.io/mundo-amigos/archivos/jeiingredientalerts-1.21.1-neoforge-1.0.0.jar"
+hash-format = "sha256"
+hash = "dbc1728f42a60e5f51746db0fa8b447d2acdf5b442a507775326673e07a26a86"
