@@ -69,6 +69,10 @@ file = "config/sensible_stackables/config.toml"
 hash = "935f54744427febaa748aa9e96896eb4212295542adbedea1bceedfdbdec2384"
 
 [[files]]
+file = "config/smoothgui.json"
+hash = "4c83437382a6c6ad59f332a0ab113c7d431f3778854d1cf14877aaf5ea12b34f"
+
+[[files]]
 file = "config/stylisheffects-client.toml"
 hash = "0732a4fa0c23e2830ea7136351ece5bb72d63604850cd689bf6481a414d202fc"
 
