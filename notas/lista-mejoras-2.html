@@ -1,0 +1,50 @@
+<h2 class="sr-only">Segunda lista de mejoras para Mundo Bros con casillas, explicación y recomendación</h2>
+<style>
+.g{margin:0 0 20px}.g h3{font-size:14px;font-weight:500;color:var(--text-secondary);margin:0 0 4px}.g p.s{font-size:13px;color:var(--text-muted);margin:0 0 8px}
+.it{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:0.5px solid var(--border);border-radius:var(--radius);margin-bottom:6px;cursor:pointer;background:var(--surface-2)}
+.it:hover{border-color:var(--border-strong)}.it input{margin-top:3px;flex:none}
+.it b{font-weight:500;font-size:14px}.it span{display:block;font-size:13px;color:var(--text-secondary);line-height:1.55;margin-top:2px}
+.it em{display:block;font-style:normal;font-size:12px;color:var(--text-muted);margin-top:3px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}.n{font-size:13px;color:var(--text-secondary)}
+</style>
+<div id="f"></div>
+<div class="bar"><button id="go">Aplicar lo marcado ↗</button><button id="todo">Marcar todo</button><button id="nada">Desmarcar todo</button><span class="n" id="n"></span></div>
+<script>
+const G=[
+["Supervivencia y objetos","Se cambia en el servidor y vale para todos.",[
+ ["grind","Piedra de afilar que reinicia el yunque",1,"Cada vez que reparas o encantas en el yunque, el objeto se vuelve más caro de trabajar. Con esto, una piedra de afilar más un diamante le borra ese costo acumulado.","Así tu pico o tu espada favorita se pueden seguir reparando para siempre."],
+ ["corpse_amigos","Tus amigos pueden abrir tu cuerpo",0,"Hoy solo el dueño puede sacar las cosas de su cuerpo después de morir. Con esto, un amigo que esté cerca puede recogerlas y guardártelas.","Útil si mueres lejos o en un lugar peligroso. Como contra, cualquiera podría quedarse con tus cosas."],
+ ["megatorch","Mega Antorcha con el doble de alcance",1,"La Mega Antorcha de Torchmaster impide que aparezcan monstruos a 64 bloques. Con esto, el alcance sube a 128 bloques.","Una sola cubre una base grande o una aldea entera."],
+ ["bebes","Cargar crías de animales con Carry On",1,"Hoy Carry On no deja levantar animales bebé. Con esto puedes mover terneros, cerditos y otras crías en brazos.","Facilita armar corrales sin tener que guiarlos con comida."],
+ ["cosecha_xp","Ganar un poco de experiencia al cosechar",0,"Al cosechar con clic derecho no se gana nada extra. Con esto, cada cultivo maduro da un poco de experiencia.","Sirve para juntar niveles de forma tranquila y le da sentido a tener granjas grandes."],
+ ["fogata","Fogata que cura más lejos",0,"Hoy la fogata da regeneración a 16 bloques. Con esto, el alcance sube a 24 bloques.","Una fogata en medio de la base cura a todos sin que tengan que acercarse."],
+ ["artefactos","Artefactos un poco más comunes",0,"Los artefactos (objetos especiales del mod Artifacts) salen en campamentos bajo tierra y de algunos mobs. Con esto aparecen un 50 % más seguido.","Más motivo para explorar cuevas. Los campamentos nuevos solo salen en zonas que todavía nadie ha recorrido."],
+ ["ws_globales","Todos pueden administrar Waystones globales",0,"Las Waystones globales sirven para todos, pero hoy solo tú puedes cambiarlas. Con esto, cualquiera puede renombrarlas o configurarlas.","Más cómodo si tus amigos construyen sus propias bases. Como contra, cualquiera podría cambiarlas."],
+ ["ws_salvajes","Más Waystones en el mundo",0,"Hoy aparece una Waystone salvaje cada 25 chunks, más o menos. Con esto aparece una cada 15.","Viajar sería más fácil. Solo afecta las zonas que todavía no se han generado."]]],
+["Reglas del mundo","Se cambian con un comando en el servidor, sin reiniciar.",[
+ ["fantasmas","Sin fantasmas",1,"Los fantasmas (Phantoms) aparecen si pasas varias noches sin dormir. Con esto dejan de aparecer.","Ideal si no siempre todos duermen al mismo tiempo. Los sacos y hamacas de Comforts ya los evitan, pero solo a quien los usa."],
+ ["fuego","El fuego no se propaga",1,"Un rayo o la lava pueden quemar una casa de madera entera. Con esto el fuego sigue quemando donde está, pero no se extiende.","Protege las construcciones de tus amigos, que todavía no tienen experiencia."],
+ ["creepers","Las explosiones no rompen bloques",0,"Esto apaga que los creepers destruyan construcciones. Ojo: es la regla vanilla mobGriefing y también apaga otras cosas.","Los aldeanos ya no cosechan, los endermen no mueven bloques y las ovejas no comen pasto. Por eso no viene marcada."],
+ ["dificil","Dificultad difícil",0,"Hoy está en normal. En difícil los monstruos pegan más fuerte y pueden romper puertas de madera, y el hambre puede matarte.","Más desafío. Con amigos sin experiencia puede frustrar al principio."],
+ ["vista","Distancia de visión del servidor de 10 a 12",0,"Cada jugador vería 2 chunks más de mundo real, además de lo que ya dibuja Distant Horizons.","Gasta más memoria y procesador en exaroton, así que conviene probarlo."]]],
+["Efectos visuales","Van en el pack: los ve cada uno en su juego.",[
+ ["luciernagas","Luciérnagas de noche",1,"Particular tiene luciérnagas apagadas. Con esto aparecen de noche en pantanos, bosques y cerca del agua.","Se ven muy bien con tu shader y casi no pesan."],
+ ["ondas","Ondas de lluvia en el agua",1,"Hoy la lluvia cae sobre el agua sin dejar marca. Con esto se ven círculos donde cae cada gota.","Un detalle chico que hace la lluvia más real."],
+ ["aliento","Aliento visible en el frío",1,"En biomas nevados y montañas, los jugadores y los animales sueltan vaho al respirar.","Solo aparece en lugares fríos, así que no molesta en el resto del mundo."],
+ ["burbujas","Burbujas en cofres y barriles bajo el agua",0,"Al abrir un cofre o un barril bajo el agua salen unas burbujitas.","Es puramente decorativo."],
+ ["temblor","Temblor de pantalla con explosiones",0,"La pantalla tiembla un poco cuando algo explota cerca.","Da más impacto, pero a algunos les marea."]]],
+["Funciones nuevas en el mod Mundo Bros","Las programo yo dentro de tu mod; van para todos.",[
+ ["regalo","Regalo diario al entrar",0,"La primera vez que cada uno entra en el día recibe un regalo chico, como pan, antorchas o algo de experiencia, con un mensaje de Mundo Bros.","Le da a tus amigos un motivo para entrar seguido."],
+ ["records","Récords en la lista de Tab",0,"Además de las muertes, la lista de Tab iría cambiando cada pocos segundos entre tiempo jugado, mobs eliminados y bloques minados.","Un poco de competencia sana entre amigos."],
+ ["aviso_reinicio","Aviso antes de reiniciar el servidor",1,"Cuando yo vaya a reiniciar el servidor, todos ven en pantalla una cuenta regresiva de 1 minuto.","Así nadie pierde lo que estaba haciendo."]]]
+];
+const f=document.getElementById('f');
+G.forEach(([t,sub,items])=>{const g=document.createElement('div');g.className='g';const h=document.createElement('h3');h.textContent=t;const p=document.createElement('p');p.className='s';p.textContent=sub;g.appendChild(h);g.appendChild(p);
+ items.forEach(([id,name,on,desc,extra])=>{const l=document.createElement('label');l.className='it';const c=document.createElement('input');c.type='checkbox';c.id=id;c.checked=!!on;c.dataset.name=name;c.onchange=cnt;const d=document.createElement('div');const b=document.createElement('b');b.textContent=name;const s=document.createElement('span');s.textContent=desc;const e=document.createElement('em');e.textContent=extra;d.appendChild(b);d.appendChild(s);d.appendChild(e);l.appendChild(c);l.appendChild(d);g.appendChild(l)});f.appendChild(g)});
+function bx(){return [...f.querySelectorAll('input')]}
+function cnt(){document.getElementById('n').textContent=bx().filter(b=>b.checked).length+' marcadas'}
+document.getElementById('todo').onclick=()=>{bx().forEach(b=>b.checked=true);cnt()};
+document.getElementById('nada').onclick=()=>{bx().forEach(b=>b.checked=false);cnt()};
+document.getElementById('go').onclick=()=>{const s=bx().filter(b=>b.checked).map(b=>'- '+b.dataset.name);if(!s.length){document.getElementById('n').textContent='Marca al menos una';return}sendPrompt('Aplica estas mejoras:\n'+s.join('\n'))};
+cnt();
+</script>

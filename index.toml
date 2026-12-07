@@ -525,11 +525,6 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-armor-hud.pw.toml"
-hash = "62b5891b0bc5e65014e484ca6acd78a3331a0686501cfdf4d736d9f0b50ea3bc"
-metafile = true
-
-[[files]]
 file = "mods/immersive-hotbar.pw.toml"
 hash = "b82d7496b5f668f0ff37a32fcf2cc3a4f8f3410247fa76b1fb76e7d727b008bd"
 metafile = true
