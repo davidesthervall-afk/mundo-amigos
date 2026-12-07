@@ -69,6 +69,10 @@ file = "config/sensible_stackables/config.toml"
 hash = "935f54744427febaa748aa9e96896eb4212295542adbedea1bceedfdbdec2384"
 
 [[files]]
+file = "config/stylisheffects-client.toml"
+hash = "0732a4fa0c23e2830ea7136351ece5bb72d63604850cd689bf6481a414d202fc"
+
+[[files]]
 file = "config/trajectory_estimation-client.toml"
 hash = "4f8f3f8c0248a9c0b15ea9f7b566c8ff19f113ba96797c3e0b6aa7d4f6729fab"
 
@@ -78,7 +82,7 @@ hash = "5ab8d476b56be1caf4bc0e67e3c7578da6b5c3e113410b8f8a1271fd703ddd6f"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "0493e7b4425f127bb24e6df2faa26f5727a4dcaeefcfd322ecd97c6b3201d7b9"
+hash = "7a644633bb7505ba0dada901da49e8e39d56ec9529b62a7d71c59d2d3a7fc554"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"

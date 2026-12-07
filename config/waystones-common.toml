@@ -21,9 +21,9 @@
 	#Set to 'NONE' for no inventory button. Set to 'NEAREST' for an inventory button that teleports to the nearest waystone. Set to 'ANY' for an inventory button that opens the waystone selection menu. Set to a waystone name for an inventory button that teleports to a specifically named waystone.
 	inventoryButton = "ANY"
 	#The x position of the inventory button in the inventory.
-	inventoryButtonX = 58
+	inventoryButtonX = 180
 	#The y position of the inventory button in the inventory.
-	inventoryButtonY = 60
+	inventoryButtonY = 4
 	#The y position of the inventory button in the creative menu.
 	creativeInventoryButtonX = 88
 	#The y position of the inventory button in the creative menu.
