@@ -117,7 +117,7 @@ key_key.raised.options:key.keyboard.unknown:
 key_key.mundobros.guia:key.keyboard.h:
 key_treechop.key.open_settings_overlay:key.keyboard.unknown:
 key_justzoom.keybinds.keybind.zoom:key.keyboard.z:
-key_key.trade_cycling.cycle_trades:key.keyboard.v:
+key_key.trade_cycling.cycle_trades:key.keyboard.g:
 key_key.autofish.open_gui:key.keyboard.unknown:
 key_key.inventoryhud.openconfig:key.keyboard.unknown:
 key_key.bettersearch.open_config:key.keyboard.unknown:
