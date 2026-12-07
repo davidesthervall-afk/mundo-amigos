@@ -581,6 +581,11 @@ hash = "750f4b552490779af147a9c70a558ab2aa1cbfd8331d5ad69efefa099854dfae"
 metafile = true
 
 [[files]]
+file = "mods/jei-ingredient-alerts.pw.toml"
+hash = "a40299eb1a39aae8dad50f1ffc61f7d8711ba3f3f444db9ad492e3038e269306"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true

@@ -1,0 +1,13 @@
+name = "JEI Ingredient Alerts"
+filename = "jeiingredientalerts-1.21.1-neoforge-1.0.0.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "d7f8f0eb1fb0f76ef4243b13a91fd6bfd0328245"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9769344
+project-id = 1825677
