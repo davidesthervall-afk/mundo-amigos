@@ -1,0 +1,13 @@
+name = "Sophisticated JEI Index"
+filename = "sophisticated_jei_index-1.2.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u7Rbf90L/versions/fvW1RGoO/sophisticated_jei_index-1.2.5%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "926de313f20b9de73c3dbe0a62f3f571f715cf95bdc841c7794f1e729b898709a78666c4b3348e268cb97f9f4667ab580bdc43b483d83cf3e49be8deb513b2b2"
+
+[update]
+[update.modrinth]
+mod-id = "u7Rbf90L"
+version = "fvW1RGoO"

@@ -931,6 +931,11 @@ hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-jei-index.pw.toml"
+hash = "3a17a9f04ebf461010a81c19d000e93938f993d7a2c0693bd446eeef53a82a18"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
 metafile = true
