@@ -10,6 +10,7 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.ConnectScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.multiplayer.ServerData;
+import net.minecraft.client.multiplayer.ServerStatusPinger;
 import net.minecraft.client.multiplayer.resolver.ServerAddress;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
@@ -70,14 +71,40 @@ public final class SalaEspera extends Screen {
     @Override
     public boolean shouldCloseOnEsc() { return true; }
 
+    // Ping al servidor real (el de verdad, por SRV): exaroton tarda hasta un minuto en
+    // cambiar su propio estado a "Online", pero el servidor contesta en cuanto termina de cargar.
+    private final ServerStatusPinger pinger = new ServerStatusPinger();
+    private boolean pingRealEnCurso;
+    private long pingRealDesde;
+
+    private void pedirEstadoReal() {
+        if (pingRealEnCurso && Util.getMillis() - pingRealDesde < 6000) return;
+        pinger.removeAll();
+        pingRealEnCurso = true; pingRealDesde = Util.getMillis();
+        ServerData datos = new ServerData("Mundo Bros", HOST, ServerData.Type.OTHER);
+        try {
+            pinger.pingServer(datos, () -> {}, () -> {
+                pingRealEnCurso = false;
+                String v = datos.version == null ? "" : datos.version.getString().toLowerCase();
+                // el proxy de exaroton contesta "Online/Loading/Offline"; el servidor de verdad, la versión del juego
+                if (v.contains("1.21") && !v.matches(".*(online|loading|offline|starting|stopping|saving).*")) online = true;
+            });
+        } catch (Exception e) { pingRealEnCurso = false; }
+    }
+
+    @Override
+    public void removed() { pinger.removeAll(); super.removed(); }
+
     @Override
     public void tick() {
         ticks++;
-        if (ticks % 60 == 0) pedirEstado();           // cada 3 segundos
+        pinger.tick();
+        if (ticks % 60 == 0) pedirEstado();           // estado de exaroton cada 3 segundos (texto en pantalla)
+        if (ticks % 30 == 15 && disparado && modo != Modo.UNIENDO) pedirEstadoReal(); // servidor real cada 1.5 s
         if (esperaReintento > 0 && --esperaReintento == 0) entrar();
         if (online && modo != Modo.UNIENDO && esperaReintento == 0) {
             if (!sonado) { sonado = true; minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.PLAYER_LEVELUP, 1.0F)); }
-            esperaReintento = 40;                        // 2 s para que acepte jugadores
+            esperaReintento = 10;                        // medio segundo y entra
             modo = Modo.UNIENDO;
             estado = "¡Listo! Entrando…";
         }
@@ -130,7 +157,7 @@ public final class SalaEspera extends Screen {
     private void alEstado(String version, String desc, boolean esOnline) {
         if (!activa()) return;
         if (esOnline) { online = true; detalle = ""; return; }
-        online = false;
+        if (online) return;                              // el servidor real ya contestó: exaroton se quedó atrás
         if (modo != Modo.UNIENDO) { estado = version.isBlank() ? "Encendiendo el servidor…" : version; detalle = desc; }
         if (!disparado) encender();
     }
