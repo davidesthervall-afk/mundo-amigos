@@ -25,6 +25,16 @@ if (-not (Test-Path $modoTex)) {
     $z.Dispose()
 }
 
+# Corpse y Curios (solo para compilar el botón "Transferir objetos" del cuerpo)
+function Get-JarDelPack($nombre) {
+    $url = ([regex]::Match((Get-Content (Join-Path $raiz "mods\$nombre.pw.toml") -Raw), 'url = "([^"]+)"')).Groups[1].Value
+    $dest = Join-Path $cache ([IO.Path]::GetFileName([uri]::UnescapeDataString($url)))
+    if (-not (Test-Path $dest)) { Invoke-WebRequest $url -OutFile $dest -UseBasicParsing -Headers @{ 'User-Agent' = 'mundo-amigos-admin/1.0' } }
+    $dest
+}
+$corpseJar = Get-JarDelPack 'corpse'
+$curiosJar = Get-JarDelPack 'curios'
+
 # 1. Arte y guía
 & "$jdk\java.exe" "$PSScriptRoot\arte\Arte.java" "$src\assets\mundobros\textures" $modoTex
 if ($LASTEXITCODE -ne 0) { throw 'Falló el arte' }
@@ -41,6 +51,8 @@ $cp = @(
     "$lib\net\neoforged\bus\8.0.5\bus-8.0.5.jar"
     "$lib\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar"
     $modoJar
+    $corpseJar
+    $curiosJar
     "$lib\net\fabricmc\sponge-mixin\0.16.4+mixin.0.8.7\sponge-mixin-0.16.4+mixin.0.8.7.jar"
 ) + @(Get-ChildItem $lib -Recurse -Filter *.jar | Where-Object { $_.Name -match '^(netty-buffer|netty-common|netty-transport|netty-codec|joml|lwjgl-3|lwjgl-glfw|lwjgl-opengl|slf4j-api|logging|datafixerupper|brigadier|guava-3|fastutil|gson-2.10|jsr305|annotations|authlib)' -and $_.Name -notmatch 'natives' } | ForEach-Object FullName)
 $tmp = Join-Path $env:TEMP 'mundo-bros-build'

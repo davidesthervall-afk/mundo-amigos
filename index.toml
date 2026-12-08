@@ -735,7 +735,7 @@ metafile = true
 
 [[files]]
 file = "mods/mundo-bros.pw.toml"
-hash = "05e61ba58ba150ae232d7a858e2ab49faa8bff3e8599c93fe1b6c69cca9d37d9"
+hash = "b96a74c3084dede4e0cc07d6def39941687976cf6dcc433e7bb89917a062ea8c"
 metafile = true
 
 [[files]]

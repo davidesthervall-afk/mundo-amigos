@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "cr.mundoamigos.mundobros.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["GrillaMochilaMixin"],
+  "mixins": ["GrillaMochilaMixin", "CuerpoMixin", "CuerpoAdicionalMixin", "ColocarBloqueMixin", "ColocarPaqueteMixin"],
   "injectors": { "defaultRequire": 0 }
 }
