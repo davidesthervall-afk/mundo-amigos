@@ -9,7 +9,11 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.Tooltip;
+import net.minecraft.client.gui.screens.DisconnectedScreen;
 import net.minecraft.client.gui.screens.PauseScreen;
+import net.minecraft.client.gui.screens.TitleScreen;
+import net.minecraft.network.DisconnectionDetails;
+import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -50,6 +54,15 @@ public final class MundoBrosCliente {
         });
         NeoForge.EVENT_BUS.addListener(ClientTickEvent.Post.class, e -> { while (TECLA.consumeClick()) abrir(); });
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Init.Post.class, this::alAbrirPantalla);
+        // Sala de espera: si una conexión que ella empezó termina en desconexión, se vuelve a la sala
+        NeoForge.EVENT_BUS.addListener(ScreenEvent.Opening.class, e -> {
+            SalaEspera s = SalaEspera.actual;
+            if (s != null && s.activa() && e.getNewScreen() instanceof DisconnectedScreen d) {
+                s.alDesconectar(motivo(d));
+                e.setNewScreen(s);
+            }
+        });
+        NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingIn.class, e -> SalaEspera.actual = null);
         NeoForge.EVENT_BUS.addListener(ScreenEvent.Render.Pre.class, e -> {
             // el libro de recetas mueve el inventario: el botón lo sigue
             if (botonInventario != null && e.getScreen() instanceof InventoryScreen inv) botonInventario.setPosition(inv.getGuiLeft() + 176 - 22, inv.getGuiTop() - 22);
@@ -67,7 +80,29 @@ public final class MundoBrosCliente {
         }
     }
 
+    /** Texto del motivo de una desconexión (el campo es privado). */
+    private static String motivo(DisconnectedScreen d) {
+        try {
+            for (var f : DisconnectedScreen.class.getDeclaredFields()) {
+                if (f.getType() == DisconnectionDetails.class) { f.setAccessible(true); return ((DisconnectionDetails) f.get(d)).reason().getString(); }
+            }
+        } catch (Throwable t) { LOG.debug("Sin motivo de desconexión", t); }
+        return "";
+    }
+
     private void alAbrirPantalla(ScreenEvent.Init.Post e) {
+        if (e.getScreen() instanceof TitleScreen inicio) {
+            // Cambia el botón de Quicker Connect por la sala de espera, en el mismo lugar
+            for (var w : java.util.List.copyOf(e.getListenersList())) {
+                if (w instanceof AbstractWidget aw && aw.getMessage().getString().contains("Mundo Bros")) {
+                    e.removeListener(w);
+                    e.addListener(Button.builder(aw.getMessage(), b -> Minecraft.getInstance().setScreen(new SalaEspera(inicio)))
+                        .bounds(aw.getX(), aw.getY(), aw.getWidth(), aw.getHeight()).build());
+                    break;
+                }
+            }
+            return;
+        }
         if (e.getScreen() instanceof InventoryScreen inv) {
             botonInventario = new BotonLibro(inv.getGuiLeft() + 176 - 22, inv.getGuiTop() - 22);
             e.addListener(botonInventario);
