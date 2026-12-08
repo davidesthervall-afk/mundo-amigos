@@ -36,6 +36,13 @@ public final class MundoBros {
         busDelMod.addListener(BuildCreativeModeTabContentsEvent.class, e -> {
             if (e.getTabKey().location().getPath().equals("tools_and_utilities")) e.accept(GUIA.get());
         });
+        // Crafteo exacto: mensajes, el trabajo de cada tick y limpiar al salir
+        busDelMod.addListener(net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent.class, cr.mundoamigos.mundobros.crafteo.Red::registrar);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(net.neoforged.neoforge.event.tick.ServerTickEvent.Post.class,
+            e -> cr.mundoamigos.mundobros.crafteo.Trabajo.tickTodos());
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(net.neoforged.neoforge.event.entity.player.PlayerEvent.PlayerLoggedOutEvent.class, e -> {
+            if (e.getEntity() instanceof net.minecraft.server.level.ServerPlayer j) cr.mundoamigos.mundobros.crafteo.Trabajo.salio(j);
+        });
     }
 
     static final class Guia extends Item {

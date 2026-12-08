@@ -41,14 +41,16 @@ $cp = @(
     "$lib\net\neoforged\bus\8.0.5\bus-8.0.5.jar"
     "$lib\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar"
     $modoJar
-) + @(Get-ChildItem $lib -Recurse -Filter *.jar | Where-Object { $_.Name -match '^(joml|lwjgl-3|lwjgl-glfw|lwjgl-opengl|slf4j-api|logging|datafixerupper|brigadier|guava-3|fastutil|gson-2.10|jsr305|annotations|authlib)' -and $_.Name -notmatch 'natives' } | ForEach-Object FullName)
+    "$lib\net\fabricmc\sponge-mixin\0.16.4+mixin.0.8.7\sponge-mixin-0.16.4+mixin.0.8.7.jar"
+) + @(Get-ChildItem $lib -Recurse -Filter *.jar | Where-Object { $_.Name -match '^(netty-buffer|netty-common|netty-transport|netty-codec|joml|lwjgl-3|lwjgl-glfw|lwjgl-opengl|slf4j-api|logging|datafixerupper|brigadier|guava-3|fastutil|gson-2.10|jsr305|annotations|authlib)' -and $_.Name -notmatch 'natives' } | ForEach-Object FullName)
 $tmp = Join-Path $env:TEMP 'mundo-bros-build'
 Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue
 New-Item -ItemType Directory -Force "$tmp\clases" | Out-Null
 $fuentes = @(Get-ChildItem $src -Recurse -Filter *.java | ForEach-Object FullName)
-& "$jdk\javac.exe" --release 21 -nowarn -encoding UTF-8 -cp ($cp -join ';') -d "$tmp\clases" $fuentes
+& "$jdk\javac.exe" --release 21 -proc:none -nowarn -encoding UTF-8 -cp ($cp -join ';') -d "$tmp\clases" $fuentes
 if ($LASTEXITCODE -ne 0) { throw 'No compiló' }
 foreach ($d in 'META-INF', 'assets', 'data', 'resourcepacks') { Copy-Item "$src\$d" "$tmp\clases\$d" -Recurse }
+Copy-Item "$src\mundobros.mixins.json" "$tmp\clases\"
 
 # 3. Jar y ficha de packwiz (va en el juego de todos y en el servidor)
 $destino = Join-Path $raiz 'archivos'
