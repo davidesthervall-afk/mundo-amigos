@@ -7,7 +7,7 @@ config = "mundobros.mixins.json"
 
 [[mods]]
 modId = "mundobros"
-version = "1.0.12"
+version = "1.0.13"
 displayName = "Mundo Bros"
 authors = "Mundo Bros"
 description = '''
@@ -40,4 +40,11 @@ modId = "toolbelt"
 type = "optional"
 versionRange = "*"
 ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.mundobros]]
+modId = "litematica"
+type = "optional"
+versionRange = "*"
+ordering = "BEFORE"
 side = "CLIENT"

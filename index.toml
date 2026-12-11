@@ -469,6 +469,11 @@ hash = "c6f7ac0ee34063f557dc358953879e897b9bdcb9f9922aaf7573f4d311762270"
 metafile = true
 
 [[files]]
+file = "mods/forgematica.pw.toml"
+hash = "6954c6fc920fefd7ff8beb4663533535135d08111b26df22457c3eca1565bfa5"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "0aa7d07cd287890eabee0a1d0e998f2bf320f67c30a74d6756ef3791c52967c8"
 metafile = true
@@ -674,6 +679,11 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
+file = "mods/mafglib.pw.toml"
+hash = "1fe395f0293aeb6bd6114e172bc8f479869f1741640e4ba3779d79b72ac4ad81"
+metafile = true
+
+[[files]]
 file = "mods/map-tooltip.pw.toml"
 hash = "4c5f138c32acef9de64a278642140c78c96fd467e8d640fa5a80f4e2caef7731"
 metafile = true
@@ -735,7 +745,7 @@ metafile = true
 
 [[files]]
 file = "mods/mundo-bros.pw.toml"
-hash = "b96a74c3084dede4e0cc07d6def39941687976cf6dcc433e7bb89917a062ea8c"
+hash = "ddc7b4e0505df850edefa74a5625e20b5463b409f5f31ecfe9041718274fa0ab"
 metafile = true
 
 [[files]]

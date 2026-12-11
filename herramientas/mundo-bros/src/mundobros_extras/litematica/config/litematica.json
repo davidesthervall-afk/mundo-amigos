@@ -1,0 +1,409 @@
+{
+  "Colors": {
+    "areaSelectionBoxSideColor": "#30FFFFFF",
+    "hightlightBlockInInventoryColor": "#30FF30FF",
+    "materialListHudItemCountsColor": "#FFFFAA00",
+    "schematicRebuildBreakPlaceOverlayColor": "#4C33CC33",
+    "schematicRebuildBreakExceptPlaceOverlayColor": "#4CF03030",
+    "schematicRebuildReplaceOverlayColor": "#4CF0A010",
+    "schematicOverlayColorDiffBlock": "#30F8D650",
+    "schematicOverlayColorExtra": "#4CFF4CE6",
+    "schematicOverlayColorMissing": "#2C33B3E6",
+    "schematicOverlayColorWrongBlock": "#4CFF3333",
+    "schematicOverlayColorWrongState": "#4CFF9010"
+  },
+  "Generic": {
+    "areaSelectionsPerWorld": true,
+    "changeSelectedCornerOnMove": true,
+    "cloneAtOriginalPosition": false,
+    "commandDisableFeedback": true,
+    "commandFillNoChunkClamp": false,
+    "commandUseWorldEdit": false,
+    "customSchematicBaseDirectoryEnabled": false,
+    "debugLogging": false,
+    "displayFileOpsFeedback": false,
+    "datafixerMode": "always",
+    "datafixerDefaultSchema": 1139,
+    "easyPlaceFirst": true,
+    "easyPlaceHoldEnabled": true,
+    "easyPlaceMode": true,
+    "easyPlaceSinglePlayerHandling": true,
+    "easyPlaceSinglePlayerValidation": true,
+    "easyPlaceProtocolVersion": "v3",
+    "easyPlaceSwingHand": true,
+    "easyPlaceVanillaReach": false,
+    "enableDifferentBlocks": false,
+    "entityDataSync": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "entityDataSyncBackup": true,
+    "entityDataSyncCacheTimeout": 2.75,
+    "entityDataSyncLoadNbt": true,
+    "executeRequireHoldingTool": true,
+    "fixChestMirror": true,
+    "fixRailRotation": true,
+    "fixStairsMirror": true,
+    "generateLowercaseNames": false,
+    "highlightBlockInInventory": true,
+    "itemUsePacketCheckBypass": true,
+    "layerModeFollowsPlayer": false,
+    "materialListIgnoreState": false,
+    "pasteAlwaysUseFill": false,
+    "pasteIgnoreBlockEntitiesEntirely": false,
+    "pasteIgnoreBlockEntitiesFromFill": true,
+    "pasteIgnoreCommandLimitWithNbtRestore": true,
+    "pasteIgnoreEntities": false,
+    "pasteIgnoreInventories": false,
+    "pasteNbtRestoreBehavior": "none",
+    "pasteToMcFunctionFiles": false,
+    "pasteUseFillCommand": true,
+    "pasteUsingCommandsInSp": false,
+    "pasteUsingServux": true,
+    "pickBlockAvoidDamageable": true,
+    "pickBlockAvoidTools": false,
+    "pickBlockEnabled": true,
+    "pickBlockShulkers": false,
+    "placementReplaceBehavior": "all",
+    "placementRestriction": false,
+    "placementRestrictionWarn": "actionbar",
+    "renderMaterialListInGuis": false,
+    "renderThreadNoTimeout": true,
+    "serverNbtRequestRate": 2,
+    "signTextPaste": true,
+    "toolItemEnabled": true,
+    "unhideSchematicVCS": false,
+    "pasteReplaceBehavior": "all",
+    "pasteLayerBehavior": "all",
+    "schematicVcsDeleteMode": "matching_block",
+    "selectionCornersMode": "corners",
+    "commandFillMaxVolume": 90000,
+    "commandLimitPerTick": 8,
+    "commandNameClone": "clone",
+    "commandNameFill": "fill",
+    "commandNameSetblock": "setblock",
+    "commandNameSummon": "summon",
+    "commandTaskInterval": 1,
+    "customSchematicBaseDirectory": "C:\\Users\\D4VD\\AppData\\Roaming\\PrismLauncher\\instances\\MundoAmigos\\minecraft\\schematics",
+    "easyPlaceSwapInterval": 0,
+    "pickBlockableSlots": "1,2,3,4,5",
+    "toolItem": "minecraft:stick",
+    "toolItemComponents": "empty"
+  },
+  "Hotkeys": {
+    "addSelectionBox": {
+      "keys": "COMMA,A"
+    },
+    "cloneSelection": {
+      "keys": ""
+    },
+    "deleteSelectionBox": {
+      "keys": ""
+    },
+    "easyPlaceUseKey": {
+      "keys": "BUTTON_2"
+    },
+    "easyPlaceFirst": {
+      "keys": ""
+    },
+    "easyPlaceToggle": {
+      "keys": "LEFT_CONTROL,V"
+    },
+    "executeOperation": {
+      "keys": "L"
+    },
+    "invertGhostBlockRenderState": {
+      "keys": ""
+    },
+    "invertOverlayRenderState": {
+      "keys": ""
+    },
+    "layerModeNext": {
+      "keys": "COMMA,PAGE_UP"
+    },
+    "layerModePrevious": {
+      "keys": "COMMA,PAGE_DOWN"
+    },
+    "layerNext": {
+      "keys": "UP"
+    },
+    "layerPrevious": {
+      "keys": "DOWN"
+    },
+    "layerSetHere": {
+      "keys": "COMMA,UP"
+    },
+    "nudgeSelectionNegative": {
+      "keys": "KP_SUBTRACT"
+    },
+    "nudgeSelectionPositive": {
+      "keys": "KP_ADD"
+    },
+    "moveEntireSelection": {
+      "keys": ""
+    },
+    "openGuiAreaSettings": {
+      "keys": "COMMA,KP_MULTIPLY"
+    },
+    "openGuiLoadedSchematics": {
+      "keys": ""
+    },
+    "openGuiMainMenu": {
+      "keys": "COMMA"
+    },
+    "openGuiMaterialList": {
+      "keys": "COMMA,L"
+    },
+    "openGuiPlacementSettings": {
+      "keys": "COMMA,KP_SUBTRACT"
+    },
+    "openGuiSchematicPlacements": {
+      "keys": "COMMA,P"
+    },
+    "openGuiSchematicProjects": {
+      "keys": ""
+    },
+    "openGuiSchematicVerifier": {
+      "keys": "COMMA,V"
+    },
+    "openGuiSelectionManager": {
+      "keys": "COMMA,S"
+    },
+    "openGuiSettings": {
+      "keys": "COMMA,C"
+    },
+    "operationModeChangeModifier": {
+      "keys": "LEFT_CONTROL"
+    },
+    "pickBlockFirst": {
+      "keys": "BUTTON_3"
+    },
+    "pickBlockLast": {
+      "keys": ""
+    },
+    "pickBlockToggle": {
+      "keys": "COMMA,BUTTON_3"
+    },
+    "renderInfoOverlay": {
+      "keys": "COMMA,I"
+    },
+    "renderOverlayThroughBlocks": {
+      "keys": "RIGHT_CONTROL"
+    },
+    "rerenderSchematic": {
+      "keys": "F3,COMMA"
+    },
+    "saveAreaAsInMemorySchematic": {
+      "keys": ""
+    },
+    "saveAreaAsSchematicToFile": {
+      "keys": "LEFT_CONTROL,LEFT_ALT,S"
+    },
+    "schematicEditBreakPlaceAll": {
+      "keys": ""
+    },
+    "schematicEditBreakAllExcept": {
+      "keys": ""
+    },
+    "schematicEditBreakPlaceDirection": {
+      "keys": ""
+    },
+    "schematicEditReplaceAll": {
+      "keys": "BACKSLASH"
+    },
+    "schematicEditReplaceBlock": {
+      "keys": ""
+    },
+    "schematicEditReplaceDirection": {
+      "keys": ""
+    },
+    "schematicEditReplaceSelection": {
+      "keys": ""
+    },
+    "schematicPlacementRotation": {
+      "keys": "KP_DIVIDE"
+    },
+    "schematicPlacementMirror": {
+      "keys": "KP_MULTIPLY"
+    },
+    "schematicVCSDeleteBlockByPlacement": {
+      "keys": ""
+    },
+    "schematicVersionCycleModifier": {
+      "keys": ""
+    },
+    "schematicVersionCycleNext": {
+      "keys": ""
+    },
+    "schematicVersionCyclePrevious": {
+      "keys": ""
+    },
+    "selectionGrabModifier": {
+      "keys": ""
+    },
+    "selectionGrow": {
+      "keys": ""
+    },
+    "selectionGrowModifier": {
+      "keys": ""
+    },
+    "selectionNudgeModifier": {
+      "keys": "LEFT_ALT"
+    },
+    "selectionModeCycle": {
+      "keys": "LEFT_CONTROL,COMMA"
+    },
+    "selectionShrink": {
+      "keys": ""
+    },
+    "setAreaOrigin": {
+      "keys": ""
+    },
+    "setSelectionBoxPosition1": {
+      "keys": ""
+    },
+    "setSelectionBoxPosition2": {
+      "keys": ""
+    },
+    "toggleAllRendering": {
+      "keys": "COMMA,R"
+    },
+    "toggleAreaSelectionBoxesRendering": {
+      "keys": ""
+    },
+    "toggleInfoOverlayRendering": {
+      "keys": ""
+    },
+    "toggleOverlayRendering": {
+      "keys": ""
+    },
+    "toggleOverlayOutlineRendering": {
+      "keys": ""
+    },
+    "toggleOverlaySideRendering": {
+      "keys": ""
+    },
+    "togglePlacementBoxesRendering": {
+      "keys": ""
+    },
+    "togglePlacementRestriction": {
+      "keys": "COMMA,X"
+    },
+    "toggleSchematicBlockRendering": {
+      "keys": ""
+    },
+    "toggleSchematicRendering": {
+      "keys": "COMMA,G"
+    },
+    "toggleSignTextPaste": {
+      "keys": ""
+    },
+    "toggleTranslucentRendering": {
+      "keys": "BACKSPACE"
+    },
+    "toggleVerifierOverlayRendering": {
+      "keys": ""
+    },
+    "toolEnabledToggle": {
+      "keys": "COMMA,T"
+    },
+    "toolPlaceCorner1": {
+      "keys": "BUTTON_1"
+    },
+    "toolPlaceCorner2": {
+      "keys": "BUTTON_2"
+    },
+    "toolSelectElements": {
+      "keys": "BUTTON_3"
+    },
+    "toolSelectModifierBlock1": {
+      "keys": "LEFT_ALT"
+    },
+    "toolSelectModifierBlock2": {
+      "keys": "LEFT_SHIFT"
+    },
+    "unloadCurrentSchematic": {
+      "keys": ""
+    }
+  },
+  "InfoOverlays": {
+    "defaultSelectionMode": "simple",
+    "blockInfoLinesEnabled": true,
+    "blockInfoOverlayEnabled": true,
+    "infoOverlaysTargetFluids": false,
+    "statusInfoHud": false,
+    "statusInfoHudAuto": true,
+    "verifierOverlayEnabled": true,
+    "warnDisabledRendering": true,
+    "blockInfoLinesAlignment": "top_right",
+    "blockInfoOverlayAlignment": "top_center",
+    "infoHudAlignment": "bottom_right",
+    "toolHudAlignment": "top_right",
+    "blockInfoLinesOffsetX": 4,
+    "blockInfoLinesOffsetY": 215,
+    "blockInfoLinesFontScale": 0.5,
+    "blockInfoOverlayOffsetY": 50,
+    "infoHudMaxLines": 10,
+    "infoHudOffsetX": 1,
+    "infoHudOffsetY": 1,
+    "infoHudScale": 1.0,
+    "materialListHudMaxLines": 10,
+    "materialListHudScale": 1.0,
+    "toolHudOffsetX": 1,
+    "toolHudOffsetY": 150,
+    "toolHudScale": 1.0,
+    "verifierErrorHilightAlpha": 0.2,
+    "verifierErrorHilightMaxPositions": 1000
+  },
+  "Visuals": {
+    "enableRendering": true,
+    "enableSchematicRendering": false,
+    "enableAreaSelectionBoxesRendering": true,
+    "enablePlacementBoxesRendering": true,
+    "enableSchematicBlocksRendering": true,
+    "enableSchematicFluidRendering": true,
+    "enableSchematicFakeLighting": true,
+    "enableSchematicOverlay": true,
+    "enableSchematicOverlayCulling": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "ignoreExistingFluids": false,
+    "ignoreExistingBlocks": false,
+    "ignorableExistingBlocks": [],
+    "overlayReducedInnerSides": false,
+    "renderAOModernEnable": false,
+    "renderAreaSelectionBoxSides": true,
+    "renderBlocksAsTranslucent": false,
+    "renderEnableTranslucentResorting": true,
+    "renderCollidingSchematicBlocks": false,
+    "renderErrorMarkerConnections": false,
+    "renderErrorMarkerSides": true,
+    "renderFakeLightingLevel": 15,
+    "renderPlacementBoxSides": false,
+    "renderPlacementEnclosingBox": true,
+    "renderPlacementEnclosingBoxSides": false,
+    "renderSchematicEntities": true,
+    "renderSchematicTileEntities": true,
+    "renderTranslucentBlockInnerSides": false,
+    "schematicOverlayEnableOutlines": true,
+    "schematicOverlayEnableSides": true,
+    "schematicOverlayModelOutline": true,
+    "schematicOverlayModelSides": true,
+    "schematicOverlayRenderThroughBlocks": false,
+    "schematicOverlayTypeDiffBlock": true,
+    "schematicOverlayTypeExtra": true,
+    "schematicOverlayTypeMissing": true,
+    "schematicOverlayTypeWrongBlock": true,
+    "schematicOverlayTypeWrongState": true,
+    "schematicVerifierUseBlockModels": false,
+    "ghostBlockAlpha": 0.5,
+    "placementBoxSideAlpha": 0.2,
+    "schematicOverlayOutlineWidth": 1.0,
+    "schematicOverlayOutlineWidthThrough": 3.0
+  }
+}

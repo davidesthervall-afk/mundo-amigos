@@ -45,6 +45,7 @@ public final class MundoBrosCliente {
 
     public MundoBrosCliente(IEventBus busDelMod) {
         MundoBros.abrirGuia = MundoBrosCliente::abrir;
+        Litematica.preparar();
         cr.mundoamigos.mundobros.crafteo.Panel.registrar();
         busDelMod.addListener(RegisterKeyMappingsEvent.class, e -> e.register(TECLA));
         // Paquete propio, siempre activo y encima de todo: quita el texto que Tool Belt le pone a la clave vacía

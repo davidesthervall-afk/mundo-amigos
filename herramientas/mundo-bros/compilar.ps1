@@ -61,7 +61,7 @@ New-Item -ItemType Directory -Force "$tmp\clases" | Out-Null
 $fuentes = @(Get-ChildItem $src -Recurse -Filter *.java | ForEach-Object FullName)
 & "$jdk\javac.exe" --release 21 -proc:none -nowarn -encoding UTF-8 -cp ($cp -join ';') -d "$tmp\clases" $fuentes
 if ($LASTEXITCODE -ne 0) { throw 'No compiló' }
-foreach ($d in 'META-INF', 'assets', 'data', 'resourcepacks') { Copy-Item "$src\$d" "$tmp\clases\$d" -Recurse }
+foreach ($d in 'META-INF', 'assets', 'data', 'resourcepacks', 'mundobros_extras') { Copy-Item "$src\$d" "$tmp\clases\$d" -Recurse }
 Copy-Item "$src\mundobros.mixins.json" "$tmp\clases\"
 
 # 3. Jar y ficha de packwiz (va en el juego de todos y en el servidor)

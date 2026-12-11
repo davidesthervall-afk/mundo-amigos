@@ -1,0 +1,13 @@
+config/litematica.json
+saves/Academia Litematica/datapacks/academia/data/academia/function/construir.mcfunction
+saves/Academia Litematica/datapacks/academia/data/academia/function/load.mcfunction
+saves/Academia Litematica/datapacks/academia/data/academia/function/tick.mcfunction
+saves/Academia Litematica/datapacks/academia/data/minecraft/tags/function/load.json
+saves/Academia Litematica/datapacks/academia/data/minecraft/tags/function/tick.json
+saves/Academia Litematica/datapacks/academia/pack.mcmeta
+saves/Academia Litematica/icon.png
+saves/Academia Litematica/level.dat
+schematics/Academia/1 - Carpa de guerra.litematic
+schematics/Academia/2 - Casa inicial.litematic
+schematics/Academia/3 - Criadero de aldeanos.litematic
+schematics/Academia/4 - Granja de hierro.litematic
